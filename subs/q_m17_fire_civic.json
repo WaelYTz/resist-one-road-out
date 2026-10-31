@@ -1,0 +1,7 @@
+{
+ "grad_probe": "m17_robust",
+ "dir": "fire_civic",
+ "eps": 0.001,
+ "span": "m11_pocket",
+ "source": "features/new/cand_unl_gap_civic.parquet:unl_gap_civic_cw"
+}

@@ -1,0 +1,14 @@
+{
+ "grad_probe": "m18_step",
+ "dir": "roads",
+ "eps": 0.001,
+ "span": "m11_pocket",
+ "source": "research/friday_candidates.parquet",
+ "bundle": {
+  "front": 0.01091,
+  "ob2": 0.0098,
+  "combo": 0.00906,
+  "hwyw": 0.00819,
+  "bcrun": 0.0086
+ }
+}

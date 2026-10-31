@@ -1,0 +1,7 @@
+{
+ "grad_probe": "m13_grad4",
+ "dir": "log_density",
+ "eps": 0.001,
+ "span": "m11_pocket",
+ "definition": "log10(1 + pop_total / max(ALAND km2, 0.01)), strata table; residual on the m11 span; norm 1"
+}

@@ -1,0 +1,7 @@
+{
+ "grad_probe": "m18_step",
+ "dir": "school_sites",
+ "eps": 0.001,
+ "span": "m11_pocket",
+ "source": "features/new/cand_school_sites.parquet:school_gap_cw"
+}

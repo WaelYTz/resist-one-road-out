@@ -1,0 +1,7 @@
+{
+ "grad_probe": "m18_step",
+ "dir": "c30fac0",
+ "eps": 0.001,
+ "span": "m11_pocket",
+ "source": "research/cbp/cand_cbp_c30_fac0.parquet:cbp_c30_fac0"
+}

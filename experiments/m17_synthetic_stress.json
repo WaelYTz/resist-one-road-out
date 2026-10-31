@@ -1,0 +1,115 @@
+{
+  "limitations": "Synthetic continuation replay; not validation against challenge labels.\n\nThe historical feature/model functions are fixed. In each new 30/70 split a\n32-direction baseline is refitted, M15 and M16 are rebuilt using synthetic\naggregate scores, then the proposed update is fitted. This replays the final\nupdates, not the full adaptive history of earlier submissions. One middle noise\nassumption approximates the six-member production ensemble to limit runtime.\n",
+  "seed": 2026102817,
+  "repetitions": 80,
+  "results": [
+    {
+      "scenario": "m16_mean",
+      "new_weight": 0.3,
+      "mean_public_change": 3.709322231513091e-06,
+      "mean_private_change": -8.644816117855774e-06,
+      "private_change_sd": 1.8368904373250127e-05,
+      "private_improvement_fraction": 0.7125,
+      "private_change_90th_percentile": 1.3447369093311262e-05
+    },
+    {
+      "scenario": "m16_mean",
+      "new_weight": 0.5,
+      "mean_public_change": 1.4813400707910408e-05,
+      "mean_private_change": -6.153965212729422e-06,
+      "private_change_sd": 2.9560710513924932e-05,
+      "private_improvement_fraction": 0.625,
+      "private_change_90th_percentile": 3.403588165495492e-05
+    },
+    {
+      "scenario": "m16_mean",
+      "new_weight": 0.7,
+      "mean_public_change": 3.2817788267233084e-05,
+      "mean_private_change": 2.9394570552174377e-06,
+      "private_change_sd": 4.075766490836238e-05,
+      "private_improvement_fraction": 0.425,
+      "private_change_90th_percentile": 5.892279819723e-05
+    },
+    {
+      "scenario": "pooled_mean",
+      "new_weight": 0.3,
+      "mean_public_change": -2.0446083995075137e-06,
+      "mean_private_change": -1.604203249521603e-05,
+      "private_change_sd": 2.0859336691079542e-05,
+      "private_improvement_fraction": 0.775,
+      "private_change_90th_percentile": 4.165693880631173e-06
+    },
+    {
+      "scenario": "pooled_mean",
+      "new_weight": 0.5,
+      "mean_public_change": 6.260083038848747e-06,
+      "mean_private_change": -1.727799105150909e-05,
+      "private_change_sd": 3.3290473256093786e-05,
+      "private_improvement_fraction": 0.675,
+      "private_change_90th_percentile": 1.9365754050818698e-05
+    },
+    {
+      "scenario": "pooled_mean",
+      "new_weight": 0.7,
+      "mean_public_change": 2.2295841792038286e-05,
+      "mean_private_change": -1.0945820830263534e-05,
+      "private_change_sd": 4.548407437903849e-05,
+      "private_improvement_fraction": 0.6,
+      "private_change_90th_percentile": 4.171018815171753e-05
+    },
+    {
+      "scenario": "grouped_mean",
+      "new_weight": 0.3,
+      "mean_public_change": -3.67562966274099e-06,
+      "mean_private_change": -1.37495616604086e-05,
+      "private_change_sd": 1.7289636800006596e-05,
+      "private_improvement_fraction": 0.8375,
+      "private_change_90th_percentile": 8.100742676849654e-06
+    },
+    {
+      "scenario": "grouped_mean",
+      "new_weight": 0.5,
+      "mean_public_change": 3.0190973769422117e-06,
+      "mean_private_change": -1.4124329976292292e-05,
+      "private_change_sd": 2.811886197224571e-05,
+      "private_improvement_fraction": 0.7625,
+      "private_change_90th_percentile": 2.029835382108478e-05
+    },
+    {
+      "scenario": "grouped_mean",
+      "new_weight": 0.7,
+      "mean_public_change": 1.7026892578909414e-05,
+      "mean_private_change": -7.465599514681984e-06,
+      "private_change_sd": 3.935587588807595e-05,
+      "private_improvement_fraction": 0.675,
+      "private_change_90th_percentile": 4.0530547270006154e-05
+    },
+    {
+      "scenario": "regional_mix",
+      "new_weight": 0.3,
+      "mean_public_change": -2.443797182607229e-06,
+      "mean_private_change": -6.638438373548182e-06,
+      "private_change_sd": 1.614801728210193e-05,
+      "private_improvement_fraction": 0.675,
+      "private_change_90th_percentile": 1.6318603001841404e-05
+    },
+    {
+      "scenario": "regional_mix",
+      "new_weight": 0.5,
+      "mean_public_change": 4.283462478517526e-06,
+      "mean_private_change": -2.9458971383416846e-06,
+      "private_change_sd": 2.6539376882611072e-05,
+      "private_improvement_fraction": 0.575,
+      "private_change_90th_percentile": 3.500740935839382e-05
+    },
+    {
+      "scenario": "regional_mix",
+      "new_weight": 0.7,
+      "mean_public_change": 1.7693931190555964e-05,
+      "mean_private_change": 7.2396600130453756e-06,
+      "private_change_sd": 3.757053511477142e-05,
+      "private_improvement_fraction": 0.5,
+      "private_change_90th_percentile": 6.31448749852319e-05
+    }
+  ]
+}

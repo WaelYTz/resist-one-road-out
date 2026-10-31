@@ -1,0 +1,7 @@
+{
+ "grad_probe": "m18_step",
+ "dir": "fire_bldfar",
+ "eps": 0.001,
+ "span": "m11_pocket",
+ "source": "features/new/cand_bld_far.parquet:bld_far_cw"
+}

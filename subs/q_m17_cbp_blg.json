@@ -1,0 +1,7 @@
+{
+ "grad_probe": "m17_robust",
+ "dir": "cbp_blg",
+ "eps": 0.001,
+ "span": "m11_pocket",
+ "source": "features/new/cand_blg_c5_urbsp.parquet:blg_c5_urbsp_cw"
+}

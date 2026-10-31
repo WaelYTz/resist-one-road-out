@@ -1,0 +1,65 @@
+11:26:21 graph d: nodes 760668 edges 889953 boundary-nodes 1454 bridges 174519 core nodes 561737 (0.738) pockets 74219
+11:26:24 eastern-ok {'schools_childcare': 3766, 'emergency': 1835, 'care_homes': 1245, 'rv_park_campground': 869, 'mobile_home_park': 171} parks in pockets 103
+11:26:30 graph d: nodes 731430 edges 856707 boundary-nodes 1851 bridges 156601 core nodes 543546 (0.743) pockets 61491
+11:26:34 maricopa-az {'schools_childcare': 4389, 'care_homes': 2366, 'emergency': 1533, 'rv_park_campground': 723, 'mobile_home_park': 432} parks in pockets 151
+11:26:37 graph d: nodes 305423 edges 344022 boundary-nodes 5029 bridges 89942 core nodes 204757 (0.670) pockets 32169
+11:26:38 northern-ca {'schools_childcare': 2326, 'emergency': 768, 'care_homes': 743, 'rv_park_campground': 556, 'mobile_home_park': 241} parks in pockets 99
+11:27:02 graph d: nodes 2741215 edges 3262198 boundary-nodes 5510 bridges 553652 core nodes 2081957 (0.760) pockets 223137
+11:27:22 south-central-tx {'schools_childcare': 20042, 'emergency': 8057, 'care_homes': 6429, 'rv_park_campground': 3617, 'mobile_home_park': 752} parks in pockets 570
+11:27:26 graph d: nodes 247929 edges 282570 boundary-nodes 3027 bridges 60108 core nodes 182512 (0.736) pockets 19898
+11:27:27 eastern-wa {'schools_childcare': 1414, 'emergency': 517, 'rv_park_campground': 483, 'care_homes': 458, 'mobile_home_park': 106} parks in pockets 81
+11:27:28 county-block bootstrap: 325 counties, B 2000 seed 20261029
+11:27:28 facility counts match 05_pocket_facilities.py
+11:27:28 mobile_home_park on network 1591 in pockets 365 in islands 13
+11:27:28 rv_park_campground on network 5311 in pockets 639 in islands 47
+11:27:28 islands 9283 of which class_filter 9138
+          part              group whp_q  where  n_on_network  n_inside  share  share_wilson_lo  share_wilson_hi  bldg_share  ratio_vs_buildings  ci_lo   ci_hi  n_boot  q4_vs_q1
+         parks   mobile_home_park   all pocket          1591       365 0.2294           0.2094           0.2507      0.0882              2.6015 2.1266  3.0989    2000       NaN
+         parks   mobile_home_park   all island          1591        13 0.0082           0.0048           0.0139      0.0022              3.6589 1.7383  5.5529    2000       NaN
+         parks   mobile_home_park    Q1 pocket           198        34 0.1717           0.1256           0.2304      0.0340              5.0456 3.2906  7.8912    2000       NaN
+         parks   mobile_home_park    Q1 island           198         0 0.0000           0.0000           0.0190      0.0006              0.0000 0.0000  0.0000    2000       NaN
+         parks   mobile_home_park    Q2 pocket           384       105 0.2734           0.2313           0.3201      0.0746              3.6675 2.6796  5.2283    2000       NaN
+         parks   mobile_home_park    Q2 island           384         2 0.0052           0.0014           0.0188      0.0013              3.8934 0.0000  9.5421    2000       NaN
+         parks   mobile_home_park    Q3 pocket           462        91 0.1970           0.1633           0.2357      0.0977              2.0157 1.4324  2.7216    2000       NaN
+         parks   mobile_home_park    Q3 island           462         7 0.0152           0.0074           0.0309      0.0022              6.8627 1.1370 13.4762    2000       NaN
+         parks   mobile_home_park    Q4 pocket           547       135 0.2468           0.2125           0.2846      0.1191              2.0725 1.6616  2.5106    2000       NaN
+         parks   mobile_home_park    Q4 island           547         4 0.0073           0.0028           0.0187      0.0038              1.9445 0.4396  3.9782    2000       NaN
+         parks   mobile_home_park Q1-Q3 pocket          1044       230 0.2203           0.1962           0.2464      0.0735              2.9974 2.3382  3.7620    2000       NaN
+         parks   mobile_home_park Q1-Q3 island          1044         9 0.0086           0.0045           0.0163      0.0015              5.7195 1.9738  9.9537    2000       NaN
+         parks rv_park_campground   all pocket          5311       639 0.1203           0.1118           0.1293      0.0882              1.3644 1.1286  1.6205    2000       NaN
+         parks rv_park_campground   all island          5311        47 0.0088           0.0067           0.0117      0.0022              3.9628 2.6216  5.3726    2000       NaN
+         parks rv_park_campground    Q1 pocket           234        22 0.0940           0.0629           0.1382      0.0340              2.7625 1.2100  4.0934    2000       NaN
+         parks rv_park_campground    Q1 island           234         1 0.0043           0.0008           0.0238      0.0006              6.9056 0.0000 21.1211    2000       NaN
+         parks rv_park_campground    Q2 pocket           599        71 0.1185           0.0950           0.1469      0.0746              1.5898 0.9967  2.4172    2000       NaN
+         parks rv_park_campground    Q2 island           599         4 0.0067           0.0026           0.0170      0.0013              4.9918 0.0000 14.1207    2000       NaN
+         parks rv_park_campground    Q3 pocket          1497       209 0.1396           0.1230           0.1581      0.0977              1.4288 1.0015  1.9497    2000       NaN
+         parks rv_park_campground    Q3 island          1497        14 0.0094           0.0056           0.0156      0.0022              4.2359 1.8743  7.2958    2000       NaN
+         parks rv_park_campground    Q4 pocket          2981       337 0.1130           0.1022           0.1249      0.1191              0.9493 0.8006  1.1360    2000       NaN
+         parks rv_park_campground    Q4 island          2981        28 0.0094           0.0065           0.0135      0.0038              2.4976 1.5296  3.5848    2000       NaN
+         parks rv_park_campground Q1-Q3 pocket          2330       302 0.1296           0.1166           0.1439      0.0735              1.7634 1.2970  2.2710    2000       NaN
+         parks rv_park_campground Q1-Q3 island          2330        19 0.0082           0.0052           0.0127      0.0015              5.4102 2.4701  8.7091    2000       NaN
+parks Q4 vs Q1   mobile_home_park Q4/Q1 pocket          1591       365    NaN              NaN              NaN         NaN                 NaN 0.9788  2.1324    2000    1.4373
+parks Q4 vs Q1   mobile_home_park Q4/Q1 island          1591        13    NaN              NaN              NaN         NaN                 NaN    NaN     NaN       0       inf
+parks Q4 vs Q1 rv_park_campground Q4/Q1 pocket          5311       639    NaN              NaN              NaN         NaN                 NaN 0.7969  2.8173    2000    1.2024
+parks Q4 vs Q1 rv_park_campground Q4/Q1 island          5311        47    NaN              NaN              NaN         NaN                 NaN 0.5605  3.4731    1232    2.1979
+                            measure                      comparison   ratio   ci_lo     ci_hi  n_boot  rate_a  rate_b
+       care_homes in pockets, share                    WHP Q4 vs Q1  4.8727  2.9177    9.0763    2000  0.0456  0.0094
+        emergency in pockets, share                    WHP Q4 vs Q1  6.0081  2.5262   19.5168    1999  0.0318  0.0053
+schools_childcare in pockets, share                    WHP Q4 vs Q1  3.6092  2.2501    6.5308    2000  0.0242  0.0067
+  residents of one-exit settlements             WHP Q4 vs WHP Q1-Q3  4.2258  2.5360    6.9115    2000  0.0062  0.0015
+  residents of one-exit settlements                WHP Q4 vs WHP Q1 48.3185 11.7554 1045.9400    1712  0.0062  0.0001
+  residents of one-exit settlements            tribal vs non-tribal  2.4782  1.0594    4.8894    2000  0.0059  0.0024
+  residents of one-exit settlements                  rural vs urban 13.6858  8.1952   21.7348    2000  0.0118  0.0009
+  residents of one-exit settlements          SVI-HT Q5 vs SVI-HT Q1  1.4319  0.7902    2.7988    2000  0.0024  0.0017
+           routing-island residents             WHP Q4 vs WHP Q1-Q3  2.2950  1.7729    2.9672    2000  0.0028  0.0012
+           routing-island residents                WHP Q4 vs WHP Q1  3.8697  2.7264    6.1796    2000  0.0028  0.0007
+           routing-island residents            tribal vs non-tribal  2.0379  1.2948    3.2081    2000  0.0031  0.0015
+           routing-island residents                  rural vs urban  3.1674  2.4217    4.0497    2000  0.0038  0.0012
+           routing-island residents          SVI-HT Q5 vs SVI-HT Q1  2.5049  1.5576    3.7869    2000  0.0025  0.0010
+                   pocket residents             WHP Q4 vs WHP Q1-Q3  1.6469  1.3172    2.0795    2000  0.1015  0.0616
+                   pocket residents                WHP Q4 vs WHP Q1  3.0982  2.3230    4.6033    2000  0.1015  0.0328
+                   pocket residents            tribal vs non-tribal  0.7163  0.5292    0.9802    2000  0.0522  0.0728
+                   pocket residents                  rural vs urban  1.7224  1.3634    2.1360    2000  0.1102  0.0640
+                   pocket residents          SVI-HT Q5 vs SVI-HT Q1  0.6706  0.5507    0.8622    2000  0.0543  0.0810
+                   pocket residents rural WHP Q4 vs rural WHP Q1-Q3  0.9618  0.7742    1.2166    2000  0.1086  0.1129
+                   pocket residents    urban WHP Q4 vs urban WHP Q1  2.9559  2.1401    4.5571    2000  0.0965  0.0326

@@ -1,0 +1,7 @@
+{
+ "grad_probe": "m13_grad4",
+ "dir": 6,
+ "eps": 0.001,
+ "span": "m11_pocket",
+ "dirs_from": "m12_blend"
+}

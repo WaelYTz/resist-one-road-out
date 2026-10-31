@@ -1,0 +1,271 @@
+23:46:34 graph d: nodes 760668 edges 889953 boundary-nodes 1454 bridges 174519 core nodes 561737 (0.738) pockets 74219
+23:46:39 eastern-ok pockets in parquet 15631, building count reproduced for 15631
+23:46:41 eastern-ok stations 552 on network 548 inside pockets>=50 20; affected outside residents 14353; 17s
+23:46:51 graph d: nodes 731430 edges 856707 boundary-nodes 1851 bridges 156601 core nodes 543546 (0.743) pockets 61491
+23:46:56 maricopa-az pockets in parquet 19309, building count reproduced for 19309
+23:46:58 maricopa-az stations 457 on network 447 inside pockets>=50 16; affected outside residents 48892; 16s
+23:47:02 graph d: nodes 305423 edges 344022 boundary-nodes 5029 bridges 89942 core nodes 204757 (0.670) pockets 32169
+23:47:04 northern-ca pockets in parquet 10797, building count reproduced for 10797
+23:47:05 northern-ca stations 281 on network 273 inside pockets>=50 13; affected outside residents 18578; 7s
+23:47:43 graph d: nodes 2741215 edges 3262198 boundary-nodes 5510 bridges 553652 core nodes 2081957 (0.760) pockets 223137
+23:48:08 south-central-tx pockets in parquet 73082, building count reproduced for 73082
+23:48:17 south-central-tx stations 2067 on network 2045 inside pockets>=50 46; affected outside residents 181779; 71s
+23:48:22 graph d: nodes 247929 edges 282570 boundary-nodes 3027 bridges 60108 core nodes 182512 (0.736) pockets 19898
+23:48:23 eastern-wa pockets in parquet 7487, building count reproduced for 7487
+23:48:24 eastern-wa stations 169 on network 166 inside pockets>=50 4; affected outside residents 3743; 5s
+research\discovery_plus\consequences.py:388: RuntimeWarning: divide by zero encountered in divide
+  ratio = bt["Q4"][1] / bt["Q1"][1]
+ACS cache: 49 files, 9767 tracts (acs2024_5yr, B08201 + B01001)
+tracts 9767; with housing units 9767; with ACS vehicles 9709
+
+building counts reproduced in the graph stage: 1.0000 of pockets
+
+=== A. Evacuation clearance bound through the single exit ===
+[NUM] pockets (>= 50 buildings, verifiable): 13,775
+[NUM] residents in them: 2,884,039
+[NUM] households (ACS-based estimate): 1,072,149
+[NUM] vehicles, low (1 per car-owning household): 1,029,641
+[NUM] vehicles, planning (all ACS vehicles): 2,098,550
+[NUM] vehicles per household, pockets (planning): 1.96
+         scope                               case  threshold_h  pockets   residents  share_of_scope_residents
+   all pockets                         optimistic          0.5       14  53938.9714                    0.0187
+   all pockets                         optimistic          1.0        2  13799.1258                    0.0048
+   all pockets                         optimistic          2.0        0      0.0000                    0.0000
+   all pockets         mid (<= 1.7 veh/household)          0.5      347 437301.9609                    0.1516
+   all pockets         mid (<= 1.7 veh/household)          1.0       79 170165.1519                    0.0590
+   all pockets         mid (<= 1.7 veh/household)          2.0        8  39620.5490                    0.0137
+   all pockets                           planning          0.5      465 518962.3120                    0.1799
+   all pockets                           planning          1.0      107 208246.9586                    0.0722
+   all pockets                           planning          2.0       12  49465.7448                    0.0172
+   all pockets                 all homes occupied          0.5      661 623922.1093                    0.2163
+   all pockets                 all homes occupied          1.0      157 259441.6715                    0.0900
+   all pockets                 all homes occupied          2.0       29  82488.9768                    0.0286
+   all pockets planning, with a second equal exit          1.0       12  49465.7448                    0.0172
+WHP Q4 pockets                         optimistic          0.5        3  10205.4311                    0.0102
+WHP Q4 pockets                         optimistic          1.0        0      0.0000                    0.0000
+WHP Q4 pockets                         optimistic          2.0        0      0.0000                    0.0000
+WHP Q4 pockets         mid (<= 1.7 veh/household)          0.5       90 108967.9223                    0.1091
+WHP Q4 pockets         mid (<= 1.7 veh/household)          1.0       20  39901.2708                    0.0399
+WHP Q4 pockets         mid (<= 1.7 veh/household)          2.0        2   7203.3478                    0.0072
+WHP Q4 pockets                           planning          0.5      139 141633.4433                    0.1418
+WHP Q4 pockets                           planning          1.0       34  58747.7769                    0.0588
+WHP Q4 pockets                           planning          2.0        4  11951.7112                    0.0120
+WHP Q4 pockets                 all homes occupied          0.5      229 185290.2089                    0.1855
+WHP Q4 pockets                 all homes occupied          1.0       52  74204.4963                    0.0743
+WHP Q4 pockets                 all homes occupied          2.0        9  20705.2497                    0.0207
+WHP Q4 pockets planning, with a second equal exit          1.0        4  11951.7112                    0.0120
+   action list                         optimistic          0.5        3  10205.4311                    0.0124
+   action list                         optimistic          1.0        0      0.0000                    0.0000
+   action list                         optimistic          2.0        0      0.0000                    0.0000
+   action list         mid (<= 1.7 veh/household)          0.5       62  76159.5636                    0.0923
+   action list         mid (<= 1.7 veh/household)          1.0       12  26530.5018                    0.0322
+   action list         mid (<= 1.7 veh/household)          2.0        2   7203.3478                    0.0087
+   action list                           planning          0.5      102 102909.5405                    0.1248
+   action list                           planning          1.0       23  41638.0218                    0.0505
+   action list                           planning          2.0        3  10205.4311                    0.0124
+   action list                 all homes occupied          0.5      167 135284.4016                    0.1640
+   action list                 all homes occupied          1.0       34  52037.0930                    0.0631
+   action list                 all homes occupied          2.0        6  16144.1145                    0.0196
+   action list planning, with a second equal exit          1.0        3  10205.4311                    0.0124
+[NUM] all pockets: residents behind an exit needing > 0.5 h (optimistic): 53,939
+[NUM] all pockets: pockets needing > 0.5 h (optimistic): 14
+[NUM] all pockets: residents behind an exit needing > 1 h (optimistic): 13,799
+[NUM] all pockets: pockets needing > 1 h (optimistic): 2
+[NUM] all pockets: residents behind an exit needing > 2 h (optimistic): 0
+[NUM] all pockets: pockets needing > 2 h (optimistic): 0
+[NUM] all pockets: residents behind an exit needing > 0.5 h (mid (<= 1.7 veh/household)): 437,302
+[NUM] all pockets: pockets needing > 0.5 h (mid (<= 1.7 veh/household)): 347
+[NUM] all pockets: residents behind an exit needing > 1 h (mid (<= 1.7 veh/household)): 170,165
+[NUM] all pockets: pockets needing > 1 h (mid (<= 1.7 veh/household)): 79
+[NUM] all pockets: residents behind an exit needing > 2 h (mid (<= 1.7 veh/household)): 39,621
+[NUM] all pockets: pockets needing > 2 h (mid (<= 1.7 veh/household)): 8
+[NUM] all pockets: residents behind an exit needing > 0.5 h (planning): 518,962
+[NUM] all pockets: pockets needing > 0.5 h (planning): 465
+[NUM] all pockets: residents behind an exit needing > 1 h (planning): 208,247
+[NUM] all pockets: pockets needing > 1 h (planning): 107
+[NUM] all pockets: residents behind an exit needing > 2 h (planning): 49,466
+[NUM] all pockets: pockets needing > 2 h (planning): 12
+[NUM] WHP Q4 pockets: residents behind an exit needing > 0.5 h (optimistic): 10,205
+[NUM] WHP Q4 pockets: pockets needing > 0.5 h (optimistic): 3
+[NUM] WHP Q4 pockets: residents behind an exit needing > 1 h (optimistic): 0
+[NUM] WHP Q4 pockets: pockets needing > 1 h (optimistic): 0
+[NUM] WHP Q4 pockets: residents behind an exit needing > 2 h (optimistic): 0
+[NUM] WHP Q4 pockets: pockets needing > 2 h (optimistic): 0
+[NUM] WHP Q4 pockets: residents behind an exit needing > 0.5 h (mid (<= 1.7 veh/household)): 108,968
+[NUM] WHP Q4 pockets: pockets needing > 0.5 h (mid (<= 1.7 veh/household)): 90
+[NUM] WHP Q4 pockets: residents behind an exit needing > 1 h (mid (<= 1.7 veh/household)): 39,901
+[NUM] WHP Q4 pockets: pockets needing > 1 h (mid (<= 1.7 veh/household)): 20
+[NUM] WHP Q4 pockets: residents behind an exit needing > 2 h (mid (<= 1.7 veh/household)): 7,203
+[NUM] WHP Q4 pockets: pockets needing > 2 h (mid (<= 1.7 veh/household)): 2
+[NUM] WHP Q4 pockets: residents behind an exit needing > 0.5 h (planning): 141,633
+[NUM] WHP Q4 pockets: pockets needing > 0.5 h (planning): 139
+[NUM] WHP Q4 pockets: residents behind an exit needing > 1 h (planning): 58,748
+[NUM] WHP Q4 pockets: pockets needing > 1 h (planning): 34
+[NUM] WHP Q4 pockets: residents behind an exit needing > 2 h (planning): 11,952
+[NUM] WHP Q4 pockets: pockets needing > 2 h (planning): 4
+[NUM] action list: residents behind an exit needing > 0.5 h (optimistic): 10,205
+[NUM] action list: pockets needing > 0.5 h (optimistic): 3
+[NUM] action list: residents behind an exit needing > 1 h (optimistic): 0
+[NUM] action list: pockets needing > 1 h (optimistic): 0
+[NUM] action list: residents behind an exit needing > 2 h (optimistic): 0
+[NUM] action list: pockets needing > 2 h (optimistic): 0
+[NUM] action list: residents behind an exit needing > 0.5 h (mid (<= 1.7 veh/household)): 76,160
+[NUM] action list: pockets needing > 0.5 h (mid (<= 1.7 veh/household)): 62
+[NUM] action list: residents behind an exit needing > 1 h (mid (<= 1.7 veh/household)): 26,531
+[NUM] action list: pockets needing > 1 h (mid (<= 1.7 veh/household)): 12
+[NUM] action list: residents behind an exit needing > 2 h (mid (<= 1.7 veh/household)): 7,203
+[NUM] action list: pockets needing > 2 h (mid (<= 1.7 veh/household)): 2
+[NUM] action list: residents behind an exit needing > 0.5 h (planning): 102,910
+[NUM] action list: pockets needing > 0.5 h (planning): 102
+[NUM] action list: residents behind an exit needing > 1 h (planning): 41,638
+[NUM] action list: pockets needing > 1 h (planning): 23
+[NUM] action list: residents behind an exit needing > 2 h (planning): 10,205
+[NUM] action list: pockets needing > 2 h (planning): 3
+[NUM] all pockets: residents > 1 h (planning) if a second equal exit existed: 49,466
+[NUM] action list: residents > 1 h (planning) if a second equal exit existed: 10,205
+[NUM] all pockets: resident-weighted median clearance, optimistic (min): 2.9
+[NUM] all pockets: resident-weighted 90th pct clearance, optimistic (min): 12.5
+[NUM] all pockets: resident-weighted median clearance, mid (min): 10.1
+[NUM] all pockets: resident-weighted 90th pct clearance, mid (min): 42.5
+[NUM] all pockets: resident-weighted median clearance, planning (min): 11.8
+[NUM] all pockets: resident-weighted 90th pct clearance, planning (min): 48.7
+[NUM] action list: resident-weighted median clearance, optimistic (min): 2.2
+[NUM] action list: resident-weighted 90th pct clearance, optimistic (min): 8.3
+[NUM] action list: resident-weighted median clearance, mid (min): 7.8
+[NUM] action list: resident-weighted 90th pct clearance, mid (min): 28.9
+[NUM] action list: resident-weighted median clearance, planning (min): 9.4
+[NUM] action list: resident-weighted 90th pct clearance, planning (min): 34.3
+[NUM] share of all Q1 residents behind an exit needing > 1 h (planning), %: 0.14
+[NUM]   CI low Q1 %: 0.03
+[NUM]   CI high Q1 %: 0.37
+[NUM] share of all Q4 residents behind an exit needing > 1 h (planning), %: 0.60
+[NUM]   CI low Q4 %: 0.39
+[NUM]   CI high Q4 %: 0.84
+[NUM] Q4 / Q1 ratio of residents behind an exit needing > 1 h (planning): 4.22
+[NUM]   CI low: 1.43
+[NUM]   CI high: 20.43
+[NUM] pockets of 1,000-4,999 residents: 204
+[NUM]   their residents: 309,140
+[NUM]   share of their residents behind > 1 h (planning), %: 60.9
+[NUM]   resident-weighted median clearance (planning, min): 66
+[NUM] multi-exit settlements (>= 2 exits) of 1,000-4,999 residents: 820
+[NUM]   their median number of exits: 8
+[NUM]   share of their residents behind > 1 h (planning, 1 lane per exit), %: 2.4
+[NUM]   resident-weighted median clearance (planning, min): 13
+
+Top 10 WHP-Q4 single-exit pockets by clearance bound (planning):
+[NUM] top1: Scottsdale | Maricopa AZ | tract 04013216849 | residents 3,443 | households 1,401 | exit North 105th Street (tertiary) | clearance 44-189 min (mid 150; all homes occupied 216) | OSM class nan | nearest station by road 2.1 km | inside: Cimarron Hills At Mcdowell Mountain Ranch
+[NUM] top2: Conroe | Montgomery TX | tract 48339690502 | residents 3,760 | households 1,424 | exit Old Conroe Road (tertiary) | clearance 44-172 min (mid 153; all homes occupied 275) | OSM class nan | nearest station by road 3.8 km | inside: The Magnolia Woods Assisted Living
+[NUM] top3: Cottonwood | Tehama CA | tract 06103000201 | residents 3,002 | households 1,105 | exit Lake California Drive (tertiary) | clearance 34-154 min (mid 119; all homes occupied 182) | OSM class c | nearest station by road 5.2 km | inside: Tehama County Fire Station 2
+[NUM] top4: Austin | Travis TX | tract 48453002216 | residents 2,347 | households 920 | exit Austin's Colony Boulevard (tertiary) | clearance 28-119 min (mid 99; all homes occupied 126) | OSM class nan | nearest station by road 1.2 km | inside: nan
+[NUM] top5: Wagoner | Wagoner OK | tract 40145030201 | residents 2,108 | households 877 | exit Whitehorn Cove Road (tertiary) | clearance 27-115 min (mid 94; all homes occupied 159) | OSM class a | nearest station by road 5.9 km | inside: Whitehorn Cove Fire And Rescue
+[NUM] top6: Phoenix | Maricopa AZ | tract 04013116730 | residents 1,966 | households 727 | exit West Chandler Boulevard (tertiary) | clearance 23-104 min (mid 78; all homes occupied 96) | OSM class nan | nearest station by road 6.9 km | inside: nan
+[NUM] top7: Tucson | Pima AZ | tract 04019004132 | residents 2,286 | households 740 | exit South Kolb Road (tertiary) | clearance 23-100 min (mid 79; all homes occupied 112) | OSM class nan | nearest station by road 6.0 km | inside: nan
+[NUM] top8: Mannford | Creek OK | tract 40037020706 | residents 1,780 | households 700 | exit Basin Road (tertiary) | clearance 21-92 min (mid 75; all homes occupied 102) | OSM class a | nearest station by road 0.6 km | inside: Alpha Sprouts Day School; Basin Fire Department; Miss Becky's In Home Child Care
+[NUM] top9: Bay City | Matagorda TX | tract 48321730503 | residents 1,484 | households 771 | exit Farm-to-Market Road 457 (secondary) | clearance 12-84 min (mid 83; all homes occupied 199) | OSM class c | nearest station by road 4.1 km | inside: Sargent Volunteer Fire Department
+[NUM] top10: Leander | Travis TX | tract 48453035900 | residents 1,353 | households 528 | exit Fulkes Road (residential) | clearance 17-80 min (mid 57; all homes occupied 75) | OSM class nan | nearest station by road 0.4 km | inside: nan
+
+=== B. Fire dispatch ===
+[NUM] all pockets: residents cut off if the single segment is blocked: 2,884,039
+[NUM] action list: residents cut off if the single segment is blocked: 824,713
+       pockets    residents  share_of_quartile_residents
+whp_q                                                   
+Q1        1065  300555.7562                       0.0330
+Q2        2667  696296.1565                       0.0654
+Q3        4068  888343.4563                       0.0820
+Q4        5972  998812.8090                       0.1015
+[NUM] cut off if blocked, WHP Q1: residents: 300,556
+[NUM] cut off if blocked, WHP Q2: residents: 696,296
+[NUM] cut off if blocked, WHP Q3: residents: 888,343
+[NUM] cut off if blocked, WHP Q4: residents: 998,813
+               pockets  residents  gt1h_plan  residents_gt1h_plan  median_road_km_to_station
+county                                                                                      
+Maricopa AZ        463    94151.5          2               5409.3                        3.0
+Montgomery TX      371    86302.8          3               6722.8                        4.2
+Pima AZ            268    60976.6          3               4693.8                        3.3
+Yavapai AZ         240    32722.5          1               1420.1                        5.4
+Smith TX           243    26003.8          0                  0.0                        4.5
+Shasta CA          134    24020.9          1               1576.2                        3.4
+Placer CA          133    23921.4          1               1020.9                        3.0
+Parker TX          147    23273.2          0                  0.0                        4.6
+Sacramento CA       71    18736.4          0                  0.0                        2.1
+Travis TX           65    17563.0          3               5164.5                        5.4
+[NUM] all pockets: resident-weighted median road km, nearest fire station to the single link: 3.2
+[NUM] all pockets: residents whose single link is > 5 road miles from any fire station: 338,640
+[NUM] all pockets: pockets whose single link is > 5 road miles from any fire station: 2,482
+[NUM] action list: resident-weighted median road km, nearest fire station to the single link: 4.0
+[NUM] action list: residents whose single link is > 5 road miles from any fire station: 147,060
+[NUM] action list: pockets whose single link is > 5 road miles from any fire station: 1,234
+[NUM] pockets with no road path to any station (unreached): 47
+[NUM] WHP Q4: pocket residents > 5 road miles from a station, %: 23.4
+[NUM] WHP Q4: other residents > 5 road miles from a station, %: 18.3
+[NUM] WHP all: pocket residents > 5 road miles from a station, %: 14.8
+[NUM] WHP all: other residents > 5 road miles from a station, %: 6.9
+[NUM] fire_department POIs (conf >= 0.5, de-duplicated): 3,526
+[NUM]   on the drivable network (<= 150 m): 3,479
+[NUM]   inside a single-exit pocket (>= 50 bldg): 99
+[NUM]   of which in WHP Q4 pockets: 70
+[NUM] residents outside pockets whose nearest station (road) is inside a pocket: 267,343
+[NUM]   stations inside pockets that are the nearest station for someone outside: 82
+[NUM]   their resident-weighted median road km to the nearest station, now: 3.5
+[NUM]   same, nearest station NOT itself behind a single segment: 6.5
+[NUM]   resident-weighted median added road km: 2.6
+[NUM]   residents whose nearest station would move > 5 km further: 75,856
+[NUM]   of the affected residents, in WHP Q4 tracts: 121,735
+[NUM] all pockets: resident-weighted median straight-line km, centroid to nearest station: 2.4
+[NUM] action list: single link flagged unpaved in Overture (pockets): 129
+
+=== C. Schools, care homes and stations behind a slow single exit (action list) ===
+[NUM] action list: n_care_homes (facilities): 84
+[NUM] action list: n_care_homes behind an exit needing > 30 min (planning): 12
+[NUM] action list: n_care_homes behind an exit needing > 1 h (planning): 5
+[NUM] action list: n_schools_childcare (facilities): 131
+[NUM] action list: n_schools_childcare behind an exit needing > 30 min (planning): 13
+[NUM] action list: n_schools_childcare behind an exit needing > 1 h (planning): 3
+[NUM] action list: n_emergency (facilities): 74
+[NUM] action list: n_emergency behind an exit needing > 30 min (planning): 10
+[NUM] action list: n_emergency behind an exit needing > 1 h (planning): 5
+
+=== D. IFC Appendix D, D107.1 screen (> 30 dwelling units, one access road) ===
+[NUM] IFC screen, all pockets, proxy buildings: pockets > 30: 13,775
+[NUM] IFC screen, all pockets, proxy buildings: residents in them: 2,884,039
+[NUM] IFC screen, all pockets, proxy buildings: dwellings in them: 1,562,885
+[NUM] IFC screen, all pockets, proxy ACS housing units: pockets > 30: 12,132
+[NUM] IFC screen, all pockets, proxy ACS housing units: residents in them: 2,788,273
+[NUM] IFC screen, all pockets, proxy ACS housing units: dwellings in them: 1,233,342
+[NUM] IFC screen, all pockets, proxy ACS households: pockets > 30: 11,046
+[NUM] IFC screen, all pockets, proxy ACS households: residents in them: 2,709,834
+[NUM] IFC screen, all pockets, proxy ACS households: dwellings in them: 1,011,294
+[NUM] IFC screen, WHP Q4 pockets, proxy buildings: pockets > 30: 5,972
+[NUM] IFC screen, WHP Q4 pockets, proxy buildings: residents in them: 998,813
+[NUM] IFC screen, WHP Q4 pockets, proxy buildings: dwellings in them: 679,741
+[NUM] IFC screen, WHP Q4 pockets, proxy ACS housing units: pockets > 30: 4,987
+[NUM] IFC screen, WHP Q4 pockets, proxy ACS housing units: residents in them: 942,358
+[NUM] IFC screen, WHP Q4 pockets, proxy ACS housing units: dwellings in them: 434,459
+[NUM] IFC screen, WHP Q4 pockets, proxy ACS households: pockets > 30: 4,300
+[NUM] IFC screen, WHP Q4 pockets, proxy ACS households: residents in them: 893,804
+[NUM] IFC screen, WHP Q4 pockets, proxy ACS households: dwellings in them: 339,021
+[NUM] IFC screen, action list, proxy buildings: pockets > 30: 5,095
+[NUM] IFC screen, action list, proxy buildings: residents in them: 824,713
+[NUM] IFC screen, action list, proxy buildings: dwellings in them: 559,085
+[NUM] IFC screen, action list, proxy ACS housing units: pockets > 30: 4,256
+[NUM] IFC screen, action list, proxy ACS housing units: residents in them: 776,128
+[NUM] IFC screen, action list, proxy ACS housing units: dwellings in them: 355,192
+[NUM] IFC screen, action list, proxy ACS households: pockets > 30: 3,658
+[NUM] IFC screen, action list, proxy ACS households: residents in them: 733,598
+[NUM] IFC screen, action list, proxy ACS households: dwellings in them: 277,710
+[NUM] IFC screen, extra pockets of 31-49 buildings (not in the finding's universe): 13,681
+[NUM]   their residents: 1,015,619
+10 largest WHP-Q4 single-exit pockets by ACS housing units (all > 30):
+[NUM] ifc1: Conroe | Montgomery TX | ~2,284 housing units (2,840 buildings) | residents 3,760 | exit Old Conroe Road
+[NUM] ifc2: Bay City | Matagorda TX | ~1,820 housing units (2,797 buildings) | residents 1,484 | exit Farm-to-Market Road 457
+[NUM] ifc3: Scottsdale | Maricopa AZ | ~1,604 housing units (1,634 buildings) | residents 3,443 | exit North 105th Street
+[NUM] ifc4: Cottonwood | Tehama CA | ~1,308 housing units (1,441 buildings) | residents 3,002 | exit Lake California Drive
+[NUM] ifc5: Wagoner | Wagoner OK | ~1,205 housing units (1,934 buildings) | residents 2,108 | exit Whitehorn Cove Road
+[NUM] ifc6: Redding | Shasta CA | ~985 housing units (437 buildings) | residents 1,576 | exit Peppertree Lane
+[NUM] ifc7: Austin | Travis TX | ~967 housing units (1,261 buildings) | residents 2,347 | exit Austin's Colony Boulevard
+[NUM] ifc8: Afton | Delaware OK | ~965 housing units (1,205 buildings) | residents 1,049 | exit East 310 Road
+[NUM] ifc9: Tucson | Pima AZ | ~827 housing units (737 buildings) | residents 2,286 | exit South Kolb Road
+[NUM] ifc10: Conroe | Montgomery TX | ~773 housing units (535 buildings) | residents 1,044 | exit La Salle Avenue
+
+wrote research\discovery_plus\out

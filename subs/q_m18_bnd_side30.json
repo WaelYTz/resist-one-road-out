@@ -1,0 +1,7 @@
+{
+ "grad_probe": "m18_step",
+ "dir": "bnd_side30",
+ "eps": 0.001,
+ "span": "m11_pocket",
+ "source": "features/new/cand_bnd_T_side30_inc.parquet:T_side30_inc"
+}

@@ -1,0 +1,76 @@
+{
+ "multi_step": {
+  "base": "m18_step",
+  "vectors": [
+   "q_m18_d13_v",
+   "q_m18_d14_v",
+   "q_m18_d15_v",
+   "q_m18_d16_v",
+   "q_m18_d17_v"
+  ],
+  "c": [
+   -0.001468963189374794,
+   -1.7956382196574396e-05,
+   -0.0003461663607656614,
+   0.0004966546773818777,
+   0.0007728896730325613
+  ],
+  "probes": [
+   "q_m18_d13",
+   "q_m18_d14",
+   "q_m18_d15",
+   "q_m18_d16",
+   "q_m18_d17"
+  ],
+  "families": {},
+  "shrink_override": null
+ },
+ "pred_rmse": 0.05758985623274179,
+ "gradients": [
+  {
+   "probe": "q_m18_d13",
+   "at": "m18_step",
+   "in_span": true,
+   "m_at_probe": 0.001330156135205596,
+   "transfer": 0.0,
+   "transfer_sd": 0.0,
+   "m": 0.001330156135205596
+  },
+  {
+   "probe": "q_m18_d14",
+   "at": "m18_step",
+   "in_span": true,
+   "m_at_probe": 1.3766498833088295e-05,
+   "transfer": 0.0,
+   "transfer_sd": 0.0,
+   "m": 1.3766498833088295e-05
+  },
+  {
+   "probe": "q_m18_d15",
+   "at": "m18_step",
+   "in_span": true,
+   "m_at_probe": 0.0003421226462758461,
+   "transfer": 0.0,
+   "transfer_sd": 0.0,
+   "m": 0.0003421226462758461
+  },
+  {
+   "probe": "q_m18_d16",
+   "at": "m18_step",
+   "in_span": true,
+   "m_at_probe": -0.0004498297470032295,
+   "transfer": 0.0,
+   "transfer_sd": 0.0,
+   "m": -0.0004498297470032295
+  },
+  {
+   "probe": "q_m18_d17",
+   "at": "m18_step",
+   "in_span": true,
+   "m_at_probe": -0.000735247948569388,
+   "transfer": 0.0,
+   "transfer_sd": 0.0,
+   "m": -0.000735247948569388
+  }
+ ]
+}

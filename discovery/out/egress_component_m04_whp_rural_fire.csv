@@ -1,0 +1,649 @@
+model,weight,scope,measure,value
+m04_whp_rural_fire,today,pooled,tracts,9767.0
+m04_whp_rural_fire,today,pooled,worst_decile_tracts,977.0
+m04_whp_rural_fire,today,pooled,pocket_residents_share_in_worst_decile,0.10290397976683253
+m04_whp_rural_fire,today,pooled,all_residents_share_in_worst_decile,0.08661755287022739
+m04_whp_rural_fire,today,pooled,whp_q4_pocket_residents_share_in_worst_decile,0.12558093663162898
+m04_whp_rural_fire,today,pooled,whp_q4_residents_share_in_worst_decile,0.14511847260422653
+m04_whp_rural_fire,today,pooled,rural_tracts_in_worst_decile,473.0
+m04_whp_rural_fire,today,pooled,tribal_tracts_in_worst_decile,404.0
+m04_whp_rural_fire,today,pooled,WHP Q4_tracts_in_worst_decile,408.0
+m04_whp_rural_fire,today,pooled,SVI Q5_tracts_in_worst_decile,273.0
+m04_whp_rural_fire,0.2,pooled,worst_decile_tracts,977.0
+m04_whp_rural_fire,0.2,pooled,changed_tracts,205.0
+m04_whp_rural_fire,0.2,pooled,changed_share_of_worst_decile,0.2098259979529171
+m04_whp_rural_fire,0.2,pooled,pocket_residents_share_in_worst_decile,0.21329799872821434
+m04_whp_rural_fire,0.2,pooled,all_residents_share_in_worst_decile,0.08804250450629483
+m04_whp_rural_fire,0.2,pooled,whp_q4_pocket_residents_share_in_worst_decile,0.2436402275972826
+m04_whp_rural_fire,0.2,pooled,whp_q4_residents_share_in_worst_decile,0.15125145428129846
+m04_whp_rural_fire,0.2,pooled,rural_tracts_in_worst_decile,478.0
+m04_whp_rural_fire,0.2,pooled,tribal_tracts_in_worst_decile,339.0
+m04_whp_rural_fire,0.2,pooled,WHP Q4_tracts_in_worst_decile,417.0
+m04_whp_rural_fire,0.2,pooled,SVI Q5_tracts_in_worst_decile,224.0
+m04_whp_rural_fire,0.2,pooled,rural_mean_rank_shift_pctpts,-0.28701844422298856
+m04_whp_rural_fire,0.2,pooled,tribal_mean_rank_shift_pctpts,-3.644913399169866
+m04_whp_rural_fire,0.2,pooled,WHP Q4_mean_rank_shift_pctpts,1.3738516503210338
+m04_whp_rural_fire,0.2,pooled,SVI Q5_mean_rank_shift_pctpts,-1.5696640987708554
+m04_whp_rural_fire,0.2,pooled,entering_n,205.0
+m04_whp_rural_fire,0.2,pooled,entering_mean_egress_gap,0.4585259349457631
+m04_whp_rural_fire,0.2,pooled,entering_mean_score_today,0.11286982439024391
+m04_whp_rural_fire,0.2,pooled,entering_share_rural,0.44390243902439025
+m04_whp_rural_fire,0.2,pooled,entering_share_tribal,0.06341463414634146
+m04_whp_rural_fire,0.2,pooled,entering_share_WHP Q4,0.4146341463414634
+m04_whp_rural_fire,0.2,pooled,entering_share_SVI Q5,0.15609756097560976
+m04_whp_rural_fire,0.2,pooled,entering_median_whp,53.58248219026577
+m04_whp_rural_fire,0.2,pooled,leaving_n,205.0
+m04_whp_rural_fire,0.2,pooled,leaving_mean_egress_gap,0.012691336700994904
+m04_whp_rural_fire,0.2,pooled,leaving_mean_score_today,0.1699670585365854
+m04_whp_rural_fire,0.2,pooled,leaving_share_rural,0.4195121951219512
+m04_whp_rural_fire,0.2,pooled,leaving_share_tribal,0.3804878048780488
+m04_whp_rural_fire,0.2,pooled,leaving_share_WHP Q4,0.37073170731707317
+m04_whp_rural_fire,0.2,pooled,leaving_share_SVI Q5,0.3951219512195122
+m04_whp_rural_fire,0.2,pooled,leaving_median_whp,47.116606993703535
+m04_whp_rural_fire,0.2,"pooled decile, eastern-ok",changed_tracts,12.0
+m04_whp_rural_fire,0.2,"pooled decile, eastern-wa",changed_tracts,6.0
+m04_whp_rural_fire,0.2,"pooled decile, maricopa-az",changed_tracts,30.0
+m04_whp_rural_fire,0.2,"pooled decile, northern-ca",changed_tracts,16.0
+m04_whp_rural_fire,0.2,"pooled decile, south-central-tx",changed_tracts,141.0
+m04_whp_rural_fire,1/4,pooled,worst_decile_tracts,977.0
+m04_whp_rural_fire,1/4,pooled,changed_tracts,273.0
+m04_whp_rural_fire,1/4,pooled,changed_share_of_worst_decile,0.27942681678607983
+m04_whp_rural_fire,1/4,pooled,pocket_residents_share_in_worst_decile,0.2491416230655728
+m04_whp_rural_fire,1/4,pooled,all_residents_share_in_worst_decile,0.08886125742093771
+m04_whp_rural_fire,1/4,pooled,whp_q4_pocket_residents_share_in_worst_decile,0.2935775631152602
+m04_whp_rural_fire,1/4,pooled,whp_q4_residents_share_in_worst_decile,0.15513939555557002
+m04_whp_rural_fire,1/4,pooled,rural_tracts_in_worst_decile,475.0
+m04_whp_rural_fire,1/4,pooled,tribal_tracts_in_worst_decile,315.0
+m04_whp_rural_fire,1/4,pooled,WHP Q4_tracts_in_worst_decile,423.0
+m04_whp_rural_fire,1/4,pooled,SVI Q5_tracts_in_worst_decile,213.0
+m04_whp_rural_fire,1/4,pooled,rural_mean_rank_shift_pctpts,-0.6837659074474379
+m04_whp_rural_fire,1/4,pooled,tribal_mean_rank_shift_pctpts,-4.742671885976238
+m04_whp_rural_fire,1/4,pooled,WHP Q4_mean_rank_shift_pctpts,1.4906049720712835
+m04_whp_rural_fire,1/4,pooled,SVI Q5_mean_rank_shift_pctpts,-1.8963411826638692
+m04_whp_rural_fire,1/4,pooled,entering_n,273.0
+m04_whp_rural_fire,1/4,pooled,entering_mean_egress_gap,0.4442194869425943
+m04_whp_rural_fire,1/4,pooled,entering_mean_score_today,0.1035075641025641
+m04_whp_rural_fire,1/4,pooled,entering_share_rural,0.43956043956043955
+m04_whp_rural_fire,1/4,pooled,entering_share_tribal,0.054945054945054944
+m04_whp_rural_fire,1/4,pooled,entering_share_WHP Q4,0.43956043956043955
+m04_whp_rural_fire,1/4,pooled,entering_share_SVI Q5,0.15384615384615385
+m04_whp_rural_fire,1/4,pooled,entering_median_whp,55.8892841480353
+m04_whp_rural_fire,1/4,pooled,leaving_n,273.0
+m04_whp_rural_fire,1/4,pooled,leaving_mean_egress_gap,0.01434115833587506
+m04_whp_rural_fire,1/4,pooled,leaving_mean_score_today,0.1742185641025641
+m04_whp_rural_fire,1/4,pooled,leaving_share_rural,0.43223443223443225
+m04_whp_rural_fire,1/4,pooled,leaving_share_tribal,0.38095238095238093
+m04_whp_rural_fire,1/4,pooled,leaving_share_WHP Q4,0.38461538461538464
+m04_whp_rural_fire,1/4,pooled,leaving_share_SVI Q5,0.37362637362637363
+m04_whp_rural_fire,1/4,pooled,leaving_median_whp,48.397032515354866
+m04_whp_rural_fire,1/4,"pooled decile, eastern-ok",changed_tracts,14.0
+m04_whp_rural_fire,1/4,"pooled decile, eastern-wa",changed_tracts,9.0
+m04_whp_rural_fire,1/4,"pooled decile, maricopa-az",changed_tracts,41.0
+m04_whp_rural_fire,1/4,"pooled decile, northern-ca",changed_tracts,21.0
+m04_whp_rural_fire,1/4,"pooled decile, south-central-tx",changed_tracts,188.0
+m04_whp_rural_fire,1/3,pooled,worst_decile_tracts,977.0
+m04_whp_rural_fire,1/3,pooled,changed_tracts,399.0
+m04_whp_rural_fire,1/3,pooled,changed_share_of_worst_decile,0.4083930399181167
+m04_whp_rural_fire,1/3,pooled,pocket_residents_share_in_worst_decile,0.31960731207623905
+m04_whp_rural_fire,1/3,pooled,all_residents_share_in_worst_decile,0.09109976746675152
+m04_whp_rural_fire,1/3,pooled,whp_q4_pocket_residents_share_in_worst_decile,0.3851835423749202
+m04_whp_rural_fire,1/3,pooled,whp_q4_residents_share_in_worst_decile,0.16376640360198344
+m04_whp_rural_fire,1/3,pooled,rural_tracts_in_worst_decile,453.0
+m04_whp_rural_fire,1/3,pooled,tribal_tracts_in_worst_decile,254.0
+m04_whp_rural_fire,1/3,pooled,WHP Q4_tracts_in_worst_decile,439.0
+m04_whp_rural_fire,1/3,pooled,SVI Q5_tracts_in_worst_decile,191.0
+m04_whp_rural_fire,1/3,pooled,rural_mean_rank_shift_pctpts,-1.4590583164671778
+m04_whp_rural_fire,1/3,pooled,tribal_mean_rank_shift_pctpts,-6.746155226815492
+m04_whp_rural_fire,1/3,pooled,WHP Q4_mean_rank_shift_pctpts,1.5714945112856233
+m04_whp_rural_fire,1/3,pooled,SVI Q5_mean_rank_shift_pctpts,-2.368002377983315
+m04_whp_rural_fire,1/3,pooled,entering_n,399.0
+m04_whp_rural_fire,1/3,pooled,entering_mean_egress_gap,0.4265016261451893
+m04_whp_rural_fire,1/3,pooled,entering_mean_score_today,0.08706358646616541
+m04_whp_rural_fire,1/3,pooled,entering_share_rural,0.39849624060150374
+m04_whp_rural_fire,1/3,pooled,entering_share_tribal,0.042606516290726815
+m04_whp_rural_fire,1/3,pooled,entering_share_WHP Q4,0.46616541353383456
+m04_whp_rural_fire,1/3,pooled,entering_share_SVI Q5,0.16541353383458646
+m04_whp_rural_fire,1/3,pooled,entering_median_whp,61.52549496789493
+m04_whp_rural_fire,1/3,pooled,leaving_n,399.0
+m04_whp_rural_fire,1/3,pooled,leaving_mean_egress_gap,0.016968016812199685
+m04_whp_rural_fire,1/3,pooled,leaving_mean_score_today,0.1829560426065163
+m04_whp_rural_fire,1/3,pooled,leaving_share_rural,0.44862155388471175
+m04_whp_rural_fire,1/3,pooled,leaving_share_tribal,0.41854636591478694
+m04_whp_rural_fire,1/3,pooled,leaving_share_WHP Q4,0.38847117794486213
+m04_whp_rural_fire,1/3,pooled,leaving_share_SVI Q5,0.37092731829573933
+m04_whp_rural_fire,1/3,pooled,leaving_median_whp,48.49506351740199
+m04_whp_rural_fire,1/3,"pooled decile, eastern-ok",changed_tracts,15.0
+m04_whp_rural_fire,1/3,"pooled decile, eastern-wa",changed_tracts,15.0
+m04_whp_rural_fire,1/3,"pooled decile, maricopa-az",changed_tracts,61.0
+m04_whp_rural_fire,1/3,"pooled decile, northern-ca",changed_tracts,28.0
+m04_whp_rural_fire,1/3,"pooled decile, south-central-tx",changed_tracts,280.0
+m04_whp_rural_fire,today,region eastern-ok,tracts,1191.0
+m04_whp_rural_fire,today,region eastern-ok,worst_decile_tracts,120.0
+m04_whp_rural_fire,today,region eastern-ok,pocket_residents_share_in_worst_decile,0.16788133140015546
+m04_whp_rural_fire,today,region eastern-ok,all_residents_share_in_worst_decile,0.10003550266320911
+m04_whp_rural_fire,today,region eastern-ok,whp_q4_pocket_residents_share_in_worst_decile,0.23016478081669264
+m04_whp_rural_fire,today,region eastern-ok,whp_q4_residents_share_in_worst_decile,0.11821982512516338
+m04_whp_rural_fire,today,region eastern-ok,rural_tracts_in_worst_decile,71.0
+m04_whp_rural_fire,today,region eastern-ok,tribal_tracts_in_worst_decile,103.0
+m04_whp_rural_fire,today,region eastern-ok,WHP Q4_tracts_in_worst_decile,35.0
+m04_whp_rural_fire,today,region eastern-ok,SVI Q5_tracts_in_worst_decile,20.0
+m04_whp_rural_fire,0.2,region eastern-ok,worst_decile_tracts,120.0
+m04_whp_rural_fire,0.2,region eastern-ok,changed_tracts,20.0
+m04_whp_rural_fire,0.2,region eastern-ok,changed_share_of_worst_decile,0.16666666666666666
+m04_whp_rural_fire,0.2,region eastern-ok,pocket_residents_share_in_worst_decile,0.25126960167325013
+m04_whp_rural_fire,0.2,region eastern-ok,all_residents_share_in_worst_decile,0.10239895111787546
+m04_whp_rural_fire,0.2,region eastern-ok,whp_q4_pocket_residents_share_in_worst_decile,0.38645819815472954
+m04_whp_rural_fire,0.2,region eastern-ok,whp_q4_residents_share_in_worst_decile,0.1285396110851583
+m04_whp_rural_fire,0.2,region eastern-ok,rural_tracts_in_worst_decile,69.0
+m04_whp_rural_fire,0.2,region eastern-ok,tribal_tracts_in_worst_decile,101.0
+m04_whp_rural_fire,0.2,region eastern-ok,WHP Q4_tracts_in_worst_decile,35.0
+m04_whp_rural_fire,0.2,region eastern-ok,SVI Q5_tracts_in_worst_decile,20.0
+m04_whp_rural_fire,0.2,region eastern-ok,rural_mean_rank_shift_pctpts,-0.010427528675703873
+m04_whp_rural_fire,0.2,region eastern-ok,tribal_mean_rank_shift_pctpts,-0.47121457278563605
+m04_whp_rural_fire,0.2,region eastern-ok,WHP Q4_mean_rank_shift_pctpts,-1.0590801205978573
+m04_whp_rural_fire,0.2,region eastern-ok,SVI Q5_mean_rank_shift_pctpts,-0.9712399811409714
+m04_whp_rural_fire,0.2,region eastern-ok,entering_n,20.0
+m04_whp_rural_fire,0.2,region eastern-ok,entering_mean_egress_gap,0.2784905700518529
+m04_whp_rural_fire,0.2,region eastern-ok,entering_mean_score_today,0.21788225000000003
+m04_whp_rural_fire,0.2,region eastern-ok,entering_share_rural,0.6
+m04_whp_rural_fire,0.2,region eastern-ok,entering_share_tribal,0.8
+m04_whp_rural_fire,0.2,region eastern-ok,entering_share_WHP Q4,0.35
+m04_whp_rural_fire,0.2,region eastern-ok,entering_share_SVI Q5,0.1
+m04_whp_rural_fire,0.2,region eastern-ok,entering_median_whp,54.10161038696611
+m04_whp_rural_fire,0.2,region eastern-ok,leaving_n,20.0
+m04_whp_rural_fire,0.2,region eastern-ok,leaving_mean_egress_gap,0.007797881810851001
+m04_whp_rural_fire,0.2,region eastern-ok,leaving_mean_score_today,0.25466335
+m04_whp_rural_fire,0.2,region eastern-ok,leaving_share_rural,0.7
+m04_whp_rural_fire,0.2,region eastern-ok,leaving_share_tribal,0.9
+m04_whp_rural_fire,0.2,region eastern-ok,leaving_share_WHP Q4,0.35
+m04_whp_rural_fire,0.2,region eastern-ok,leaving_share_SVI Q5,0.1
+m04_whp_rural_fire,0.2,region eastern-ok,leaving_median_whp,54.59817018813041
+m04_whp_rural_fire,1/4,region eastern-ok,worst_decile_tracts,120.0
+m04_whp_rural_fire,1/4,region eastern-ok,changed_tracts,29.0
+m04_whp_rural_fire,1/4,region eastern-ok,changed_share_of_worst_decile,0.24166666666666667
+m04_whp_rural_fire,1/4,region eastern-ok,pocket_residents_share_in_worst_decile,0.299798259961858
+m04_whp_rural_fire,1/4,region eastern-ok,all_residents_share_in_worst_decile,0.1028454085684175
+m04_whp_rural_fire,1/4,region eastern-ok,whp_q4_pocket_residents_share_in_worst_decile,0.4605632581180201
+m04_whp_rural_fire,1/4,region eastern-ok,whp_q4_residents_share_in_worst_decile,0.1269222783746927
+m04_whp_rural_fire,1/4,region eastern-ok,rural_tracts_in_worst_decile,70.0
+m04_whp_rural_fire,1/4,region eastern-ok,tribal_tracts_in_worst_decile,101.0
+m04_whp_rural_fire,1/4,region eastern-ok,WHP Q4_tracts_in_worst_decile,34.0
+m04_whp_rural_fire,1/4,region eastern-ok,SVI Q5_tracts_in_worst_decile,17.0
+m04_whp_rural_fire,1/4,region eastern-ok,rural_mean_rank_shift_pctpts,-0.1308552618127543
+m04_whp_rural_fire,1/4,region eastern-ok,tribal_mean_rank_shift_pctpts,-0.585207996241975
+m04_whp_rural_fire,1/4,region eastern-ok,WHP Q4_mean_rank_shift_pctpts,-1.4298543845018923
+m04_whp_rural_fire,1/4,region eastern-ok,SVI Q5_mean_rank_shift_pctpts,-1.2150206617300385
+m04_whp_rural_fire,1/4,region eastern-ok,entering_n,29.0
+m04_whp_rural_fire,1/4,region eastern-ok,entering_mean_egress_gap,0.32609410342224054
+m04_whp_rural_fire,1/4,region eastern-ok,entering_mean_score_today,0.19530603448275866
+m04_whp_rural_fire,1/4,region eastern-ok,entering_share_rural,0.6551724137931034
+m04_whp_rural_fire,1/4,region eastern-ok,entering_share_tribal,0.8275862068965517
+m04_whp_rural_fire,1/4,region eastern-ok,entering_share_WHP Q4,0.3103448275862069
+m04_whp_rural_fire,1/4,region eastern-ok,entering_share_SVI Q5,0.06896551724137931
+m04_whp_rural_fire,1/4,region eastern-ok,entering_median_whp,54.32795753615197
+m04_whp_rural_fire,1/4,region eastern-ok,leaving_n,29.0
+m04_whp_rural_fire,1/4,region eastern-ok,leaving_mean_egress_gap,0.01296642123514174
+m04_whp_rural_fire,1/4,region eastern-ok,leaving_mean_score_today,0.2570432413793103
+m04_whp_rural_fire,1/4,region eastern-ok,leaving_share_rural,0.6896551724137931
+m04_whp_rural_fire,1/4,region eastern-ok,leaving_share_tribal,0.896551724137931
+m04_whp_rural_fire,1/4,region eastern-ok,leaving_share_WHP Q4,0.3448275862068966
+m04_whp_rural_fire,1/4,region eastern-ok,leaving_share_SVI Q5,0.1724137931034483
+m04_whp_rural_fire,1/4,region eastern-ok,leaving_median_whp,50.3578765357734
+m04_whp_rural_fire,1/3,region eastern-ok,worst_decile_tracts,120.0
+m04_whp_rural_fire,1/3,region eastern-ok,changed_tracts,42.0
+m04_whp_rural_fire,1/3,region eastern-ok,changed_share_of_worst_decile,0.35
+m04_whp_rural_fire,1/3,region eastern-ok,pocket_residents_share_in_worst_decile,0.35527780224378985
+m04_whp_rural_fire,1/3,region eastern-ok,all_residents_share_in_worst_decile,0.10672166777962677
+m04_whp_rural_fire,1/3,region eastern-ok,whp_q4_pocket_residents_share_in_worst_decile,0.5488227275528006
+m04_whp_rural_fire,1/3,region eastern-ok,whp_q4_residents_share_in_worst_decile,0.13215059243215696
+m04_whp_rural_fire,1/3,region eastern-ok,rural_tracts_in_worst_decile,72.0
+m04_whp_rural_fire,1/3,region eastern-ok,tribal_tracts_in_worst_decile,101.0
+m04_whp_rural_fire,1/3,region eastern-ok,WHP Q4_tracts_in_worst_decile,33.0
+m04_whp_rural_fire,1/3,region eastern-ok,SVI Q5_tracts_in_worst_decile,16.0
+m04_whp_rural_fire,1/3,region eastern-ok,rural_mean_rank_shift_pctpts,-0.4952053814226417
+m04_whp_rural_fire,1/3,region eastern-ok,tribal_mean_rank_shift_pctpts,-0.8400229657080223
+m04_whp_rural_fire,1/3,region eastern-ok,WHP Q4_mean_rank_shift_pctpts,-2.299057027391109
+m04_whp_rural_fire,1/3,region eastern-ok,SVI Q5_mean_rank_shift_pctpts,-1.6521063871092994
+m04_whp_rural_fire,1/3,region eastern-ok,entering_n,42.0
+m04_whp_rural_fire,1/3,region eastern-ok,entering_mean_egress_gap,0.29031656695115227
+m04_whp_rural_fire,1/3,region eastern-ok,entering_mean_score_today,0.19476583333333336
+m04_whp_rural_fire,1/3,region eastern-ok,entering_share_rural,0.6428571428571429
+m04_whp_rural_fire,1/3,region eastern-ok,entering_share_tribal,0.8333333333333334
+m04_whp_rural_fire,1/3,region eastern-ok,entering_share_WHP Q4,0.3333333333333333
+m04_whp_rural_fire,1/3,region eastern-ok,entering_share_SVI Q5,0.07142857142857142
+m04_whp_rural_fire,1/3,region eastern-ok,entering_median_whp,54.33352647003338
+m04_whp_rural_fire,1/3,region eastern-ok,leaving_n,42.0
+m04_whp_rural_fire,1/3,region eastern-ok,leaving_mean_egress_gap,0.009905386090931202
+m04_whp_rural_fire,1/3,region eastern-ok,leaving_mean_score_today,0.2635573095238095
+m04_whp_rural_fire,1/3,region eastern-ok,leaving_share_rural,0.6190476190476191
+m04_whp_rural_fire,1/3,region eastern-ok,leaving_share_tribal,0.8809523809523809
+m04_whp_rural_fire,1/3,region eastern-ok,leaving_share_WHP Q4,0.38095238095238093
+m04_whp_rural_fire,1/3,region eastern-ok,leaving_share_SVI Q5,0.16666666666666666
+m04_whp_rural_fire,1/3,region eastern-ok,leaving_median_whp,54.59817018813041
+m04_whp_rural_fire,today,region eastern-wa,tracts,414.0
+m04_whp_rural_fire,today,region eastern-wa,worst_decile_tracts,42.0
+m04_whp_rural_fire,today,region eastern-wa,pocket_residents_share_in_worst_decile,0.11737253509130392
+m04_whp_rural_fire,today,region eastern-wa,all_residents_share_in_worst_decile,0.0840709468626056
+m04_whp_rural_fire,today,region eastern-wa,whp_q4_pocket_residents_share_in_worst_decile,0.16377402739125432
+m04_whp_rural_fire,today,region eastern-wa,whp_q4_residents_share_in_worst_decile,0.15424389216512216
+m04_whp_rural_fire,today,region eastern-wa,rural_tracts_in_worst_decile,26.0
+m04_whp_rural_fire,today,region eastern-wa,tribal_tracts_in_worst_decile,0.0
+m04_whp_rural_fire,today,region eastern-wa,WHP Q4_tracts_in_worst_decile,29.0
+m04_whp_rural_fire,today,region eastern-wa,SVI Q5_tracts_in_worst_decile,7.0
+m04_whp_rural_fire,0.2,region eastern-wa,worst_decile_tracts,42.0
+m04_whp_rural_fire,0.2,region eastern-wa,changed_tracts,10.0
+m04_whp_rural_fire,0.2,region eastern-wa,changed_share_of_worst_decile,0.23809523809523808
+m04_whp_rural_fire,0.2,region eastern-wa,pocket_residents_share_in_worst_decile,0.19562759027838184
+m04_whp_rural_fire,0.2,region eastern-wa,all_residents_share_in_worst_decile,0.08062951237300356
+m04_whp_rural_fire,0.2,region eastern-wa,whp_q4_pocket_residents_share_in_worst_decile,0.2694717137073791
+m04_whp_rural_fire,0.2,region eastern-wa,whp_q4_residents_share_in_worst_decile,0.14630972439523407
+m04_whp_rural_fire,0.2,region eastern-wa,rural_tracts_in_worst_decile,29.0
+m04_whp_rural_fire,0.2,region eastern-wa,tribal_tracts_in_worst_decile,0.0
+m04_whp_rural_fire,0.2,region eastern-wa,WHP Q4_tracts_in_worst_decile,30.0
+m04_whp_rural_fire,0.2,region eastern-wa,SVI Q5_tracts_in_worst_decile,6.0
+m04_whp_rural_fire,0.2,region eastern-wa,rural_mean_rank_shift_pctpts,0.9513506087613554
+m04_whp_rural_fire,0.2,region eastern-wa,tribal_mean_rank_shift_pctpts,-1.5889830508474585
+m04_whp_rural_fire,0.2,region eastern-wa,WHP Q4_mean_rank_shift_pctpts,1.6729033678186225
+m04_whp_rural_fire,0.2,region eastern-wa,SVI Q5_mean_rank_shift_pctpts,-0.39663322956301184
+m04_whp_rural_fire,0.2,region eastern-wa,entering_n,10.0
+m04_whp_rural_fire,0.2,region eastern-wa,entering_mean_egress_gap,0.2620176446257042
+m04_whp_rural_fire,0.2,region eastern-wa,entering_mean_score_today,0.15178589999999997
+m04_whp_rural_fire,0.2,region eastern-wa,entering_share_rural,1.0
+m04_whp_rural_fire,0.2,region eastern-wa,entering_share_tribal,0.0
+m04_whp_rural_fire,0.2,region eastern-wa,entering_share_WHP Q4,0.8
+m04_whp_rural_fire,0.2,region eastern-wa,entering_share_SVI Q5,0.1
+m04_whp_rural_fire,0.2,region eastern-wa,entering_median_whp,356.6069447504259
+m04_whp_rural_fire,0.2,region eastern-wa,leaving_n,10.0
+m04_whp_rural_fire,0.2,region eastern-wa,leaving_mean_egress_gap,0.02147144429753157
+m04_whp_rural_fire,0.2,region eastern-wa,leaving_mean_score_today,0.18219960000000002
+m04_whp_rural_fire,0.2,region eastern-wa,leaving_share_rural,0.7
+m04_whp_rural_fire,0.2,region eastern-wa,leaving_share_tribal,0.0
+m04_whp_rural_fire,0.2,region eastern-wa,leaving_share_WHP Q4,0.7
+m04_whp_rural_fire,0.2,region eastern-wa,leaving_share_SVI Q5,0.2
+m04_whp_rural_fire,0.2,region eastern-wa,leaving_median_whp,183.1886262729025
+m04_whp_rural_fire,1/4,region eastern-wa,worst_decile_tracts,42.0
+m04_whp_rural_fire,1/4,region eastern-wa,changed_tracts,11.0
+m04_whp_rural_fire,1/4,region eastern-wa,changed_share_of_worst_decile,0.2619047619047619
+m04_whp_rural_fire,1/4,region eastern-wa,pocket_residents_share_in_worst_decile,0.20523680551242704
+m04_whp_rural_fire,1/4,region eastern-wa,all_residents_share_in_worst_decile,0.0804046950445371
+m04_whp_rural_fire,1/4,region eastern-wa,whp_q4_pocket_residents_share_in_worst_decile,0.28524482719446553
+m04_whp_rural_fire,1/4,region eastern-wa,whp_q4_residents_share_in_worst_decile,0.14574256829943436
+m04_whp_rural_fire,1/4,region eastern-wa,rural_tracts_in_worst_decile,29.0
+m04_whp_rural_fire,1/4,region eastern-wa,tribal_tracts_in_worst_decile,0.0
+m04_whp_rural_fire,1/4,region eastern-wa,WHP Q4_tracts_in_worst_decile,30.0
+m04_whp_rural_fire,1/4,region eastern-wa,SVI Q5_tracts_in_worst_decile,6.0
+m04_whp_rural_fire,1/4,region eastern-wa,rural_mean_rank_shift_pctpts,1.0131712259371837
+m04_whp_rural_fire,1/4,region eastern-wa,tribal_mean_rank_shift_pctpts,-1.7100484261501216
+m04_whp_rural_fire,1/4,region eastern-wa,WHP Q4_mean_rank_shift_pctpts,2.0553598943429456
+m04_whp_rural_fire,1/4,region eastern-wa,SVI Q5_mean_rank_shift_pctpts,-0.4819554940620315
+m04_whp_rural_fire,1/4,region eastern-wa,entering_n,11.0
+m04_whp_rural_fire,1/4,region eastern-wa,entering_mean_egress_gap,0.2743869431647748
+m04_whp_rural_fire,1/4,region eastern-wa,entering_mean_score_today,0.1452613636363636
+m04_whp_rural_fire,1/4,region eastern-wa,entering_share_rural,1.0
+m04_whp_rural_fire,1/4,region eastern-wa,entering_share_tribal,0.0
+m04_whp_rural_fire,1/4,region eastern-wa,entering_share_WHP Q4,0.8181818181818182
+m04_whp_rural_fire,1/4,region eastern-wa,entering_share_SVI Q5,0.09090909090909091
+m04_whp_rural_fire,1/4,region eastern-wa,entering_median_whp,421.3444480911783
+m04_whp_rural_fire,1/4,region eastern-wa,leaving_n,11.0
+m04_whp_rural_fire,1/4,region eastern-wa,leaving_mean_egress_gap,0.026234370848995645
+m04_whp_rural_fire,1/4,region eastern-wa,leaving_mean_score_today,0.18221572727272728
+m04_whp_rural_fire,1/4,region eastern-wa,leaving_share_rural,0.7272727272727273
+m04_whp_rural_fire,1/4,region eastern-wa,leaving_share_tribal,0.0
+m04_whp_rural_fire,1/4,region eastern-wa,leaving_share_WHP Q4,0.7272727272727273
+m04_whp_rural_fire,1/4,region eastern-wa,leaving_share_SVI Q5,0.18181818181818182
+m04_whp_rural_fire,1/4,region eastern-wa,leaving_median_whp,202.96061304333085
+m04_whp_rural_fire,1/3,region eastern-wa,worst_decile_tracts,42.0
+m04_whp_rural_fire,1/3,region eastern-wa,changed_tracts,19.0
+m04_whp_rural_fire,1/3,region eastern-wa,changed_share_of_worst_decile,0.4523809523809524
+m04_whp_rural_fire,1/3,region eastern-wa,pocket_residents_share_in_worst_decile,0.2987880707465298
+m04_whp_rural_fire,1/3,region eastern-wa,all_residents_share_in_worst_decile,0.08238571139776149
+m04_whp_rural_fire,1/3,region eastern-wa,whp_q4_pocket_residents_share_in_worst_decile,0.4411239078491048
+m04_whp_rural_fire,1/3,region eastern-wa,whp_q4_residents_share_in_worst_decile,0.17006408713443255
+m04_whp_rural_fire,1/3,region eastern-wa,rural_tracts_in_worst_decile,30.0
+m04_whp_rural_fire,1/3,region eastern-wa,tribal_tracts_in_worst_decile,0.0
+m04_whp_rural_fire,1/3,region eastern-wa,WHP Q4_tracts_in_worst_decile,34.0
+m04_whp_rural_fire,1/3,region eastern-wa,SVI Q5_tracts_in_worst_decile,4.0
+m04_whp_rural_fire,1/3,region eastern-wa,rural_mean_rank_shift_pctpts,0.9582195662253364
+m04_whp_rural_fire,1/3,region eastern-wa,tribal_mean_rank_shift_pctpts,-2.088377723970945
+m04_whp_rural_fire,1/3,region eastern-wa,WHP Q4_mean_rank_shift_pctpts,2.4570768214836014
+m04_whp_rural_fire,1/3,region eastern-wa,SVI Q5_mean_rank_shift_pctpts,-0.4289173296437218
+m04_whp_rural_fire,1/3,region eastern-wa,entering_n,19.0
+m04_whp_rural_fire,1/3,region eastern-wa,entering_mean_egress_gap,0.2955305168181964
+m04_whp_rural_fire,1/3,region eastern-wa,entering_mean_score_today,0.12129489473684209
+m04_whp_rural_fire,1/3,region eastern-wa,entering_share_rural,0.8421052631578947
+m04_whp_rural_fire,1/3,region eastern-wa,entering_share_tribal,0.0
+m04_whp_rural_fire,1/3,region eastern-wa,entering_share_WHP Q4,0.8947368421052632
+m04_whp_rural_fire,1/3,region eastern-wa,entering_share_SVI Q5,0.10526315789473684
+m04_whp_rural_fire,1/3,region eastern-wa,entering_median_whp,291.8694414096735
+m04_whp_rural_fire,1/3,region eastern-wa,leaving_n,19.0
+m04_whp_rural_fire,1/3,region eastern-wa,leaving_mean_egress_gap,0.02615832051585262
+m04_whp_rural_fire,1/3,region eastern-wa,leaving_mean_score_today,0.1935276315789474
+m04_whp_rural_fire,1/3,region eastern-wa,leaving_share_rural,0.631578947368421
+m04_whp_rural_fire,1/3,region eastern-wa,leaving_share_tribal,0.0
+m04_whp_rural_fire,1/3,region eastern-wa,leaving_share_WHP Q4,0.631578947368421
+m04_whp_rural_fire,1/3,region eastern-wa,leaving_share_SVI Q5,0.2631578947368421
+m04_whp_rural_fire,1/3,region eastern-wa,leaving_median_whp,110.46141493355155
+m04_whp_rural_fire,today,region maricopa-az,tracts,1582.0
+m04_whp_rural_fire,today,region maricopa-az,worst_decile_tracts,159.0
+m04_whp_rural_fire,today,region maricopa-az,pocket_residents_share_in_worst_decile,0.18631131486271757
+m04_whp_rural_fire,today,region maricopa-az,all_residents_share_in_worst_decile,0.08770975951843746
+m04_whp_rural_fire,today,region maricopa-az,whp_q4_pocket_residents_share_in_worst_decile,0.22223177798424945
+m04_whp_rural_fire,today,region maricopa-az,whp_q4_residents_share_in_worst_decile,0.13707370596919138
+m04_whp_rural_fire,today,region maricopa-az,rural_tracts_in_worst_decile,65.0
+m04_whp_rural_fire,today,region maricopa-az,tribal_tracts_in_worst_decile,10.0
+m04_whp_rural_fire,today,region maricopa-az,WHP Q4_tracts_in_worst_decile,122.0
+m04_whp_rural_fire,today,region maricopa-az,SVI Q5_tracts_in_worst_decile,33.0
+m04_whp_rural_fire,0.2,region maricopa-az,worst_decile_tracts,159.0
+m04_whp_rural_fire,0.2,region maricopa-az,changed_tracts,25.0
+m04_whp_rural_fire,0.2,region maricopa-az,changed_share_of_worst_decile,0.15723270440251572
+m04_whp_rural_fire,0.2,region maricopa-az,pocket_residents_share_in_worst_decile,0.27227187561242466
+m04_whp_rural_fire,0.2,region maricopa-az,all_residents_share_in_worst_decile,0.08742488829930066
+m04_whp_rural_fire,0.2,region maricopa-az,whp_q4_pocket_residents_share_in_worst_decile,0.32655110722647773
+m04_whp_rural_fire,0.2,region maricopa-az,whp_q4_residents_share_in_worst_decile,0.15063166762482463
+m04_whp_rural_fire,0.2,region maricopa-az,rural_tracts_in_worst_decile,65.0
+m04_whp_rural_fire,0.2,region maricopa-az,tribal_tracts_in_worst_decile,12.0
+m04_whp_rural_fire,0.2,region maricopa-az,WHP Q4_tracts_in_worst_decile,131.0
+m04_whp_rural_fire,0.2,region maricopa-az,SVI Q5_tracts_in_worst_decile,33.0
+m04_whp_rural_fire,0.2,region maricopa-az,rural_mean_rank_shift_pctpts,-0.8661133164922404
+m04_whp_rural_fire,0.2,region maricopa-az,tribal_mean_rank_shift_pctpts,-0.36583072636203595
+m04_whp_rural_fire,0.2,region maricopa-az,WHP Q4_mean_rank_shift_pctpts,-0.13483569295796013
+m04_whp_rural_fire,0.2,region maricopa-az,SVI Q5_mean_rank_shift_pctpts,0.8868980343768038
+m04_whp_rural_fire,0.2,region maricopa-az,entering_n,25.0
+m04_whp_rural_fire,0.2,region maricopa-az,entering_mean_egress_gap,0.4715053378689095
+m04_whp_rural_fire,0.2,region maricopa-az,entering_mean_score_today,0.07260504
+m04_whp_rural_fire,0.2,region maricopa-az,entering_share_rural,0.24
+m04_whp_rural_fire,0.2,region maricopa-az,entering_share_tribal,0.08
+m04_whp_rural_fire,0.2,region maricopa-az,entering_share_WHP Q4,0.88
+m04_whp_rural_fire,0.2,region maricopa-az,entering_share_SVI Q5,0.08
+m04_whp_rural_fire,0.2,region maricopa-az,entering_median_whp,243.87999872394647
+m04_whp_rural_fire,0.2,region maricopa-az,leaving_n,25.0
+m04_whp_rural_fire,0.2,region maricopa-az,leaving_mean_egress_gap,0.02535087117328646
+m04_whp_rural_fire,0.2,region maricopa-az,leaving_mean_score_today,0.13929884
+m04_whp_rural_fire,0.2,region maricopa-az,leaving_share_rural,0.24
+m04_whp_rural_fire,0.2,region maricopa-az,leaving_share_tribal,0.0
+m04_whp_rural_fire,0.2,region maricopa-az,leaving_share_WHP Q4,0.52
+m04_whp_rural_fire,0.2,region maricopa-az,leaving_share_SVI Q5,0.08
+m04_whp_rural_fire,0.2,region maricopa-az,leaving_median_whp,73.46128936091498
+m04_whp_rural_fire,1/4,region maricopa-az,worst_decile_tracts,159.0
+m04_whp_rural_fire,1/4,region maricopa-az,changed_tracts,35.0
+m04_whp_rural_fire,1/4,region maricopa-az,changed_share_of_worst_decile,0.22012578616352202
+m04_whp_rural_fire,1/4,region maricopa-az,pocket_residents_share_in_worst_decile,0.3046977772697441
+m04_whp_rural_fire,1/4,region maricopa-az,all_residents_share_in_worst_decile,0.08683001906911593
+m04_whp_rural_fire,1/4,region maricopa-az,whp_q4_pocket_residents_share_in_worst_decile,0.37036083801179887
+m04_whp_rural_fire,1/4,region maricopa-az,whp_q4_residents_share_in_worst_decile,0.15403198708158888
+m04_whp_rural_fire,1/4,region maricopa-az,rural_tracts_in_worst_decile,63.0
+m04_whp_rural_fire,1/4,region maricopa-az,tribal_tracts_in_worst_decile,11.0
+m04_whp_rural_fire,1/4,region maricopa-az,WHP Q4_tracts_in_worst_decile,134.0
+m04_whp_rural_fire,1/4,region maricopa-az,SVI Q5_tracts_in_worst_decile,31.0
+m04_whp_rural_fire,1/4,region maricopa-az,rural_mean_rank_shift_pctpts,-1.3919123952767334
+m04_whp_rural_fire,1/4,region maricopa-az,tribal_mean_rank_shift_pctpts,-0.676957792707319
+m04_whp_rural_fire,1/4,region maricopa-az,WHP Q4_mean_rank_shift_pctpts,0.021000367506431434
+m04_whp_rural_fire,1/4,region maricopa-az,SVI Q5_mean_rank_shift_pctpts,0.8753192798360308
+m04_whp_rural_fire,1/4,region maricopa-az,entering_n,35.0
+m04_whp_rural_fire,1/4,region maricopa-az,entering_mean_egress_gap,0.4490937736662295
+m04_whp_rural_fire,1/4,region maricopa-az,entering_mean_score_today,0.0658122
+m04_whp_rural_fire,1/4,region maricopa-az,entering_share_rural,0.3142857142857143
+m04_whp_rural_fire,1/4,region maricopa-az,entering_share_tribal,0.08571428571428572
+m04_whp_rural_fire,1/4,region maricopa-az,entering_share_WHP Q4,0.9142857142857143
+m04_whp_rural_fire,1/4,region maricopa-az,entering_share_SVI Q5,0.11428571428571428
+m04_whp_rural_fire,1/4,region maricopa-az,entering_median_whp,239.0438993976218
+m04_whp_rural_fire,1/4,region maricopa-az,leaving_n,35.0
+m04_whp_rural_fire,1/4,region maricopa-az,leaving_mean_egress_gap,0.029219067388314597
+m04_whp_rural_fire,1/4,region maricopa-az,leaving_mean_score_today,0.14330305714285715
+m04_whp_rural_fire,1/4,region maricopa-az,leaving_share_rural,0.37142857142857144
+m04_whp_rural_fire,1/4,region maricopa-az,leaving_share_tribal,0.05714285714285714
+m04_whp_rural_fire,1/4,region maricopa-az,leaving_share_WHP Q4,0.5714285714285714
+m04_whp_rural_fire,1/4,region maricopa-az,leaving_share_SVI Q5,0.17142857142857143
+m04_whp_rural_fire,1/4,region maricopa-az,leaving_median_whp,108.96878052291385
+m04_whp_rural_fire,1/3,region maricopa-az,worst_decile_tracts,159.0
+m04_whp_rural_fire,1/3,region maricopa-az,changed_tracts,51.0
+m04_whp_rural_fire,1/3,region maricopa-az,changed_share_of_worst_decile,0.32075471698113206
+m04_whp_rural_fire,1/3,region maricopa-az,pocket_residents_share_in_worst_decile,0.34947118421150886
+m04_whp_rural_fire,1/3,region maricopa-az,all_residents_share_in_worst_decile,0.08728517728162623
+m04_whp_rural_fire,1/3,region maricopa-az,whp_q4_pocket_residents_share_in_worst_decile,0.42628189827380036
+m04_whp_rural_fire,1/3,region maricopa-az,whp_q4_residents_share_in_worst_decile,0.15999719718890787
+m04_whp_rural_fire,1/3,region maricopa-az,rural_tracts_in_worst_decile,58.0
+m04_whp_rural_fire,1/3,region maricopa-az,tribal_tracts_in_worst_decile,9.0
+m04_whp_rural_fire,1/3,region maricopa-az,WHP Q4_tracts_in_worst_decile,139.0
+m04_whp_rural_fire,1/3,region maricopa-az,SVI Q5_tracts_in_worst_decile,26.0
+m04_whp_rural_fire,1/3,region maricopa-az,rural_mean_rank_shift_pctpts,-2.4605844712711917
+m04_whp_rural_fire,1/3,region maricopa-az,tribal_mean_rank_shift_pctpts,-1.4701608629502374
+m04_whp_rural_fire,1/3,region maricopa-az,WHP Q4_mean_rank_shift_pctpts,0.24800434007595135
+m04_whp_rural_fire,1/3,region maricopa-az,SVI Q5_mean_rank_shift_pctpts,0.74881706604729
+m04_whp_rural_fire,1/3,region maricopa-az,entering_n,51.0
+m04_whp_rural_fire,1/3,region maricopa-az,entering_mean_egress_gap,0.423725712213373
+m04_whp_rural_fire,1/3,region maricopa-az,entering_mean_score_today,0.05731152941176471
+m04_whp_rural_fire,1/3,region maricopa-az,entering_share_rural,0.2549019607843137
+m04_whp_rural_fire,1/3,region maricopa-az,entering_share_tribal,0.058823529411764705
+m04_whp_rural_fire,1/3,region maricopa-az,entering_share_WHP Q4,0.9215686274509803
+m04_whp_rural_fire,1/3,region maricopa-az,entering_share_SVI Q5,0.09803921568627451
+m04_whp_rural_fire,1/3,region maricopa-az,entering_median_whp,224.77492878446046
+m04_whp_rural_fire,1/3,region maricopa-az,leaving_n,51.0
+m04_whp_rural_fire,1/3,region maricopa-az,leaving_mean_egress_gap,0.032386364187367546
+m04_whp_rural_fire,1/3,region maricopa-az,leaving_mean_score_today,0.15159296078431375
+m04_whp_rural_fire,1/3,region maricopa-az,leaving_share_rural,0.39215686274509803
+m04_whp_rural_fire,1/3,region maricopa-az,leaving_share_tribal,0.0784313725490196
+m04_whp_rural_fire,1/3,region maricopa-az,leaving_share_WHP Q4,0.5882352941176471
+m04_whp_rural_fire,1/3,region maricopa-az,leaving_share_SVI Q5,0.23529411764705882
+m04_whp_rural_fire,1/3,region maricopa-az,leaving_median_whp,102.46276386165458
+m04_whp_rural_fire,today,region northern-ca,tracts,591.0
+m04_whp_rural_fire,today,region northern-ca,worst_decile_tracts,60.0
+m04_whp_rural_fire,today,region northern-ca,pocket_residents_share_in_worst_decile,0.12159968437318597
+m04_whp_rural_fire,today,region northern-ca,all_residents_share_in_worst_decile,0.09966200209769363
+m04_whp_rural_fire,today,region northern-ca,whp_q4_pocket_residents_share_in_worst_decile,0.136476939943542
+m04_whp_rural_fire,today,region northern-ca,whp_q4_residents_share_in_worst_decile,0.13361641100823687
+m04_whp_rural_fire,today,region northern-ca,rural_tracts_in_worst_decile,35.0
+m04_whp_rural_fire,today,region northern-ca,tribal_tracts_in_worst_decile,3.0
+m04_whp_rural_fire,today,region northern-ca,WHP Q4_tracts_in_worst_decile,49.0
+m04_whp_rural_fire,today,region northern-ca,SVI Q5_tracts_in_worst_decile,17.0
+m04_whp_rural_fire,0.2,region northern-ca,worst_decile_tracts,60.0
+m04_whp_rural_fire,0.2,region northern-ca,changed_tracts,11.0
+m04_whp_rural_fire,0.2,region northern-ca,changed_share_of_worst_decile,0.18333333333333332
+m04_whp_rural_fire,0.2,region northern-ca,pocket_residents_share_in_worst_decile,0.2200119607741781
+m04_whp_rural_fire,0.2,region northern-ca,all_residents_share_in_worst_decile,0.09610186055420919
+m04_whp_rural_fire,0.2,region northern-ca,whp_q4_pocket_residents_share_in_worst_decile,0.252508653846929
+m04_whp_rural_fire,0.2,region northern-ca,whp_q4_residents_share_in_worst_decile,0.13528239045838036
+m04_whp_rural_fire,0.2,region northern-ca,rural_tracts_in_worst_decile,34.0
+m04_whp_rural_fire,0.2,region northern-ca,tribal_tracts_in_worst_decile,4.0
+m04_whp_rural_fire,0.2,region northern-ca,WHP Q4_tracts_in_worst_decile,51.0
+m04_whp_rural_fire,0.2,region northern-ca,SVI Q5_tracts_in_worst_decile,14.0
+m04_whp_rural_fire,0.2,region northern-ca,rural_mean_rank_shift_pctpts,-0.4219993081978557
+m04_whp_rural_fire,0.2,region northern-ca,tribal_mean_rank_shift_pctpts,-2.384180790960453
+m04_whp_rural_fire,0.2,region northern-ca,WHP Q4_mean_rank_shift_pctpts,0.5512075671003985
+m04_whp_rural_fire,0.2,region northern-ca,SVI Q5_mean_rank_shift_pctpts,-1.7487402656894184
+m04_whp_rural_fire,0.2,region northern-ca,entering_n,11.0
+m04_whp_rural_fire,0.2,region northern-ca,entering_mean_egress_gap,0.5269911186689936
+m04_whp_rural_fire,0.2,region northern-ca,entering_mean_score_today,0.10944936363636364
+m04_whp_rural_fire,0.2,region northern-ca,entering_share_rural,0.45454545454545453
+m04_whp_rural_fire,0.2,region northern-ca,entering_share_tribal,0.09090909090909091
+m04_whp_rural_fire,0.2,region northern-ca,entering_share_WHP Q4,1.0
+m04_whp_rural_fire,0.2,region northern-ca,entering_share_SVI Q5,0.18181818181818182
+m04_whp_rural_fire,0.2,region northern-ca,entering_median_whp,596.9335471065509
+m04_whp_rural_fire,0.2,region northern-ca,leaving_n,11.0
+m04_whp_rural_fire,0.2,region northern-ca,leaving_mean_egress_gap,0.04365851154017366
+m04_whp_rural_fire,0.2,region northern-ca,leaving_mean_score_today,0.15480472727272726
+m04_whp_rural_fire,0.2,region northern-ca,leaving_share_rural,0.5454545454545454
+m04_whp_rural_fire,0.2,region northern-ca,leaving_share_tribal,0.0
+m04_whp_rural_fire,0.2,region northern-ca,leaving_share_WHP Q4,0.8181818181818182
+m04_whp_rural_fire,0.2,region northern-ca,leaving_share_SVI Q5,0.45454545454545453
+m04_whp_rural_fire,0.2,region northern-ca,leaving_median_whp,136.7371513741347
+m04_whp_rural_fire,1/4,region northern-ca,worst_decile_tracts,60.0
+m04_whp_rural_fire,1/4,region northern-ca,changed_tracts,14.0
+m04_whp_rural_fire,1/4,region northern-ca,changed_share_of_worst_decile,0.23333333333333334
+m04_whp_rural_fire,1/4,region northern-ca,pocket_residents_share_in_worst_decile,0.24403207921364017
+m04_whp_rural_fire,1/4,region northern-ca,all_residents_share_in_worst_decile,0.09515997252419892
+m04_whp_rural_fire,1/4,region northern-ca,whp_q4_pocket_residents_share_in_worst_decile,0.2815846790930362
+m04_whp_rural_fire,1/4,region northern-ca,whp_q4_residents_share_in_worst_decile,0.13858102976966447
+m04_whp_rural_fire,1/4,region northern-ca,rural_tracts_in_worst_decile,36.0
+m04_whp_rural_fire,1/4,region northern-ca,tribal_tracts_in_worst_decile,4.0
+m04_whp_rural_fire,1/4,region northern-ca,WHP Q4_tracts_in_worst_decile,53.0
+m04_whp_rural_fire,1/4,region northern-ca,SVI Q5_tracts_in_worst_decile,12.0
+m04_whp_rural_fire,1/4,region northern-ca,rural_mean_rank_shift_pctpts,-0.8705176986048662
+m04_whp_rural_fire,1/4,region northern-ca,tribal_mean_rank_shift_pctpts,-2.3841807909604493
+m04_whp_rural_fire,1/4,region northern-ca,WHP Q4_mean_rank_shift_pctpts,0.6890094588754981
+m04_whp_rural_fire,1/4,region northern-ca,SVI Q5_mean_rank_shift_pctpts,-2.237746220797068
+m04_whp_rural_fire,1/4,region northern-ca,entering_n,14.0
+m04_whp_rural_fire,1/4,region northern-ca,entering_mean_egress_gap,0.5100520384492728
+m04_whp_rural_fire,1/4,region northern-ca,entering_mean_score_today,0.09944814285714286
+m04_whp_rural_fire,1/4,region northern-ca,entering_share_rural,0.5
+m04_whp_rural_fire,1/4,region northern-ca,entering_share_tribal,0.07142857142857142
+m04_whp_rural_fire,1/4,region northern-ca,entering_share_WHP Q4,1.0
+m04_whp_rural_fire,1/4,region northern-ca,entering_share_SVI Q5,0.14285714285714285
+m04_whp_rural_fire,1/4,region northern-ca,entering_median_whp,624.4996444776802
+m04_whp_rural_fire,1/4,region northern-ca,leaving_n,14.0
+m04_whp_rural_fire,1/4,region northern-ca,leaving_mean_egress_gap,0.027979362909893113
+m04_whp_rural_fire,1/4,region northern-ca,leaving_mean_score_today,0.16492828571428572
+m04_whp_rural_fire,1/4,region northern-ca,leaving_share_rural,0.42857142857142855
+m04_whp_rural_fire,1/4,region northern-ca,leaving_share_tribal,0.0
+m04_whp_rural_fire,1/4,region northern-ca,leaving_share_WHP Q4,0.7142857142857143
+m04_whp_rural_fire,1/4,region northern-ca,leaving_share_SVI Q5,0.5
+m04_whp_rural_fire,1/4,region northern-ca,leaving_median_whp,108.38825563546558
+m04_whp_rural_fire,1/3,region northern-ca,worst_decile_tracts,60.0
+m04_whp_rural_fire,1/3,region northern-ca,changed_tracts,21.0
+m04_whp_rural_fire,1/3,region northern-ca,changed_share_of_worst_decile,0.35
+m04_whp_rural_fire,1/3,region northern-ca,pocket_residents_share_in_worst_decile,0.2813088528045607
+m04_whp_rural_fire,1/3,region northern-ca,all_residents_share_in_worst_decile,0.09403832866117286
+m04_whp_rural_fire,1/3,region northern-ca,whp_q4_pocket_residents_share_in_worst_decile,0.31727390427254953
+m04_whp_rural_fire,1/3,region northern-ca,whp_q4_residents_share_in_worst_decile,0.1379417101556719
+m04_whp_rural_fire,1/3,region northern-ca,rural_tracts_in_worst_decile,33.0
+m04_whp_rural_fire,1/3,region northern-ca,tribal_tracts_in_worst_decile,4.0
+m04_whp_rural_fire,1/3,region northern-ca,WHP Q4_tracts_in_worst_decile,53.0
+m04_whp_rural_fire,1/3,region northern-ca,SVI Q5_tracts_in_worst_decile,11.0
+m04_whp_rural_fire,1/3,region northern-ca,rural_mean_rank_shift_pctpts,-1.4781505822668053
+m04_whp_rural_fire,1/3,region northern-ca,tribal_mean_rank_shift_pctpts,-2.836158192090396
+m04_whp_rural_fire,1/3,region northern-ca,WHP Q4_mean_rank_shift_pctpts,0.8825082825178849
+m04_whp_rural_fire,1/3,region northern-ca,SVI Q5_mean_rank_shift_pctpts,-3.042830966559781
+m04_whp_rural_fire,1/3,region northern-ca,entering_n,21.0
+m04_whp_rural_fire,1/3,region northern-ca,entering_mean_egress_gap,0.4429034720195264
+m04_whp_rural_fire,1/3,region northern-ca,entering_mean_score_today,0.0943307142857143
+m04_whp_rural_fire,1/3,region northern-ca,entering_share_rural,0.38095238095238093
+m04_whp_rural_fire,1/3,region northern-ca,entering_share_tribal,0.047619047619047616
+m04_whp_rural_fire,1/3,region northern-ca,entering_share_WHP Q4,0.9523809523809523
+m04_whp_rural_fire,1/3,region northern-ca,entering_share_SVI Q5,0.14285714285714285
+m04_whp_rural_fire,1/3,region northern-ca,entering_median_whp,596.9335471065509
+m04_whp_rural_fire,1/3,region northern-ca,leaving_n,21.0
+m04_whp_rural_fire,1/3,region northern-ca,leaving_mean_egress_gap,0.03838336794567087
+m04_whp_rural_fire,1/3,region northern-ca,leaving_mean_score_today,0.17305542857142855
+m04_whp_rural_fire,1/3,region northern-ca,leaving_share_rural,0.47619047619047616
+m04_whp_rural_fire,1/3,region northern-ca,leaving_share_tribal,0.0
+m04_whp_rural_fire,1/3,region northern-ca,leaving_share_WHP Q4,0.7619047619047619
+m04_whp_rural_fire,1/3,region northern-ca,leaving_share_SVI Q5,0.42857142857142855
+m04_whp_rural_fire,1/3,region northern-ca,leaving_median_whp,168.80114787727015
+m04_whp_rural_fire,today,region south-central-tx,tracts,5989.0
+m04_whp_rural_fire,today,region south-central-tx,worst_decile_tracts,599.0
+m04_whp_rural_fire,today,region south-central-tx,pocket_residents_share_in_worst_decile,0.12133089617176265
+m04_whp_rural_fire,today,region south-central-tx,all_residents_share_in_worst_decile,0.09050133957363858
+m04_whp_rural_fire,today,region south-central-tx,whp_q4_pocket_residents_share_in_worst_decile,0.14487431605751497
+m04_whp_rural_fire,today,region south-central-tx,whp_q4_residents_share_in_worst_decile,0.15331683568615614
+m04_whp_rural_fire,today,region south-central-tx,rural_tracts_in_worst_decile,189.0
+m04_whp_rural_fire,today,region south-central-tx,tribal_tracts_in_worst_decile,0.0
+m04_whp_rural_fire,today,region south-central-tx,WHP Q4_tracts_in_worst_decile,149.0
+m04_whp_rural_fire,today,region south-central-tx,SVI Q5_tracts_in_worst_decile,228.0
+m04_whp_rural_fire,0.2,region south-central-tx,worst_decile_tracts,599.0
+m04_whp_rural_fire,0.2,region south-central-tx,changed_tracts,164.0
+m04_whp_rural_fire,0.2,region south-central-tx,changed_share_of_worst_decile,0.27378964941569284
+m04_whp_rural_fire,0.2,region south-central-tx,pocket_residents_share_in_worst_decile,0.2645624904849501
+m04_whp_rural_fire,0.2,region south-central-tx,all_residents_share_in_worst_decile,0.09327637727080258
+m04_whp_rural_fire,0.2,region south-central-tx,whp_q4_pocket_residents_share_in_worst_decile,0.3138226233494875
+m04_whp_rural_fire,0.2,region south-central-tx,whp_q4_residents_share_in_worst_decile,0.1793872279602829
+m04_whp_rural_fire,0.2,region south-central-tx,rural_tracts_in_worst_decile,207.0
+m04_whp_rural_fire,0.2,region south-central-tx,tribal_tracts_in_worst_decile,0.0
+m04_whp_rural_fire,0.2,region south-central-tx,WHP Q4_tracts_in_worst_decile,167.0
+m04_whp_rural_fire,0.2,region south-central-tx,SVI Q5_tracts_in_worst_decile,191.0
+m04_whp_rural_fire,0.2,region south-central-tx,rural_mean_rank_shift_pctpts,-0.2047991037574644
+m04_whp_rural_fire,0.2,region south-central-tx,tribal_mean_rank_shift_pctpts,18.286573146292582
+m04_whp_rural_fire,0.2,region south-central-tx,WHP Q4_mean_rank_shift_pctpts,0.32171967252891454
+m04_whp_rural_fire,0.2,region south-central-tx,SVI Q5_mean_rank_shift_pctpts,-1.89024163343814
+m04_whp_rural_fire,0.2,region south-central-tx,entering_n,164.0
+m04_whp_rural_fire,0.2,region south-central-tx,entering_mean_egress_gap,0.4657143293063873
+m04_whp_rural_fire,0.2,region south-central-tx,entering_mean_score_today,0.08168014634146342
+m04_whp_rural_fire,0.2,region south-central-tx,entering_share_rural,0.38414634146341464
+m04_whp_rural_fire,0.2,region south-central-tx,entering_share_tribal,0.0
+m04_whp_rural_fire,0.2,region south-central-tx,entering_share_WHP Q4,0.31097560975609756
+m04_whp_rural_fire,0.2,region south-central-tx,entering_share_SVI Q5,0.1951219512195122
+m04_whp_rural_fire,0.2,region south-central-tx,entering_median_whp,43.28298196569105
+m04_whp_rural_fire,0.2,region south-central-tx,leaving_n,164.0
+m04_whp_rural_fire,0.2,region south-central-tx,leaving_mean_egress_gap,0.01299887331877674
+m04_whp_rural_fire,0.2,region south-central-tx,leaving_mean_score_today,0.13806300609756095
+m04_whp_rural_fire,0.2,region south-central-tx,leaving_share_rural,0.27439024390243905
+m04_whp_rural_fire,0.2,region south-central-tx,leaving_share_tribal,0.0
+m04_whp_rural_fire,0.2,region south-central-tx,leaving_share_WHP Q4,0.20121951219512196
+m04_whp_rural_fire,0.2,region south-central-tx,leaving_share_SVI Q5,0.42073170731707316
+m04_whp_rural_fire,0.2,region south-central-tx,leaving_median_whp,33.189464345922154
+m04_whp_rural_fire,1/4,region south-central-tx,worst_decile_tracts,599.0
+m04_whp_rural_fire,1/4,region south-central-tx,changed_tracts,223.0
+m04_whp_rural_fire,1/4,region south-central-tx,changed_share_of_worst_decile,0.3722871452420701
+m04_whp_rural_fire,1/4,region south-central-tx,pocket_residents_share_in_worst_decile,0.31744085310789516
+m04_whp_rural_fire,1/4,region south-central-tx,all_residents_share_in_worst_decile,0.0944142122180778
+m04_whp_rural_fire,1/4,region south-central-tx,whp_q4_pocket_residents_share_in_worst_decile,0.37492173799750805
+m04_whp_rural_fire,1/4,region south-central-tx,whp_q4_residents_share_in_worst_decile,0.18206629428205212
+m04_whp_rural_fire,1/4,region south-central-tx,rural_tracts_in_worst_decile,211.0
+m04_whp_rural_fire,1/4,region south-central-tx,tribal_tracts_in_worst_decile,0.0
+m04_whp_rural_fire,1/4,region south-central-tx,WHP Q4_tracts_in_worst_decile,172.0
+m04_whp_rural_fire,1/4,region south-central-tx,SVI Q5_tracts_in_worst_decile,169.0
+m04_whp_rural_fire,1/4,region south-central-tx,rural_mean_rank_shift_pctpts,-0.6342823554947093
+m04_whp_rural_fire,1/4,region south-central-tx,tribal_mean_rank_shift_pctpts,20.975283901135604
+m04_whp_rural_fire,1/4,region south-central-tx,WHP Q4_mean_rank_shift_pctpts,0.14157612684262366
+m04_whp_rural_fire,1/4,region south-central-tx,SVI Q5_mean_rank_shift_pctpts,-2.311581880183659
+m04_whp_rural_fire,1/4,region south-central-tx,entering_n,223.0
+m04_whp_rural_fire,1/4,region south-central-tx,entering_mean_egress_gap,0.45356444195048484
+m04_whp_rural_fire,1/4,region south-central-tx,entering_mean_score_today,0.07080852914798207
+m04_whp_rural_fire,1/4,region south-central-tx,entering_share_rural,0.34080717488789236
+m04_whp_rural_fire,1/4,region south-central-tx,entering_share_tribal,0.0
+m04_whp_rural_fire,1/4,region south-central-tx,entering_share_WHP Q4,0.30493273542600896
+m04_whp_rural_fire,1/4,region south-central-tx,entering_share_SVI Q5,0.18385650224215247
+m04_whp_rural_fire,1/4,region south-central-tx,entering_median_whp,43.435019492243576
+m04_whp_rural_fire,1/4,region south-central-tx,leaving_n,223.0
+m04_whp_rural_fire,1/4,region south-central-tx,leaving_mean_egress_gap,0.01427369404759521
+m04_whp_rural_fire,1/4,region south-central-tx,leaving_mean_score_today,0.1429633273542601
+m04_whp_rural_fire,1/4,region south-central-tx,leaving_share_rural,0.242152466367713
+m04_whp_rural_fire,1/4,region south-central-tx,leaving_share_tribal,0.0
+m04_whp_rural_fire,1/4,region south-central-tx,leaving_share_WHP Q4,0.20179372197309417
+m04_whp_rural_fire,1/4,region south-central-tx,leaving_share_SVI Q5,0.4484304932735426
+m04_whp_rural_fire,1/4,region south-central-tx,leaving_median_whp,32.804758341085154
+m04_whp_rural_fire,1/3,region south-central-tx,worst_decile_tracts,599.0
+m04_whp_rural_fire,1/3,region south-central-tx,changed_tracts,305.0
+m04_whp_rural_fire,1/3,region south-central-tx,changed_share_of_worst_decile,0.5091819699499165
+m04_whp_rural_fire,1/3,region south-central-tx,pocket_residents_share_in_worst_decile,0.38394165167169364
+m04_whp_rural_fire,1/3,region south-central-tx,all_residents_share_in_worst_decile,0.09846420428091328
+m04_whp_rural_fire,1/3,region south-central-tx,whp_q4_pocket_residents_share_in_worst_decile,0.4704101497854416
+m04_whp_rural_fire,1/3,region south-central-tx,whp_q4_residents_share_in_worst_decile,0.1966902762888887
+m04_whp_rural_fire,1/3,region south-central-tx,rural_tracts_in_worst_decile,215.0
+m04_whp_rural_fire,1/3,region south-central-tx,tribal_tracts_in_worst_decile,0.0
+m04_whp_rural_fire,1/3,region south-central-tx,WHP Q4_tracts_in_worst_decile,178.0
+m04_whp_rural_fire,1/3,region south-central-tx,SVI Q5_tracts_in_worst_decile,149.0
+m04_whp_rural_fire,1/3,region south-central-tx,rural_mean_rank_shift_pctpts,-1.3553848362719385
+m04_whp_rural_fire,1/3,region south-central-tx,tribal_mean_rank_shift_pctpts,25.617902471609888
+m04_whp_rural_fire,1/3,region south-central-tx,WHP Q4_mean_rank_shift_pctpts,-0.22679888925833694
+m04_whp_rural_fire,1/3,region south-central-tx,SVI Q5_mean_rank_shift_pctpts,-2.9154306449567606
+m04_whp_rural_fire,1/3,region south-central-tx,entering_n,305.0
+m04_whp_rural_fire,1/3,region south-central-tx,entering_mean_egress_gap,0.42695272840519444
+m04_whp_rural_fire,1/3,region south-central-tx,entering_mean_score_today,0.06148478032786887
+m04_whp_rural_fire,1/3,region south-central-tx,entering_share_rural,0.32786885245901637
+m04_whp_rural_fire,1/3,region south-central-tx,entering_share_tribal,0.0
+m04_whp_rural_fire,1/3,region south-central-tx,entering_share_WHP Q4,0.3081967213114754
+m04_whp_rural_fire,1/3,region south-central-tx,entering_share_SVI Q5,0.1901639344262295
+m04_whp_rural_fire,1/3,region south-central-tx,entering_median_whp,45.26803172552858
+m04_whp_rural_fire,1/3,region south-central-tx,leaving_n,305.0
+m04_whp_rural_fire,1/3,region south-central-tx,leaving_mean_egress_gap,0.018267281061719605
+m04_whp_rural_fire,1/3,region south-central-tx,leaving_mean_score_today,0.15037278688524588
+m04_whp_rural_fire,1/3,region south-central-tx,leaving_share_rural,0.24262295081967214
+m04_whp_rural_fire,1/3,region south-central-tx,leaving_share_tribal,0.0
+m04_whp_rural_fire,1/3,region south-central-tx,leaving_share_WHP Q4,0.21311475409836064
+m04_whp_rural_fire,1/3,region south-central-tx,leaving_share_SVI Q5,0.4491803278688525
+m04_whp_rural_fire,1/3,region south-central-tx,leaving_median_whp,31.569744944064055
+m04_whp_rural_fire,today,WHP Q4,n_tracts_gt20,413.0
+m04_whp_rural_fire,today,WHP Q4,n_tracts_none,703.0
+m04_whp_rural_fire,today,WHP Q4,mean_score_gt20,0.08419289104116223
+m04_whp_rural_fire,today,WHP Q4,mean_score_none,0.0852797439544808
+m04_whp_rural_fire,today,WHP Q4,mean_egress_gap_gt20,0.3289197407329184
+m04_whp_rural_fire,0.2,WHP Q4,mean_score_gt20,0.1331382609795135
+m04_whp_rural_fire,0.2,WHP Q4,mean_score_none,0.06822379516358465
+m04_whp_rural_fire,0.2,WHP Q4,diff_gt20_minus_none,0.06491446581592886
+m04_whp_rural_fire,1/4,WHP Q4,mean_score_gt20,0.14537460346410128
+m04_whp_rural_fire,1/4,WHP Q4,mean_score_none,0.06395980796586061
+m04_whp_rural_fire,1/4,WHP Q4,diff_gt20_minus_none,0.08141479549824067
+m04_whp_rural_fire,1/3,WHP Q4,mean_score_gt20,0.16576850760508097
+m04_whp_rural_fire,1/3,WHP Q4,mean_score_none,0.056853162636320544
+m04_whp_rural_fire,1/3,WHP Q4,diff_gt20_minus_none,0.10891534496876043
+m04_whp_rural_fire,today,WHP Q4,diff_gt20_minus_none,-0.0010868529133185728

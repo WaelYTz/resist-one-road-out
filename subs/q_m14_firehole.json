@@ -1,0 +1,6 @@
+{
+ "grad_probe": "m14_grad",
+ "dir": "firehole",
+ "eps": 0.001,
+ "span": "m11_pocket"
+}

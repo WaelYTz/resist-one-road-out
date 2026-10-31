@@ -1,0 +1,6 @@
+{
+ "grad_probe": "m18_step",
+ "dir": "rucc",
+ "eps": 0.001,
+ "span": "m11_pocket"
+}

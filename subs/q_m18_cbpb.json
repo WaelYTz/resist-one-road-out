@@ -1,0 +1,12 @@
+{
+ "grad_probe": "m18_step",
+ "dir": "cbpb",
+ "eps": 0.001,
+ "span": "m11_pocket",
+ "source": "research/friday_candidates.parquet",
+ "bundle": {
+  "cbp_office": 0.0186,
+  "cbp_osmci": 0.0149,
+  "cbp_empty": 0.0067
+ }
+}

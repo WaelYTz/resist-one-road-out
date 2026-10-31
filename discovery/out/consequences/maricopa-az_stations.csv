@@ -1,0 +1,458 @@
+id,name,region,on_network,pocket,in_pocket50,node,x5070,y5070
+00bcbff2-4bf0-4454-8cde-badafa50c082,Tempe Fire Station 6,maricopa-az,True,-1,False,6504,-1465737.5274785243,1273819.4675779936
+00bf6387-5ba1-4c56-966f-9000971233d2,Queen Creek Fire Department Administration,maricopa-az,True,-1,False,339859,-1441045.239606151,1249413.4825832297
+013ec736-b1c7-4e66-8318-6a1dd16eeb39,Phoenix Fire Department Station 8,maricopa-az,True,-1,False,705127,-1475827.4708941288,1278810.6024716722
+01716442-8ec1-445c-9167-1476b9eae39e,Us Fire Dispatch,maricopa-az,True,-1,False,430335,-1408928.3308422389,1464124.5123974765
+02393182-1e02-4210-b0ed-6610932808c1,Scottsdale Fire Department Station 11,maricopa-az,True,-1,False,334944,-1456317.1738698138,1300333.8233347214
+02f5aa14-3d7c-4bbe-9a64-dac56485d9e3,Aguila Volunteer Fire Department,maricopa-az,True,149009,False,146893,-1567372.1559249065,1350368.3160676765
+0366ad5a-ab6c-4f67-bb22-3040f572365c,USA Fire Protection,maricopa-az,True,-1,False,33112,-1459895.9816701484,1296095.1145000674
+03a78b80-a378-4355-b04a-4692189f5598,Sedona Fire District Station 6,maricopa-az,True,-1,False,669759,-1424611.0651103682,1426472.2719911805
+03de1009-963a-4042-862c-f710bb81a036,Clifton Fire Department,maricopa-az,True,-1,False,624599,-1230349.5380572274,1195865.4465348304
+051e2c77-4fd5-41d6-aa93-9055ba93644b,Helmet Peak Fire Department,maricopa-az,True,-1,False,442246,-1413968.2620196533,1100938.560801839
+052b347c-3894-4cb9-989d-112e5d5e7c58,Tonopah Valley Fire Station,maricopa-az,True,-1,False,664890,-1547607.8450788024,1286430.9602034942
+055ae6a7-9831-4f4c-a782-180ce039aa2a,Buckeye Fire Department Station 705,maricopa-az,True,-1,False,539641,-1534323.5785999512,1292598.5707388471
+092cf044-e19f-443a-812c-7d933d269999,Rural Metro Fire Department,maricopa-az,True,-1,False,629396,-1392646.0462913106,1117047.4591190373
+09cde39e-b6e5-4fdb-a733-1d5a63c49e82,Arizona Fire Features,maricopa-az,True,72416,False,549321,-1475991.315180979,1292245.677091143
+09eb8537-a965-4b6e-a82b-9b2449e62479,Flagstaff Fire Department Station 1,maricopa-az,True,-1,False,570742,-1408966.162012956,1464000.1518115008
+0aff536b-829c-44bf-a474-8a770c9cd610,Palominas Fire Training Center,maricopa-az,True,-1,False,216562,-1337903.6315895421,1025036.4842127406
+0b5a9be2-5cf3-4662-8d2c-4e56b692b070,Dudleyville Volunteer Fire District,maricopa-az,True,-1,False,409847,-1363033.998748164,1199011.4755040265
+0d7b7629-0722-4582-b90a-b875bbfe1fd5,Tohono O'odham Nation Fire Department,maricopa-az,True,10080,False,591920,-1403943.020103212,1114836.0280486413
+0e01da8f-f5ff-4ebc-943d-65785bc8c5a3,Maricopa Fire Dept. Admin,maricopa-az,True,-1,False,492301,-1482130.2013824135,1235361.8159938096
+0ee8493a-ff42-4558-a4e1-afcd5605c109,Globe fire dept,maricopa-az,True,-1,False,217950,-1360966.0274612915,1253646.4040488622
+0f3c8f9b-20dd-48a9-b603-229a3d7baedd,Glendale Fire Department Station 159,maricopa-az,True,-1,False,195147,-1484609.9862220471,1301593.7787285617
+0fae9081-2a2b-4055-9284-3c3f6d1723b4,Phoenix Fire Department Station 6,maricopa-az,True,-1,False,423941,-1478152.0924081942,1276698.768159501
+0fb214e7-b8d9-4ac1-83d5-a6fe266d03bc,Pinion Pine Fire District Station 52,maricopa-az,True,-1,False,648937,-1606718.8900699108,1500615.2466590358
+103d0bf3-cd72-4a8a-a72c-0b089a210dd7,Tubac Fire District,maricopa-az,True,-1,False,413753,-1412166.9357091447,1055963.3248197874
+119ef965-d204-43e0-a739-c201b79dde4f,Goodyear Fire Department Station 183,maricopa-az,True,-1,False,194800,-1502594.9049448979,1286735.8440804568
+125677e7-3806-4c82-8c35-dad77d40b8fb,Peoria 191,maricopa-az,True,-1,False,661146,-1489151.127240238,1295624.4724792952
+12b5ab45-e50b-4bbf-8ebe-a70d69539bbe,Fire Station 92,maricopa-az,True,-1,False,629231,-1463435.3498147207,1285568.050894943
+1314d622-bf82-4da5-98c4-a7053290cbab,Fort Mcdowell Yavapai Nation Fire Department,maricopa-az,True,-1,False,413019,-1438727.8468836218,1287538.1568095232
+14058f26-ef49-4194-972a-b1b84105b18b,Phoenix Fire Department Station 28,maricopa-az,True,-1,False,366786,-1476088.4742862426,1270547.6016302693
+146af3c1-5c3a-45f9-ab76-6fcec051db73,High Country Fire Rescue,maricopa-az,True,171130,False,310741,-1449676.5471591232,1489263.0054735872
+149b00e4-350d-4a7e-a534-ce733022a16d,Rio Verde Fire District,maricopa-az,True,-1,False,641656,-1435646.7316598983,1302179.229240733
+14f5263d-3155-4119-af02-f8b4ae038aee,Gilbert Fire Department Station No. 7,maricopa-az,True,-1,False,153858,-1454698.2432192245,1261918.6288807523
+150af4b3-051b-4a17-944a-1b8e61a32fc4,Tucson Fire Department Station 7,maricopa-az,True,-1,False,336342,-1390148.1500619894,1127984.6447935074
+162ac77e-ff7d-44d2-a8b1-3add5d4189bb,Eloy Fire District Station 521,maricopa-az,True,-1,False,441464,-1442441.2042772942,1192721.854905381
+17029e0d-54a8-465f-bd74-3bf507b74a4c,Queen Creek Fire Department Station 1,maricopa-az,True,-1,False,663515,-1441204.1934150981,1249440.8481606042
+1735c3a2-1b0c-47c8-bb9b-241173fe72a6,Tucson Fire Department Station 21,maricopa-az,True,-1,False,115719,-1382500.1363663352,1128409.2263107365
+1841e033-f99d-41c0-a407-076a98efd65f,Frontier Emergency Products,maricopa-az,True,-1,False,284317,-1480850.2282323216,1283810.8473731969
+185b42d9-8ad0-4e5d-809e-c10d73816339,Buckeye Rural Fire Dist ADM,maricopa-az,True,-1,False,447580,-1525955.1497751237,1278315.4849901628
+19282069-87fd-43aa-91b5-3b1131df31b0,Sun City West Fire Department,maricopa-az,True,-1,False,429866,-1498888.6438038521,1305781.978505831
+19c1d26d-1e94-4c75-b51e-8b65e79a21b0,Arivaca Volunteer Fire Department,maricopa-az,True,-1,False,214984,-1440497.1517753638,1062815.7008438548
+19d92d7f-327d-42e0-8e57-e7e251c9e27f,Rampart County Fire Department,maricopa-az,False,-1,False,-1,-1491870.588593307,1293414.6843399857
+1a216188-8836-458b-bc39-bbaac13a5e9b,Rio Rico Fire District Station 2,maricopa-az,True,-1,False,16542,-1413012.7973585655,1042653.0531405434
+1afba870-6b09-441f-84f4-da89ec9b3a16,Hellsgate Fire Department Station,maricopa-az,True,-1,False,187343,-1388340.6869507316,1355114.6776240435
+1aff3946-644b-43b5-aab7-816ef7e7a4ea,Phoenix Fire Department Station 40,maricopa-az,True,-1,False,483033,-1491346.4829443109,1285892.28025799
+1cc85e66-b5ca-4490-962e-495ace038afe,Carefree Fire Department,maricopa-az,True,-1,False,75331,-1456605.1235037183,1317752.8523649827
+1cd12d81-75bc-4393-838a-0f638ad22330,Glendale Fire Department Station 158,maricopa-az,True,-1,False,651319,-1490609.6755745793,1289865.3386462617
+1cf765f5-4c5e-4329-8b35-19e2a5ecdf91,Gilbert Fire Department Station No. 8,maricopa-az,True,-1,False,467801,-1452256.972915832,1254984.7083201972
+1d5e4186-b478-4ef4-8d2c-cd78e5c229c2,Daisy Mountain Fire & Medical,maricopa-az,True,-1,False,226604,-1473196.802617129,1324267.1958562084
+1d86de25-bfca-4af1-9aa0-6ec8d98c0c25,"Casa Grande Fire Department, Headquarters",maricopa-az,True,-1,False,146006,-1456489.8801104885,1220542.9717633417
+1dba18b2-a36b-46a9-80a4-bd16889e7834,Pack Shack,maricopa-az,True,-1,False,17599,-1213194.6509816763,1312501.14194088
+1dc3b55e-830b-4c33-9944-1b3fb80cd958,Heber-Overgaard Fire District,maricopa-az,True,-1,False,433099,-1323577.5773427966,1361978.8328826204
+1e114f2a-2bbe-405f-b16c-098f4928abdd,Mesa Fire and Medical Department,maricopa-az,True,-1,False,620928,-1449966.8611659228,1271931.0185823939
+1e43bc77-0629-455a-927a-d7d723a38eb7,Pleasant Valley Fire Department,maricopa-az,True,-1,False,36452,-1363849.3532440888,1333822.6751889507
+1e9fd279-94be-4690-b46c-950537003076,Oatman Fire Department,maricopa-az,True,-1,False,284544,-1652933.5858284915,1490079.8397004637
+1fb754c7-cb34-4ff7-b205-3712616df485,Look At My Fire,maricopa-az,True,-1,False,451630,-1459451.657430718,1294498.9869743502
+20064e19-2deb-494a-b2be-a44e04dc13b5,Pinewood Fire Department,maricopa-az,True,-1,False,339339,-1410487.0282408993,1436432.5508275924
+206e5301-6850-44d1-b2b2-8e5e7467614d,Benson Fire Department Station 71,maricopa-az,True,-1,False,544144,-1339782.5915770696,1088799.7645662322
+20a776c1-f3e3-471a-80f4-2095c34d335e,Gila River Fire Station 421,maricopa-az,True,-1,False,354677,-1439477.3483289299,1224953.8306435978
+20a8e3d3-cbec-4b1c-87e6-fb8e9a4eeb33,Tucson Fire Department Station 6,maricopa-az,True,-1,False,314343,-1390481.5697035186,1108090.3306359444
+221e6de3-8b4f-4890-a693-d9d596d38d9a,Golder Ranch Fire District Station 375,maricopa-az,True,-1,False,428567,-1394348.7427379582,1149287.8882448159
+223038e6-fe78-4652-bcc9-8113ec7df7df,Phoenix Fire House 25,maricopa-az,True,-1,False,169510,-1487427.2828152175,1285443.8090184901
+22f7ac1c-9ea7-4edf-b045-ef418150742e,Phoenix Emergency Management,maricopa-az,True,-1,False,229040,-1477516.7454633922,1278672.87974922
+23c9e794-d18f-4cb0-9e1f-dc656a8d8617,Phoenix Fire Department Station 13,maricopa-az,True,-1,False,218457,-1468001.2738760433,1280527.7360738232
+23d32077-e368-4fb3-9ac8-9db80d32a159,Sunsites-Pearce Fire District,maricopa-az,True,-1,False,67051,-1297939.9498518298,1079268.9021451087
+24db1f82-2e1c-4db4-b20d-8b0819d28863,Golder Ranch Fire District Station 380,maricopa-az,True,-1,False,88185,-1397755.1229752006,1141395.4178160273
+24e18405-b66f-4fde-a33b-ae3c5773ba86,Scottsdale Fire Station 4,maricopa-az,True,-1,False,617001,-1457766.197766046,1288971.3587445924
+24ec5215-4b4b-4daa-ab96-52d8ca97f562,Arizona Fire Protection,maricopa-az,True,90065,False,570141,-1489127.4076318985,1295219.6360834432
+250fed89-94aa-452d-b2f4-e660a3db1cff,Whetstone Fire District,maricopa-az,True,-1,False,370417,-1349227.21540749,1061053.9750014597
+2606501a-284a-4674-b08e-22e2953e5f21,Tucson Fire Department Station 20,maricopa-az,True,-1,False,303712,-1395966.5451655409,1134625.5208947614
+26189cd7-bf98-4a54-9a62-a3d4d17b56a5,Glendale Fire Department Station 154,maricopa-az,True,-1,False,454570,-1482093.506020733,1294503.2254822268
+2793f761-99ca-4cc2-929f-16d13946c7dd,"Timber Mesa Fire And Medical, Station 15",maricopa-az,True,-1,False,338180,-1278246.0827131532,1337577.769205953
+27fa8cce-1c18-464f-965e-055ed419f2f1,Fire Station # 5 Gilbert,maricopa-az,True,-1,False,468189,-1447144.794799131,1254202.0196508733
+28528927-0c71-4540-9d1d-dbdddd90efb8,Phoenix Fire Department Station 52,maricopa-az,True,-1,False,522064,-1463998.906666227,1302926.6774508357
+2a4ec436-2481-470c-b98c-594de3eb1a78,Tucson Fire Department Station 10,maricopa-az,True,-1,False,462106,-1397816.3734355266,1121877.7142613425
+2a6bf04f-e35e-463a-b8f4-437acbfa5523,Paulden Community Center,maricopa-az,True,-1,False,95027,-1485178.2937561355,1444114.5918530633
+2aae301a-4a76-4f31-827d-cfd3a2817854,Gila Bend Fire Department Station 381,maricopa-az,True,-1,False,431390,-1545944.0653595156,1233806.3170019274
+2ccd9e03-5497-4fdd-9e84-cd943e871fd8,Queen Creek Fire Station,maricopa-az,True,-1,False,679146,-1444450.746782017,1247576.413149994
+2d54aae1-675e-4801-a1a6-db558b129af4,Williams Fire Department,maricopa-az,True,-1,False,602812,-1452916.3312916837,1479719.909063249
+2eee6c02-e626-42be-87ba-c3d9cc06e915,Time-Lost America,maricopa-az,True,-1,False,473751,-1291837.733787459,1115300.950370225
+2f3daebb-64cb-4b01-b69b-7044560368bd,Tucson Fire Department Station 18,maricopa-az,True,-1,False,240114,-1402767.6588154489,1119280.9928829134
+31da39fa-5c3d-446b-af1e-89d948c4f9aa,Sun Lakes Fire Department,maricopa-az,True,-1,False,346870,-1461906.7480918765,1250047.9335746367
+3240e2ec-f334-4f34-bde3-955349b9d802,Phoenix Fire Department Station 5,maricopa-az,True,-1,False,401254,-1473764.6691677158,1281328.0545945037
+33608912-3c2a-406b-ae1b-6827f5631e5e,Wittmann Fire District,maricopa-az,True,-1,False,726365,-1510468.142915599,1317206.9260914396
+3391dcf3-8f69-49a9-92a4-577da97c69cd,Phoenix Fire Department Station 32,maricopa-az,True,9406,False,611557,-1471179.4876626618,1269457.4367339262
+359752aa-81fd-4b39-b711-79e0c663b650,Northwest Fire District Station 30,maricopa-az,True,-1,False,172102,-1398976.7365868972,1138479.009925679
+366533ee-ab7d-4bfe-a0b7-abb411bd8f54,Phoenix Fire Department Station 42,maricopa-az,True,-1,False,417299,-1478923.1501078866,1298937.3150397933
+37d119fe-6688-4016-9a3b-e6b72ee11680,Buckeye Rural Fire Dist,maricopa-az,True,-1,False,233719,-1533789.050790686,1288938.2618845971
+37d513a2-5c7c-4482-a2f7-04d3f07e249b,Oatman Fire Department,maricopa-az,True,-1,False,473919,-1653719.5095281245,1488771.3365567932
+382a9ef6-99d0-4af3-8569-f303bf9d3be3,Springerville Fire Department,maricopa-az,True,-1,False,296266,-1211811.0525624629,1314598.9067234371
+387df2fc-3cd0-420b-aeb7-cb0334644b34,Rural Metro Fire Station 825,maricopa-az,True,-1,False,617163,-1459410.6758653903,1318179.6496447672
+38834384-67a4-44ec-b5a0-5535d73afa95,Sun City Fire Station 132,maricopa-az,True,-1,False,1241,-1492615.4143271414,1297006.631254414
+38954779-fcbd-4e56-afa6-df5563dc1111,Northwest Fire District Station #32,maricopa-az,True,-1,False,30979,-1404753.8805347926,1136025.2721963879
+38c4232e-f3f6-442b-aa2e-4ca7d690fa77,Rural/Metro Fire Station 859,maricopa-az,True,-1,False,21057,-1435141.3471421693,1268579.4491402984
+39656f96-f5bf-4319-9461-d7280e92d4a1,Green Valley Fire District Station 151,maricopa-az,True,-1,False,663686,-1406471.3385601167,1088905.4557119545
+3982b120-2557-4b9c-8768-0a061243f546,Payson Fire Department Station 11,maricopa-az,True,-1,False,563895,-1395522.3732627744,1353649.1592654467
+399855a9-c6f6-4bb1-bdea-acf4e3220097,Sedona Fire District Station 1,maricopa-az,True,-1,False,613349,-1427056.121378985,1430542.8999583195
+39cd4014-a05e-44b9-96b8-b7fd2bfeed8f,Tucson Fire Department Station 15,maricopa-az,True,-1,False,508818,-1401172.8049347254,1124744.49551902
+39ce8b27-9617-4e8e-80b1-1a9c0a7d7423,Pine-Strawberry Fire District Station 41,maricopa-az,True,-1,False,603277,-1404114.5810411791,1372408.1728046157
+3a451f16-79f2-4f98-ac5c-b030cf00452f,Drexel Heights Fire District Station 401,maricopa-az,True,-1,False,341676,-1411843.5623936343,1122083.5579978635
+3aa6b3b9-4c9b-4222-95bf-81e255dc9cc9,Phoenix Fire Department Station 4,maricopa-az,True,-1,False,348160,-1477276.0032551524,1280580.4181450596
+3b9b7afc-3f91-46b9-bf14-48856cbdc2d9,Fire station 12,maricopa-az,True,-1,False,449423,-1470703.1142985204,1283157.3927779044
+3ba28666-38a6-4155-923a-9db0ae135762,Phoenix Fire Department Station 35,maricopa-az,True,-1,False,686340,-1473036.5233603257,1298796.0873330059
+3be13e15-ed24-4d67-9a77-6604cae355e8,Tolleson Fire Department Station 161,maricopa-az,True,-1,False,447658,-1493914.816768279,1281576.1156372284
+3cde4552-d996-47ff-bc82-2754fa7ce0fd,Mountian Vista Fire District Station #2,maricopa-az,True,-1,False,88185,-1397765.6163265398,1141399.8814722933
+3d358ce0-4495-47cd-b171-2c8080bbd97a,Green Valley Fire District Station 153,maricopa-az,True,-1,False,278956,-1406217.6345231708,1086381.743010874
+3d99edd2-0a12-4702-ba76-f9cc97304514,Chandler Fire Department Station No. 9,maricopa-az,True,-1,False,598019,-1465834.2658740627,1260556.9623982068
+3db1f17e-184f-4811-baa8-9437911cd80c,Surprise Fire-Medical Station,maricopa-az,True,-1,False,328829,-1506053.9978702057,1303543.65660014
+3df6d90b-acf7-4b9f-925b-2143b2a946ad,Verde Valley Fire District,maricopa-az,True,8574,True,252953,-1446087.9043803003,1415673.7302627312
+3e649ba4-70ca-4441-b07a-46f0ba3530c4,Montezuma - Rimrock Fire Department,maricopa-az,True,39862,True,175304,-1429695.604857206,1405877.3829179085
+3e6e25a4-ea87-4f92-9506-5624f8577791,Elephant Head Volunteer Fire,maricopa-az,True,-1,False,660562,-1415281.0639465086,1073851.8924321434
+3e827a09-e36d-40ff-8e9f-5380bb2efd89,Gilbert Fire Station No. 9,maricopa-az,True,-1,False,699549,-1448434.9875004136,1251035.7701679803
+3f729bc8-e74a-4777-88e5-0339af2dbae2,Jdr Research,maricopa-az,True,-1,False,469867,-1478507.9758897126,1290882.015004489
+40df039b-9a5d-487f-beb5-8ca41f5c339a,Bisbee Fire Department,maricopa-az,True,17358,True,670061,-1311887.6232256573,1022906.8591096981
+41151f59-c831-4806-ba81-8a7dcaec3cf2,Chandler Fire Department Station 281,maricopa-az,True,-1,False,152508,-1458122.339984369,1257742.3486007783
+41ae5f88-8beb-4efe-9337-d8358e91683a,Duncan Valley Rural Fire District Station,maricopa-az,True,-1,False,428164,-1216941.6413953346,1155188.0224209987
+422ec0bd-2413-4512-981c-f563091f6652,Cima Park Fire Guard Station,maricopa-az,False,-1,False,-1,-1247155.3730079418,1063633.7318601022
+4263b433-a46d-429b-8867-0e87e3665231,Superstition Fire and Medical District Station 261,maricopa-az,True,-1,False,450261,-1430789.6966646288,1267808.3575100356
+42db2bfe-ef88-4b38-b83d-b31c3a581f17,Rural/Metro Fire Station 80,maricopa-az,True,-1,False,180926,-1393846.1823335392,1138734.8392066169
+43716b15-9f83-4af7-bc92-1d5a862d6db9,Scottsdale Fire Station 603,maricopa-az,True,-1,False,260425,-1460097.1084427915,1285830.3911163846
+438084a8-94a3-465c-b025-1cf67445fe77,Scottsdale Fire Department Station 9,maricopa-az,True,141551,False,159473,-1459074.9905395242,1295108.698825476
+444e78e8-76b5-4e65-9d6b-932ef9602d79,Buckeye Valley Fire District Station 321,maricopa-az,True,96055,False,488799,-1511757.3535454245,1290849.7108632256
+45a39727-d1cd-4c9c-94af-52e6bc5ac53f,Three Points Fire District Station 303,maricopa-az,True,-1,False,482774,-1433334.661070545,1114572.3169158483
+45cfe6b2-9875-4c4a-acd9-a97bb159ca5f,Eloy Fire District Administration,maricopa-az,True,-1,False,54644,-1447841.9755387027,1199504.306046169
+45e538c2-c747-4ccd-9efd-ebffb39114d4,Salt River Fire Department Station 293,maricopa-az,True,-1,False,661077,-1456853.704205165,1285377.3138623512
+46193a11-0c62-401b-93db-f3f4f3011647,Casa Grande Fire Department Fire Station 502,maricopa-az,True,-1,False,402477,-1455735.147402557,1210829.5008684727
+46361f73-b499-4ffe-96dd-19e18bc51615,Central Arizona Fire And Medical Authority // Station 63,maricopa-az,True,14066,True,549553,-1485705.6188233974,1442583.8554871145
+46b815e3-43e4-4756-a387-3165dca9a4f6,Clay Springs Pinedale Fire Department,maricopa-az,True,-1,False,233735,-1296310.9997887176,1346235.6505594822
+47b1e2bb-7118-4ca6-b509-9565ccb1a333,Rural/metro Station 79,maricopa-az,True,-1,False,130010,-1403986.4967730467,1098047.229543565
+47bb16fc-3ee0-4a43-b007-848c61ccfbe2,Tucson Fire Department Station 11,maricopa-az,True,-1,False,442691,-1392251.412595531,1125282.918156288
+48199b42-6a1f-4551-8376-039a82e66370,White Mountain Fire Department,maricopa-az,True,-1,False,369254,-1272510.3261687297,1347218.026530884
+4848615f-66cf-41c2-9c9d-366cdf5748ff,SRPMIC Fire Department Station 291,maricopa-az,True,-1,False,274455,-1457227.1726960542,1279612.6835892254
+49ed50a0-8e1f-4a31-a0ab-0fc2edd47157,Chandler Fire Department Station No. 5,maricopa-az,True,-1,False,450703,-1462286.4804487438,1254854.4736094875
+4a0f6b0c-9c46-4dfc-818e-6ec38bd9febe,Rural/Metro Fire Station 74,maricopa-az,True,-1,False,271323,-1389198.5471033626,1135174.7969995742
+4be5fb7c-8313-4a3f-a583-fcefc2b8e5f0,Superstition Fire & Medical District,maricopa-az,True,-1,False,537435,-1429638.6310507539,1267390.812467284
+4c686b4a-8753-4454-a847-f524c65cef70,Chandler Fire Department Support Services,maricopa-az,True,-1,False,328572,-1463495.9398946322,1259686.1290707458
+4cd15b46-3197-4c9f-af38-422744ebd478,North County Station 101,maricopa-az,True,-1,False,58114,-1498340.5528480192,1305890.169286245
+4d5541a4-9c7b-43ef-86c9-a8a0929470b9,Mesa Fire Department Station 219,maricopa-az,True,-1,False,515251,-1435874.5920319823,1260872.1558081603
+4d725bfa-67b1-4d1f-aba2-b50dae3eeced,Phoenix Fire Department Station 33,maricopa-az,True,-1,False,264699,-1477808.8815301685,1295408.1342079982
+4e36a40e-a7e5-493a-a9a2-d210a77cc1fc,Avondale Fire-Rescue Station,maricopa-az,True,-1,False,275520,-1496567.390162027,1284031.0352184158
+50678352-dca8-4337-9296-dd9178e03878,Mesa Fire Department Station 206,maricopa-az,True,-1,False,620928,-1449947.4077094784,1271933.3774242755
+50e35fa5-abc3-4a91-a18f-23efee07306f,Avra Valley Fire District Station 191,maricopa-az,True,-1,False,98394,-1424971.2114745236,1156345.8456700642
+511197ba-2026-48f6-9950-3d8bc56bd3a6,Daisy Mountain Fire & Medical,maricopa-az,True,-1,False,326320,-1468948.8244490037,1326440.282739177
+5115aaee-cef4-49be-8655-305663764ccf,Northwest Fire District Station 34,maricopa-az,True,-1,False,489418,-1409045.6180896522,1143702.172269444
+51705aeb-8e7b-4e28-839c-599b887c2d41,Northwest Fire District Station 39,maricopa-az,True,-1,False,680475,-1401652.0477175957,1150486.6709589355
+51715cbf-1c1f-40bb-a470-9a4e1192dc45,Hellsgate Fire Department,maricopa-az,True,-1,False,598695,-1376397.164344457,1360320.2424548184
+5172b70d-1653-413e-8ae9-a1613a838e6f,Tonto Basin Fire District,maricopa-az,True,-1,False,725765,-1400247.3634237726,1312275.9362869668
+51b282fc-dd08-4da9-8766-1044635572fc,Buckeye Valley Fire District Station 326,maricopa-az,True,-1,False,253596,-1516418.3343591148,1271503.9219234544
+52e100db-2a35-4492-8704-07d26c1ad153,Mesa Fire Department Station 220,maricopa-az,True,-1,False,317498,-1444299.6162073994,1269239.2736221007
+535505c7-cff4-4b27-8972-defa21922f72,Round Valley Fire and Medical Department,maricopa-az,True,-1,False,660222,-1212635.268570406,1312504.3564427875
+541ce317-74ee-4a38-be32-c76649655c07,Palominas Fire District Station 3,maricopa-az,True,-1,False,623991,-1343041.4524835534,1023899.3241053931
+55589aac-beca-4c92-bb8b-81f3f8a830d4,Salt River Fire Department Station 292,maricopa-az,True,-1,False,113442,-1452280.118834465,1277293.6549300647
+557394f1-3d75-4417-a273-ef61eb953498,Phoenix Fire Department Station 14,maricopa-az,True,-1,False,642058,-1481818.2690083755,1281128.1931219676
+55caae4c-37fa-42eb-8dd7-80179b0c7e68,Goodyear Fire Department Station #185,maricopa-az,True,-1,False,528261,-1506062.5579276967,1287789.0384598759
+55e53641-91eb-4c7d-bfc4-92b2a8a233c5,Yarnell Fire District,maricopa-az,True,-1,False,302011,-1523263.8510801008,1374384.4778464127
+56352691-b176-4974-8daf-6f36218b1bfc,Daisy Mountain Fire Station 147,maricopa-az,True,-1,False,617163,-1459413.5995369977,1318177.2428821125
+56954bb8-16fe-4ff3-a03b-d8ccd2f9e476,Nogales Fire Department Station 2,maricopa-az,True,-1,False,633439,-1410596.1099634948,1034115.5086724466
+575f0d1b-3890-4e71-8c21-fa5f9b6cf719,Yucca Fire District Station 1,maricopa-az,True,-1,False,687535,-1635575.4031742988,1468926.2175381372
+57d516ae-22d9-4504-8f87-4836117ecec8,Rural Metro Fire Department Station 842,maricopa-az,True,-1,False,155289,-1435140.0172198075,1244334.7706679085
+581465a3-4059-4848-849a-f8a475888af3,Phoenix Fire Department Station 3,maricopa-az,True,-1,False,717656,-1478623.2891619448,1279669.3812526544
+58f76a4d-2965-4464-8fa7-0536f70982b0,Fire Station 423,maricopa-az,True,-1,False,144561,-1455978.7972362107,1232551.0629491503
+5905c58d-706b-4b82-8e84-ffbb8454ccfd,Summit Fire District Station 31,maricopa-az,True,-1,False,600755,-1389551.3352391073,1465939.47652148
+5919f9a7-9acf-4dc8-b6d1-2fdfdf2fd9d5,Phoenix Fire Department Station 15,maricopa-az,True,-1,False,110349,-1483224.439374133,1286173.0916712042
+591f3433-36aa-449a-bdcd-29e3823325e9,Greer Fire District,maricopa-az,True,4298,True,311410,-1228899.7849940222,1304532.8853356105
+5b62c4ff-7b9f-41b2-b310-5ef760ea2cdb,Sfmd Regional Training Center,maricopa-az,False,-1,False,-1,-1426342.8319399755,1264992.282569307
+5b7903f7-810d-4318-b6cf-4e7187eaea41,Tucson Fire Department Station 19,maricopa-az,True,-1,False,728662,-1382972.3326171546,1111335.4118594122
+5d566fcd-875e-46fb-91e3-2a6e96b26efd,Chandler Fire Department Station No. 1,maricopa-az,True,-1,False,53291,-1456730.5345265626,1257294.0936433838
+5dc7056e-ef48-4cdd-9bdc-0d1919db534c,Phoenix Fire Station 55,maricopa-az,True,-1,False,197607,-1475997.5243201384,1309826.3978756953
+5eaa7cb3-f762-473a-9762-6f22f4f9ec03,Buckeye Fire Department Station 701,maricopa-az,True,-1,False,181631,-1525827.4143910278,1277732.2516489292
+5ebe69db-517d-46c2-9ac1-c1694ddf660e,Mayer Fire Department Station 21,maricopa-az,True,-1,False,134920,-1473754.8757136378,1385634.9445185536
+5f998023-7514-492a-b8c5-a917dabcfa2e,Mesa Fire & Medical Department - Station 210,maricopa-az,True,-1,False,42687,-1451585.807338239,1267476.857772206
+5fcb918f-ba30-4910-b4e7-562f325eefab,Scottsdale Fire Department Station 613,maricopa-az,True,39025,False,547685,-1457069.4678252526,1306500.696506018
+6005fa18-b5af-46ae-95c0-43c53020e6d4,Phoenix Fire Department Station 7,maricopa-az,True,-1,False,168317,-1474400.2812009538,1292017.7069208275
+6058f387-4804-4679-9543-483aa9c0aa26,Prescott Fire Center,maricopa-az,True,5180,True,647930,-1484972.8788714653,1416913.8965280775
+60fc5b64-04b2-4b3b-b5d0-be6fa8778fde,Mesa Fire & Medical Department - Station 212,maricopa-az,False,-1,False,-1,-1437607.2917163481,1265883.5089017996
+628d7b9d-f1dd-4f94-88a4-eb42234dfedd,Fountain Hills Fire Department,maricopa-az,True,-1,False,241028,-1442491.1101845817,1291099.1138193037
+6367edc7-49c6-44c3-9f1f-b015a175419d,Phoenix Fire Department Station 19,maricopa-az,True,-1,False,190745,-1471279.6544813232,1275969.9880321578
+639a92a4-a372-4990-8b71-8f07a29ca523,Phoenix Fire Department,maricopa-az,True,-1,False,449423,-1470675.3212767101,1283169.2605704544
+63e9e504-e50e-4e98-addc-5a14722b475e,Elfrida Fire District,maricopa-az,True,-1,False,287648,-1287849.8358400983,1048961.415559673
+641c2301-70c8-4acd-9490-d9e21c37f5bc,Crown King Fire Department,maricopa-az,True,82222,True,98521,-1486893.4762641601,1366114.9705661542
+65872df4-b5d3-41c1-9282-0f72172fb804,Wickenburg Fire Department,maricopa-az,True,-1,False,65499,-1528020.2495494138,1346166.1891269693
+67a94e29-f38f-4200-8bcb-dee07e18aea7,Chandler Fire Department,maricopa-az,True,-1,False,584084,-1458545.6829849428,1258849.2870653106
+68e29b44-6955-48e7-9414-4c97a23c16f3,Peoria Fire Department Station 193,maricopa-az,True,-1,False,629108,-1489182.8530317678,1298548.3327296576
+68eb7a10-6438-412e-b5f0-ebec2becae79,Jonny's Tires,maricopa-az,True,-1,False,711442,-1455244.463284569,1270290.9794852464
+6985fb7c-fde2-46d6-b464-ff3e56966afa,Gilbert Fire Department Station No. 4,maricopa-az,True,-1,False,104709,-1451995.711188222,1259875.6271365313
+69977284-637f-49fd-b4e8-9715a90162d4,Phoenix Fire Department Station 72,maricopa-az,True,-1,False,677844,-1461623.9228570247,1314066.6411838667
+699e0c96-24ea-4c4a-93c7-8f5648c49fd8,Winkelman Fire Department,maricopa-az,True,-1,False,375718,-1366355.6897618286,1208411.8097208876
+6c8db5be-62e1-4ab5-80c8-bfb3fec0aa5d,Pine Lake Fire Department,maricopa-az,True,32131,False,421508,-1606547.0458426292,1488719.3517136248
+6d12c97c-98c6-4477-990d-fbc409d78008,Fort McDowell Marketplace ,maricopa-az,True,-1,False,413019,-1438732.3155158504,1287536.0699457964
+6d507abd-3583-463f-979c-fa08028091d9,Phoenix Fire Department Station 61,maricopa-az,True,-1,False,606881,-1473283.5853450857,1283136.2877466602
+6e012233-189d-4abf-822b-0cf651ab39a2,Phoenix Fire Station Number 48,maricopa-az,True,-1,False,261614,-1481255.8218030415,1309220.0762545213
+6e63db14-92b1-4909-aa16-6fb65fda962f,City Of Mesa Fire & Medical Department,maricopa-az,True,48428,False,598835,-1442827.8079984451,1276077.1521781401
+6f044c4f-53f3-48ee-9cae-0510a65d7b32,Phoenix Fire Department Station 56,maricopa-az,True,-1,False,278506,-1475602.547190538,1318274.1590868742
+6f11626b-ccac-4ed2-9a51-013bb7037b7a,Glendale Fire Department Station 156,maricopa-az,True,-1,False,381529,-1484821.805231912,1306282.3466247348
+6f6e168e-9d8c-487e-929d-37c7b7686221,Mesa Fire Department Station 218,maricopa-az,True,-1,False,588817,-1457718.473305364,1273238.7115500506
+7247cd8b-cbd1-4bb2-863b-c5d7ec187e6c,Northwest Fire District Station 33,maricopa-az,True,-1,False,712378,-1401510.9114011724,1140407.2079148176
+72db044b-610a-4d9d-bec4-9bd646454988,Pascua Pueblo Fire Department Tucson,maricopa-az,True,-1,False,180980,-1408673.0754108282,1116590.0791711302
+73b12a4e-61ac-4470-9c95-d89daaa0d288,Rural Metro Fire - Pima County,maricopa-az,True,-1,False,521037,-1401721.7216349049,1133531.5324643557
+7402ff6a-bdfa-4dd2-b7b0-5ea4aa8494b3,Phoenix Fire Department Station 29,maricopa-az,True,-1,False,612911,-1470340.1416758704,1276782.9827906222
+74f037da-cd41-48da-a108-defeb1d28f30,San Simon Volunteer Fire District,maricopa-az,True,269761,False,312634,-1235558.3733485641,1107294.8064341636
+76f730ac-5493-42ca-b9b1-b65fca98f1f9,Surprise Fire Medical Station,maricopa-az,True,-1,False,211139,-1500950.2000985353,1305881.9786458472
+779967df-6dde-4162-804c-94c24d3512bb,CAFMA Fire Station 58,maricopa-az,True,-1,False,155276,-1477477.8593221444,1410708.92324837
+77b3fdf7-5b01-4191-935b-08200a04a739,Apache Junction Fire District Station 263,maricopa-az,True,-1,False,479986,-1429998.4650857213,1265180.8708567666
+786931e4-f081-4865-80e8-6a4937d43ae1,Arizona Fire & Medical Authority 102,maricopa-az,True,-1,False,76963,-1499981.8470673151,1307859.448972093
+786f1423-5736-4696-89b9-05bca761f0c4,St. Johns EMS Fire Station,maricopa-az,True,-1,False,85168,-1213465.551887212,1356549.1630515915
+78a1229d-db91-49f9-adb3-dc2fc3d8f810,Phoenix Fire Department Station 46,maricopa-az,True,-1,False,325523,-1477909.1740316956,1262626.9927153774
+79fffbd4-f6e5-4d16-9b2c-8bf07778e80d,Navajo Nation Fire Station 81,maricopa-az,False,-1,False,-1,-1372004.6639473545,1456207.4971149617
+7a51cdc4-02a4-43ed-9ca2-3b67b1affc69,Highland Fire Department,maricopa-az,True,-1,False,135995,-1412511.8564825782,1454608.659566537
+7b3bf6b7-dde9-4522-ad5e-376cffa484a0,Queen Creek Fire Station,maricopa-az,True,-1,False,327154,-1443859.1857211723,1252095.164812405
+7ba1714a-5204-411d-9d1b-779c51e24023,Goodyear Fire Department Station 184,maricopa-az,True,-1,False,595167,-1507764.406802335,1282308.1208349082
+7bcff584-62c8-4e7d-a0c3-f01a2b8552e3,Fire Station 133,maricopa-az,True,-1,False,647793,-1494726.4472949102,1299045.3619928646
+7ddcc475-95a2-451b-bca9-39874960fb60,Central Yavapai Fire District Station 54,maricopa-az,True,-1,False,250282,-1471372.2975447325,1400162.2979729087
+7e98486c-e4b9-4e83-b43e-1846efe2c609,Fountain Hills Fire Station,maricopa-az,True,-1,False,366181,-1444490.5950490588,1288379.6915774322
+803cbbbb-e5fa-4375-b758-e9459c29fbc4,Station 606,maricopa-az,True,-1,False,514674,-1454013.9437926393,1290307.7204189755
+8067a95d-a1f7-4b68-af42-b0d2250aef41,Salt River Fire Department Station 294,maricopa-az,True,-1,False,51569,-1454309.772634417,1279959.1045393422
+808e1b71-0361-4614-90de-6be2084ca716,Buckeye Fire Station 704,maricopa-az,True,-1,False,478959,-1521959.2453528424,1311850.626741277
+80a1b420-f8b5-4cf3-9dcd-601464edb358,Maricopa Fire Station 575,maricopa-az,True,-1,False,347566,-1483060.6500175076,1236164.4187967782
+8284070c-125f-4b79-ae9f-069e0c4b0256,Fort Huachuca Fire Prevention Office,maricopa-az,True,-1,False,389843,-1350034.98860494,1043739.3083583514
+84c1ac4e-13b5-454e-8e2f-68c03bcfde7b,Peoria Fire Department Station 192,maricopa-az,True,-1,False,508592,-1489472.2149823257,1303746.4819297988
+85cb09d6-6397-4a1c-aeaf-09a87284a54c,JEM Security,maricopa-az,True,13396,False,434421,-1458194.5816882087,1296150.81592271
+860b49b9-4b68-4344-8627-8de3f6bf8f06,Avondale Fire-Rescue Station 173,maricopa-az,True,-1,False,232829,-1498836.6887548266,1280054.5503845918
+8612b1af-bd1b-4d64-be6b-f5ef4ffa6546,Chandler Fire Department Station 2810,maricopa-az,True,-1,False,718771,-1458481.5057242557,1250724.1181934224
+86774692-fe1a-446d-894a-c02ce4218f3d,Ash Fork Fire Department,maricopa-az,True,-1,False,480549,-1480427.8350781836,1480661.3576479135
+8720c2ea-cc65-4b45-a708-ae601d947bc5,Central Arizona Fire And Medical Authority // Station 61,maricopa-az,True,-1,False,197456,-1487546.552009621,1430700.1131654314
+87342072-fd76-4ea0-8d29-9c6b1d06ba46,Rio Rico Fire District Station #2,maricopa-az,False,-1,False,-1,-1412985.3372146788,1042216.4021416991
+8747e424-ab94-474a-b500-6cb701d28447,Flagstaff Fire Department Station 2,maricopa-az,True,-1,False,463661,-1404676.1941161365,1464575.7408826074
+87f0e16e-cc7c-4965-8761-363fab02014a,Phoenix Fire Department Station 59,maricopa-az,True,-1,False,64832,-1488713.7239941133,1279344.882208279
+87f1a09f-0b38-4d0c-b2f5-4988adac8aa5,Scottsdale Fire Department Station 15,maricopa-az,True,-1,False,479504,-1454580.0106011177,1311769.6011381354
+882f50ea-0998-4499-b04d-00bdc7ccb415,Avra Valley Fire Station,maricopa-az,True,-1,False,601829,-1426484.0996936115,1170520.094737072
+885ae8c9-dad9-4ebb-b344-9f5a34cd2321,Fire Station 45,maricopa-az,True,-1,False,158213,-1468896.4774320428,1302241.5470866472
+88696b83-67a5-4762-917e-ee4a46912bc8,Phoenix Fire Department Station 23,maricopa-az,True,-1,False,184583,-1472460.312117067,1272975.5981064057
+8985fae3-b9a1-4a34-b80f-c20deca40c2a,Mesa Fire and Medical Department Station 205,maricopa-az,True,-1,False,189752,-1447384.647135257,1268281.9332286648
+8995732f-cb41-4a7e-897d-b785e474b8bf,Tucson Fire Department Station 13,maricopa-az,True,-1,False,588526,-1385063.103733633,1120598.5767207697
+89fa8730-aa19-4851-83e3-dd84c9f92a71,Fire Station 104,maricopa-az,True,-1,False,20317,-1494389.7652211983,1311199.805244184
+8b44cbf8-86e8-4a69-b284-2fd0412f704e,Groom Creek Fire District,maricopa-az,True,-1,False,67830,-1491076.752862958,1397418.4288035873
+8bb703a3-3e3d-47df-bd3d-e11d9d901980,Patagonia Volunteer Fire & Rescue,maricopa-az,True,347933,False,407835,-1389866.1716642834,1049029.839076213
+8cc2839a-8b61-41d9-98bb-3f276748741b,Tucson Airport Fire Station,maricopa-az,True,29431,False,36499,-1396312.1655069722,1114317.4010515634
+8d37a4c8-bef3-4465-b19f-b28af0a38790,Chandler Fire Department No. 6,maricopa-az,True,-1,False,427986,-1457295.7987978477,1260656.7708477098
+8e4d35ce-c096-4d6e-b1a3-ebe773146161,Tucson Fire Department Station 17,maricopa-az,True,-1,False,242297,-1381015.785088783,1116690.8327447346
+8ea03456-2e91-4f43-ad08-26744c4fbe3f,Superior Fire Department,maricopa-az,True,-1,False,402336,-1392825.2685789259,1245425.7441961546
+90bbfe14-9320-40f5-90d1-31b52a919f04,Central Arizona Fire And Medical Authority // Station 51,maricopa-az,True,-1,False,492050,-1494295.126055932,1408833.5914433273
+90f04b20-d814-4386-9393-7c2bc8832b5a,Scottsdale Fire Department Station 608,maricopa-az,True,-1,False,439660,-1456303.336591255,1291943.6157168685
+90f84276-3c89-49ca-b3f2-6f7812fc8744,Clifton Fire Department,maricopa-az,True,-1,False,172415,-1231165.9128011735,1195907.5229630107
+912cedc8-0d29-4044-bb3d-8dbb01ce807e,Tempe Fire Department Station No. 3,maricopa-az,True,-1,False,631045,-1463762.245654861,1268011.469646005
+91595a30-951f-4279-a237-04145696821f,Fire Station 611,maricopa-az,True,-1,False,334944,-1456315.3373045858,1300393.051389936
+9189132f-8b77-4152-a6bf-567597b30ba4,Paradise Valley Fire Department - Station 91,maricopa-az,True,12349,True,633280,-1466360.322795801,1289418.9334929213
+9227bc04-7de8-429f-b2b1-2d87b0a8f31b,PMT Station 605,maricopa-az,True,-1,False,517604,-1460788.262225206,1290889.8712770033
+92a0a43a-2d3c-4fcd-8b46-56b891827912,Copper Canyon Fire and Medical District,maricopa-az,True,-1,False,294233,-1436751.1573768095,1397174.60760267
+941f5808-1474-4e55-946c-cad427c36ed5,Phoenix Fire Department Station 36,maricopa-az,True,-1,False,128356,-1473893.2066362724,1304470.86141387
+945eb82a-39e3-43e1-8b96-951cb76a563f,Tucson Fire Department Station 16,maricopa-az,True,158878,False,526072,-1384978.9894351268,1126495.1249511912
+948f22ba-381f-4dc6-be25-fdfb33a4ab4d,Phoenix Fire Department Station 50,maricopa-az,True,-1,False,199173,-1478541.901403083,1303991.897576806
+95e9ba8f-93e9-42ac-8e31-048a238ec1a6,Tucson Fire Department,maricopa-az,True,138071,False,610687,-1398890.0843943716,1126364.4635934976
+95ef1cf2-99b3-4878-a294-d932e66f593c,Mesa Fire & Medical Department - Station 203,maricopa-az,True,-1,False,667525,-1458230.5785224817,1270857.6317599306
+96668416-2ea5-4783-bbbe-4a66dbc3deb1,Peoria Fire Department Station 195,maricopa-az,True,-1,False,731166,-1491145.6823738015,1308704.0295705951
+969791c8-321f-41fc-a319-a15e14263430,Scottsdale Fire Department Station 610,maricopa-az,True,-1,False,589661,-1454705.1459671876,1296280.3155306405
+96b513c2-3d84-4823-92b3-a792b80c19dc,Taylor-Snowflake Fire & Medical,maricopa-az,True,-1,False,442167,-1280232.1965259844,1362587.2047864767
+98c050c5-912f-474a-9c71-62cfabe9ae62,Arizona City Fire District,maricopa-az,True,-1,False,32480,-1453358.7721265552,1195802.2355872476
+98d6c3fa-2ca4-4842-8fb7-7e4c7614aa4f,Santa Rita Fire District,maricopa-az,True,-1,False,180545,-1408827.788034246,1084055.7915419175
+998bf210-679b-4039-9652-c09bb5231f9c,RCI Systems,maricopa-az,True,-1,False,286120,-1467566.9173262801,1270930.9653890752
+9a360e7b-4416-4c9c-a76d-063121951c9f,Phoenix Fire Department Station 37,maricopa-az,True,-1,False,413668,-1466634.287028554,1298188.1741713153
+9ba8f2e1-5397-4289-b7cb-9460605b884e,Davis Monthan Fire & Emergency Services,maricopa-az,True,-1,False,632565,-1390079.8240956613,1119295.231722641
+9bc8c9a8-a3f1-4602-ac12-4e061be57ce7,Daisy Mountain Fire Department Station 142,maricopa-az,True,-1,False,533789,-1473143.2062438123,1324302.3358885073
+9c0baee3-aeee-4f32-bc9a-9b1705cb8d12,Central Yavapai Fire District,maricopa-az,True,-1,False,315296,-1477443.019505468,1408223.5409719162
+9c298af6-a9fa-4c9a-90ca-6eab6f0952b4,Northwest Fire District Station #38,maricopa-az,True,-1,False,505437,-1404752.5750024265,1143590.3231979918
+9d2423b2-fb53-4cef-a63b-ef420e39ed00,St. 429,maricopa-az,True,-1,False,26543,-1471680.9358600152,1256652.0614151037
+9dbd5991-ef95-4c54-ad46-13267f459e70,Ak-Chin Indian Community Fire Department,maricopa-az,True,-1,False,184859,-1483427.9311502292,1232071.7091811432
+9f2552b5-ec27-4038-8bf2-5b1aa9480160,Phoenix Fire Department Station 20,maricopa-az,True,-1,False,88219,-1476410.5903652539,1288666.5270193191
+9fa86d33-7aa5-48fa-ab60-aafc1371a6ce,Tucson Fire Department Station 5,maricopa-az,True,-1,False,502835,-1393954.9236313524,1129450.4183418853
+a05f377b-032a-4be0-a9a7-6d677254d766,"Safe Arizona Firearms Education, LLC.",maricopa-az,True,-1,False,436782,-1453026.6447099487,1263677.588029154
+a07438f8-d0bb-4cc1-aacc-fe85f8ed4313,Glendale Fire Department Station 152,maricopa-az,True,-1,False,192902,-1487917.3349117525,1289003.9371659665
+a20ede05-7d24-46a8-869e-144c769f0dea,"Casa Grande Fire Department, Fire Station 501",maricopa-az,True,-1,False,305538,-1458393.0603033658,1210943.3900331429
+a2236306-ddce-4c73-bf7b-29bfff786096,Christopher Kohl's Fire Department Christopher Creek Station 51,maricopa-az,True,-1,False,107550,-1365733.254655828,1358436.4375732432
+a26aca92-69f5-40eb-a3b9-9a312eec97c8,Sedona Fire District Station 4,maricopa-az,True,-1,False,593257,-1422716.8000604184,1430360.5531160957
+a2efac47-9b73-4f5f-b4f2-353aa1af126c,Fire Station 1,maricopa-az,True,-1,False,641604,-1477627.4020952028,1278680.6642728762
+a3c85b76-41c0-440d-a4b4-7b7c0097334e,Tempe Fire Medical Rescue Department,maricopa-az,True,-1,False,233041,-1463265.3367601195,1272440.7494689755
+a3ee3459-6398-497c-bbea-8dd431dd8479,Tempe Fire Department Station 4,maricopa-az,True,-1,False,502905,-1466249.6962953531,1265512.1544209558
+a40acf95-3fb2-4d87-b0d6-e35542cc351e,Sun City Fire District Station 131,maricopa-az,True,-1,False,610054,-1491816.2951088783,1302698.470038628
+a46b40f4-984c-4237-9fd6-628b05a694ca,Phoenix Fire Department Station 38,maricopa-az,True,-1,False,15562,-1470693.0916373113,1264366.633104252
+a4bb5105-d29e-4b5a-aacb-b29b0240db87,Golder Ranch Fire,maricopa-az,True,-1,False,375754,-1394906.7675532403,1144330.6341586404
+a661c629-5d4b-4dbe-afe0-95620b0e3607,Mesa Fire Station 201,maricopa-az,True,422929,False,499948,-1455017.5483574267,1271352.3201822152
+a6b90790-0cc8-48cd-b0ff-07e43a4673ff,Animas Vol. Fire & Rescue Dept.,maricopa-az,True,-1,False,385925,-1202493.5303373018,1067399.1522322292
+a6d8eca1-bd1b-49d7-9e26-15e3d13df7c6,Rural Metro Fire Station 841,maricopa-az,True,-1,False,94220,-1435551.857319204,1238431.1330836806
+a8a8cabb-0a42-4cd5-bd0e-b9651004b15e,Tucson Fire Department Station 22,maricopa-az,True,-1,False,108466,-1394184.4980322155,1115647.1826319406
+a9085c94-8724-4b13-bec9-9ad5abe5ef4f,Sun City West Fire Department,maricopa-az,True,-1,False,719491,-1498267.3077535937,1308713.0271010085
+a9e4b0ba-4442-42f6-a069-9a5291b09e1b,Sherwood Forest Estates Fire District,maricopa-az,True,14309,True,724455,-1440857.5943987116,1476017.1958594695
+aa53fa76-a67a-45a9-a543-72e6b7e498f5,Sierra Vista Fire Department Station 1,maricopa-az,True,-1,False,222572,-1345699.8880926487,1043530.8492688441
+aaa8a575-8d56-460c-bff6-c29e9964b164,Picture Rocks Fire District Station No. 121,maricopa-az,True,-1,False,560052,-1418917.821469693,1143363.112245324
+ab0f59b9-fd28-4eb3-bebc-7906c3f2d239,Surprise Fire Department Station 304,maricopa-az,True,-1,False,702401,-1503229.3545496124,1310259.8293464119
+ab8fcac0-22e5-464b-960c-994d5c9839cc,Buckeye Firehouse 702,maricopa-az,True,-1,False,548373,-1519893.5332045595,1283775.4042960186
+acedf332-ebba-4040-9eb6-586e0457528b,Maricopa Fire and Medical Department Station 574,maricopa-az,True,-1,False,330348,-1482594.2944892673,1234159.2112022238
+ad491224-5867-4734-856c-a744bdce736e,Mescal-J6 Fire District Station 171,maricopa-az,True,1102,True,17418,-1352653.9077413832,1091619.300271224
+ad58159b-d2bb-4b62-81ba-0208ea4ac0c9,Gilbert Fire Station No 6,maricopa-az,True,285544,False,331759,-1446373.222781318,1260562.603379898
+ad737f58-7a15-4aa7-910a-01e9ecd4afb8,Cottonwood Arizona Fire Department,maricopa-az,True,-1,False,685125,-1448386.4522821032,1419700.1440381962
+adef7504-f4ed-4359-91ec-466318d4192b,Mesa Fire and Medical Department Station 217,maricopa-az,True,-1,False,276265,-1435901.5662132392,1263820.4484474235
+afc3f46e-df2c-492a-8adc-2c88ca7d0f69,Chandler Fire Department Station No. 8,maricopa-az,True,-1,False,397439,-1459738.7787138694,1258645.5074457054
+b00e9f5d-0b35-497d-99c7-bc791a0034e1,Tubac Fire District Station 2,maricopa-az,True,-1,False,556728,-1414664.853299777,1048457.44643937
+b0639903-ed28-458a-a728-51b2c1fb4526,Thatcher Fire Department,maricopa-az,True,-1,False,694937,-1275952.4681981828,1179106.6420747149
+b0f64cc0-35a3-4472-8230-83381b924e0e,Phoenix Fire Department Station 39,maricopa-az,True,-1,False,48478,-1481341.4884960342,1272952.6323002125
+b1771099-2207-440c-8cb8-ca9d4d7a205b,Tucson Fire Department Training Academy,maricopa-az,False,-1,False,-1,-1390207.2131730702,1108264.5218890323
+b2c0f4cb-4d51-4138-8c17-aab2cf0791ad,Peeples Valley Fire District,maricopa-az,True,111003,False,198265,-1523457.8502513163,1381241.1112306134
+b35cfefa-ebfd-4fc3-b499-55107e5e677a,Phoenix Fire Department Battalion 8 Station 30,maricopa-az,True,-1,False,247599,-1479208.3068686142,1290448.926411707
+b38384e5-d368-428f-9bbb-dc7c05ddcaa7,Sierra Vista Fire Department Station 2,maricopa-az,True,-1,False,610060,-1343394.4333467057,1040717.7817315076
+b3920324-056f-4dbe-94f8-5580c9d40d9d,Bowie Fire District,maricopa-az,True,-1,False,534119,-1258987.0500017991,1117759.8310507825
+b43e93c2-0c82-411e-946d-7ee189a61ad4,Douglas Fire Department,maricopa-az,True,-1,False,41610,-1279425.402783534,1010105.8646717675
+b4759edf-e1be-49d1-8bb3-8adfe5d40c01,Avra Valley Firefighters Charities,maricopa-az,True,-1,False,98394,-1424962.7190950587,1156299.7687220634
+b48006a7-973f-4bc2-b50c-b7aa798841cd,Fire Station 71,maricopa-az,True,-1,False,435320,-1392829.2136548283,1116784.3502648175
+b4824a83-aff2-4196-bba1-2ad3f30aa6a9,Goodyear Fire Department,maricopa-az,True,-1,False,163736,-1504121.6243349195,1283205.9301703633
+b4f27da2-99b9-4e77-af75-d77ac8613ad7,Phoenix Fire Department Station 1,maricopa-az,True,-1,False,717,-1477609.990702593,1279097.7016364175
+b51050c4-4baa-4d86-82c4-8c124f903d37,Phoenix Fire Department Station 18,maricopa-az,True,-1,False,292805,-1479169.5243053713,1285923.4980222923
+b5e337ba-c3aa-420c-9a33-56efaaeb996f,Gila River Indian Community Fire Department Station 429,maricopa-az,True,-1,False,220813,-1471705.6033694958,1256689.2807975516
+b7ba4f3a-9e60-417c-b7f0-598fe3f9ab97,Oracle Fire Department,maricopa-az,True,-1,False,623037,-1374565.5372140163,1167835.5342305698
+b7fb2bb4-8ab3-4104-8ced-5ec715003722,Mesa Fire Department Station 202,maricopa-az,True,-1,False,27439,-1453736.595367664,1269105.8068120515
+b85512e3-37f8-461f-981c-aff8fa1850ce,Fire Station 101,maricopa-az,True,-1,False,495090,-1498354.877718369,1305881.9011568623
+b8f39d3b-a871-4d07-b11f-6dfa29804e25,Tucson Fire Maintenance,maricopa-az,True,-1,False,590254,-1398040.756622833,1121817.0423934634
+b91863d9-a899-4a17-8ef8-60f7ed9cb122,Rio Rico Fire District Station #1,maricopa-az,True,-1,False,555629,-1412423.3131767823,1044144.0654730346
+b9986790-8e07-4481-86e8-b6eb34da1cf1,Phoenix Fire Department Station 57,maricopa-az,True,-1,False,419259,-1480783.5558208574,1269567.7359302533
+b9e9a282-93c5-4253-b766-b4baa4d4e9ff,Arizona Fire and Medical Authority Station 103,maricopa-az,True,-1,False,379928,-1498241.8741887007,1308719.71504141
+ba3db96c-e0c5-4795-950e-749a5249acd9,Rural/Metro Fire Dept. - Operations Center,maricopa-az,True,-1,False,276249,-1460513.7764351692,1281164.4286903106
+ba446ed4-80d9-4d1f-adcf-2f1f6877130f,Glendale Fire Department,maricopa-az,True,-1,False,469672,-1485508.7895194972,1290282.4346588382
+ba4524e3-c9e8-4711-966a-798befa25135,Pinetop Fire Department,maricopa-az,True,-1,False,279238,-1267261.8611085385,1320507.6416129677
+ba7669a4-9e30-4d15-b2bf-7a37ed20157e,Phoenix Fire Department Station 9,maricopa-az,True,-1,False,278153,-1475872.17738102,1283423.794664429
+babea0e8-b4e9-488e-a80b-dd2db4419bd8,Tucson Fire Department Station 9,maricopa-az,True,-1,False,414567,-1387975.989229758,1124047.2806911187
+bb3ee808-ea60-4f4d-af89-51ce55cea0d2,Phoenix Fire Department Station 54,maricopa-az,True,35241,False,38904,-1494114.4655273326,1287500.7370817512
+bb68651d-92ca-4e34-8a36-b382e203c4c3,Tucson Fire Department Station 3,maricopa-az,True,-1,False,472660,-1395547.5170450564,1126469.5197820233
+bb9d892e-34fc-45d1-8f92-cb0985e460ac,Phoenix Fire Station Old 25,maricopa-az,True,-1,False,6173,-1486649.2414970738,1285362.3086613766
+bbffcacd-ad1f-42ab-9f66-67f890251115,Camp Verde Fire Department,maricopa-az,True,-1,False,294233,-1436758.7762389872,1397175.1539894866
+bd3f0b83-8ead-4ec7-8ddb-13584f977073,Mesa Fire Station 211,maricopa-az,True,-1,False,26594,-1453499.8836213704,1275092.943782898
+bdddcff3-22fd-4d83-9849-2b4c683e733e,Junipine Fire Department,maricopa-az,True,-1,False,200007,-1453499.4478279054,1491254.5658745475
+bdf8002a-212b-4d6c-a3f9-bf20e05b8c42,Phoenix Fire Department Station 10,maricopa-az,True,-1,False,391686,-1480052.0609130287,1282574.2532567058
+be69f8c5-13a4-4a57-88b4-6e47a78fee08,Mesa Fire Department Station 201,maricopa-az,True,-1,False,601825,-1455014.543741573,1271334.0100650007
+c067192c-2fdb-4df1-86b7-06d6e1f4bb86,Sun Valley Volunteer Fire District Station,maricopa-az,True,22,True,123195,-1267603.439562851,1418804.7268305966
+c0777cc4-54f1-4018-b1f6-12cde7d89036,Gilbert Fire and Rescue,maricopa-az,True,-1,False,389200,-1453389.008784801,1261118.4755548392
+c1f7636d-9eee-41a3-9093-ec312548225c,Harquahala Fire District Administration,maricopa-az,True,-1,False,615010,-1576465.1273233893,1294814.7197207843
+c27d1636-a542-4e9b-9e7a-e228e24e3305,Phoenix Fire Department Station 22,maricopa-az,True,-1,False,196725,-1477802.1898094793,1273167.0445983822
+c2f0249a-e814-46f8-8145-35de83ebae84,Rincon Valley Fire District,maricopa-az,True,-1,False,202936,-1375382.1381569775,1098797.0466903185
+c338c9f8-659f-4486-8462-2ac5a9c83353,San Carlos Fire Department,maricopa-az,True,-1,False,60540,-1330980.4716428304,1244272.4501199364
+c3f8b9ec-a14a-4b09-ba91-e192550f1111,Skull Valley Fire Department,maricopa-az,True,-1,False,515704,-1512142.5366047297,1404332.2772665988
+c444a847-8d25-482d-bb9a-fd98850417d3,Maricopa Fire Medical Department Station 571,maricopa-az,True,-1,False,45018,-1478788.2078598836,1236029.4540226373
+c47f818b-3b34-41d5-81ee-bbd2a1cbcdce,Fort Thomas Fire District,maricopa-az,True,-1,False,394449,-1291770.446121793,1202631.8083244916
+c4fdf228-0085-4c68-ae09-d37291f25120,Jerome Volunteer Fire Department,maricopa-az,True,-1,False,52,-1456639.6450389512,1422861.4519583115
+c5aa7df0-b7e8-4d17-b7b0-0be30c7b9887,Beaver Valley Fire Department,maricopa-az,True,21568,True,345863,-1390647.9369979396,1364666.2333846458
+c64fe5ee-3535-4b64-bd39-3361ad837082,Highlands Fire District Station 23,maricopa-az,True,-1,False,677987,-1411054.7922463778,1453963.819822694
+c71af74c-8f91-4f0c-8ffc-37737cd118b6,Phoenix Fire Department Station 45,maricopa-az,True,97035,False,612292,-1468839.0059822404,1302089.7104778113
+c82e7e44-9f27-4777-9c98-68729f9e941d,Chandler Fire Department Station No. 7,maricopa-az,True,-1,False,326713,-1455686.9516564964,1248608.7262507523
+c98ebd4a-1523-434a-aeb4-9716e3676012,Gilbert Fire Department Station No. 1,maricopa-az,True,-1,False,641427,-1448612.9600858374,1257775.8826303151
+c9a51cf0-f9e0-45cb-a6e2-bd8423e7b0ae,Casa Grande Fire Department - Fire Station 504,maricopa-az,True,-1,False,472820,-1454056.8807528429,1216876.018763777
+ca7da506-5e93-4aa2-8e2f-eae6074ea2b8,Lakeside Fire Department,maricopa-az,True,26495,True,101486,-1275137.9889847087,1327179.0948576627
+ca994eb9-24db-4a59-9b9a-f4ce251eaedc,Scottsdale Fire Department Station No. 1,maricopa-az,True,-1,False,442539,-1462611.6478517728,1278348.624148738
+cb0b7416-24d8-4526-a1e2-c859fdef2a85,Phoenix Fire Station 41,maricopa-az,True,-1,False,186126,-1477037.35229896,1301240.9265674627
+cb0e854a-6e33-4ad8-b4eb-e9c04b6ac49e,Scottsdale Fire Department Station 2,maricopa-az,True,-1,False,202259,-1462236.082220399,1281348.102362802
+cb663219-c9a0-4271-81ea-76e583a32789,Velocity Fire Equipment & Sales,maricopa-az,True,56262,False,60912,-1390721.5544122437,1114801.4607828245
+cb79e6e9-a341-4e99-ae0e-9e49711575ba,Sun City Fire Department,maricopa-az,True,-1,False,537604,-1492045.5950422205,1304312.4514909505
+cbb6c356-fc05-4554-b1b3-f0105f3b0976,Fire Station 843,maricopa-az,True,-1,False,362878,-1433035.1342254167,1235887.9307444298
+cc0a2408-8e88-451f-9ca4-fd432403e928,Phoenix Fire Department Station 21,maricopa-az,True,-1,False,373724,-1481437.8660259359,1277924.048766651
+cc2592ca-649e-48c8-89a0-eb5011a431a0,Cherry Volunteer Fire Department,maricopa-az,True,-1,False,272643,-1453456.1075470047,1403711.9972009396
+d0e4b63b-62d2-4c40-8290-b26e1b4c5b4d,Bisbee Fire Station,maricopa-az,True,-1,False,452054,-1314154.9074301708,1026784.4349876378
+d113c357-f1e1-427e-88bc-5d69b8445472,Gilbert Fire Department Station No. 11,maricopa-az,True,-1,False,401991,-1449914.4742386509,1248076.8360023266
+d189c0e6-5429-40e0-9eb2-2511caf4711f,City of Mesa Fire & Medical Administration,maricopa-az,True,-1,False,148469,-1455791.5716136796,1271381.5255409167
+d22740d8-9ce9-439b-a277-5e82a0f6b428,Corona De Tucson Fire Department Station 181,maricopa-az,True,-1,False,128194,-1384201.0223973847,1095147.5225901087
+d25055ea-8b58-495d-8881-4e319d597bce,Walker Fire Department,maricopa-az,True,-1,False,692166,-1485640.4163642533,1394303.5638137357
+d2a0ec0f-29e0-4be8-9147-5aeb159e4950,Rural Metro Fire Station 857,maricopa-az,True,-1,False,59657,-1440750.0726341296,1268642.8959541107
+d2a1ead2-6fbc-446e-a66d-97b959ee7625,Phoenix Fire Department Station 30,maricopa-az,True,-1,False,365666,-1479275.6447618164,1290323.3348376525
+d2f947e4-fe7e-47fc-8f48-c87e6e3e91ef,Surprise Fire-Medical Station 307,maricopa-az,True,-1,False,539382,-1504715.8660999427,1299932.4594450335
+d346cac7-d10b-4ff2-a73f-401194e91b67,El Mirage Fire Department,maricopa-az,True,-1,False,211813,-1496978.0937631407,1300006.570804727
+d3c3b0bd-c12e-4885-9f0b-149c1eaf3b35,Nogales Suburban Fire District Station 2,maricopa-az,True,-1,False,130690,-1410912.8834115998,1036008.1502182314
+d3dd6224-e43a-408c-8c04-6daa980cf3a4,White Mountain Apache Fire & Rescue,maricopa-az,True,-1,False,726373,-1279263.108089296,1290012.5306917315
+d4fecd44-716e-47d4-8485-a6e201d1d620,Surprise Fire Medical Station,maricopa-az,True,-1,False,646577,-1502137.5371295505,1302810.40251339
+d5bfb94f-7f67-4bc7-9494-7b1828b24c7e,Phoenix Fire Historic Station 8,maricopa-az,True,-1,False,112150,-1477562.1850389498,1281396.107535726
+d654cb58-874b-4aa4-8272-00bf3eb45df6,Rural/Metro Fire Station 72,maricopa-az,True,-1,False,41471,-1379225.866137454,1127862.6482853394
+d6c35dfc-131d-41a0-ba5c-20f2c78094b6,Scottsdale Fire Department Station 614,maricopa-az,True,-1,False,265697,-1451053.297710149,1306864.294663061
+d717f963-1714-4af3-adb9-2ec369c7be6a,Houston Mesa Fire Department,maricopa-az,True,-1,False,42596,-1391340.4861721303,1358979.1087085009
+d7bc66c3-2f2e-4655-8cc8-e0d201c63a90,Glendale Fire Department Station 153,maricopa-az,True,-1,False,373849,-1484253.866266494,1298526.817905706
+d887b8ee-c9f6-4fbc-9980-0dbbdb63608f,Golder Ranch Fire District Headquarters,maricopa-az,True,107996,False,414709,-1392981.3868315,1146432.3360040246
+d89ef8ac-8f87-4879-8647-2c463c5fd340,Corona de Tucson Fire Department Station 182,maricopa-az,True,8836,True,359973,-1387088.650449713,1093208.3745265754
+d8bfaad8-31f8-4fef-8bcc-7e42d8c1bc90,Mesa Fire and Medical Department Station 212,maricopa-az,True,-1,False,22655,-1438894.9243399927,1263414.1193513584
+d95ca4cd-d427-43a9-bac8-55d3d0a997b5,Phoenix Fire Department Station 43,maricopa-az,True,-1,False,447601,-1472700.897615055,1261638.7196636666
+da16dfdd-e630-4a3d-a559-3a82fe8c4a2c,Mesa Fire & Medical Department,maricopa-az,True,-1,False,477743,-1442321.2144129337,1266414.2020322524
+da2c3085-c3b7-480f-b6a0-1d5958c665fa,Fire Station 73,maricopa-az,True,-1,False,513122,-1384705.9593901918,1131878.9436369867
+dab49e03-93dc-448b-91d3-ddc1c25053b3,Rincon Valley Fire District Station 1,maricopa-az,True,-1,False,373867,-1374230.2521661222,1108339.485166697
+dae1fd55-0384-474e-8f8e-f9bc45b51a1c,Kaibab Estates West Fire Department,maricopa-az,True,-1,False,313685,-1480002.6623842884,1481535.025715554
+db1478b5-acdc-4394-88bb-49c84c12c9f5,Gilbert Fire Department Station No. 2,maricopa-az,True,-1,False,623959,-1447266.198732861,1264037.706006489
+dd0a252b-e069-4178-ad85-ab3a506dcabb,Goodyear Fire Department - Station 181,maricopa-az,True,-1,False,453351,-1503819.7868301757,1283546.3564886115
+dd8740ec-53a3-493b-9a5f-40a0ddabce43,Joseph City Fire District,maricopa-az,True,-1,False,634167,-1293306.8060297878,1419582.118753111
+ddc00fb0-9740-4c44-a117-b13e1d8037e9,Mesa Fire Department Station 204,maricopa-az,True,-1,False,192232,-1457869.2756175105,1268637.8465828581
+dde58202-5ab3-4990-959c-ff03175f3501,Glendale Fire Department Station 151,maricopa-az,True,-1,False,576708,-1484344.2911682716,1289890.0008613255
+de306eac-ebcb-42df-92b1-5ebc1cb4edd3,Tucson Fire Department Station 4,maricopa-az,True,-1,False,185967,-1400499.4121737445,1130077.786336737
+de383992-7e1f-4b5d-a067-ed7f58d4b421,Glendale Fire Department Station 157,maricopa-az,True,-1,False,401909,-1485156.9423854265,1294180.054571022
+df3de446-223a-4d30-85e6-cf2ec3fc36ff,Chandler Public Safety Training Center,maricopa-az,False,-1,False,-1,-1463894.596195829,1254078.6009269601
+e0503817-8891-470e-95f6-6aff9917a68f,Phoenix Fire Department Station 16,maricopa-az,True,-1,False,638209,-1475492.5768012141,1276423.174757501
+e07f1c26-36cb-4a63-af91-eb59e153ab28,Buckeye Fire Department Station 706,maricopa-az,True,12912,True,245087,-1526194.9873120575,1284215.523527165
+e0d9576f-9d50-4eab-8c6d-2b02874e7950,Peoria Fire Department Station 196,maricopa-az,True,-1,False,161481,-1494495.4889543687,1314510.1382795551
+e10b5f44-2217-4f25-a235-e26e2b6029bf,Coolidge Fire Department Station 1,maricopa-az,True,-1,False,678300,-1435004.4867472968,1218307.5244004587
+e178548a-147c-4cc6-8db3-efddf49e60c6,Tri-City Fire District Station 11,maricopa-az,True,-1,False,196016,-1365742.7899656007,1256020.5731242942
+e367ec35-3dd5-42de-985d-39ee5265d9d2,Glendale Fire Department Station 155,maricopa-az,True,-1,False,211131,-1484262.377776029,1303063.5994584386
+e44000e9-9c27-473f-918d-747c42c57c02,Tonto Hills Volunteer Fire Department,maricopa-az,True,-1,False,172994,-1447178.7634385575,1321026.7769513214
+e4f5e92d-5cb2-4537-b7b3-5b98d98c5976,Mesa Fire and Medical Department Station 207,maricopa-az,True,-1,False,556537,-1460952.8510670143,1266973.1730930468
+e54a791d-f653-402b-af08-baa51405e495,Sedona Fire District Station 3,maricopa-az,True,-1,False,194579,-1424539.5910271148,1420589.8947606168
+e6991ccd-df07-41ab-8092-0eda18c7afe0,Mesa Fire Department Station 214,maricopa-az,True,48428,False,598835,-1442822.678015608,1276077.7233750504
+e709c727-7f91-400c-805d-a986b8c8d94d,Safford Fire Department,maricopa-az,True,-1,False,464728,-1271984.3283434238,1176551.6731223804
+e7222a1c-9511-4e66-88a4-ef2089af4b90,Detection Logic Llc,maricopa-az,True,-1,False,361248,-1395888.124984285,1125433.9934211415
+e779e1c8-7520-4acf-9133-92be8d0c6eea,Chandler Fire Department Station 283,maricopa-az,True,-1,False,222862,-1462807.3702773093,1259248.5534834487
+e7d75a47-9634-4fc6-8d72-c480a5aaa6a9,Central Arizona Fire and Medical,maricopa-az,True,-1,False,257357,-1477447.8112939154,1407257.9632541353
+e80113d6-10b3-44ff-9501-7964b61251d0,Glendale Fire Department,maricopa-az,False,-1,False,-1,-1496886.482263005,1292101.375315411
+e80263e8-7df7-4cfa-b8d9-31e083d53fdf,DMFD Fire Station 147,maricopa-az,True,-1,False,617163,-1459422.3398477572,1318181.8485563458
+e8265010-5ae5-49a3-931b-a311a1deb984,Peoria Fire Department Station 194,maricopa-az,True,-1,False,525159,-1493036.396604961,1294630.7226544188
+e86ae482-5e59-410d-9740-1e91dc7cc797,Tucson Fire Department Station 12,maricopa-az,True,-1,False,594449,-1381506.0180430992,1123853.5690983734
+e8933edb-8fc3-425b-a176-e4f8436748f6,Phoenix Fire Department Station 60,maricopa-az,True,-1,False,363984,-1478403.4208425467,1292041.5217230837
+e8cb8712-0bdf-410b-9869-4cfb904d1e23,Boeing Mesa Fire Department,maricopa-az,False,-1,False,-1,-1445289.3810663684,1275544.8465136322
+e960a20d-cc9d-4bd3-b49a-624f57d1bf8c,Florence Fire Station,maricopa-az,True,-1,False,723893,-1422003.5533272903,1223017.0035519542
+e97da040-6e14-4845-a9c0-99fb642392a1,Prescott Fire Department Training Center,maricopa-az,True,48174,False,440168,-1487312.9429484042,1408549.3375326004
+e99f4778-89a5-4759-8738-8e19719af05e,Northwest Fire District Station 36,maricopa-az,True,-1,False,678523,-1416530.281475454,1155694.6625389692
+e9cd25ce-76c4-4c4f-b8df-5d1f4b2de81a,Peoria Fire Department Station 197,maricopa-az,True,-1,False,589919,-1485868.1852870032,1311435.5625110127
+e9e2c986-6b6d-4b6c-8395-1f7ed2d850c2,Daisy Mountain Fire Department,maricopa-az,True,-1,False,471126,-1472339.5094447741,1346986.1832573933
+e9f3d42a-e6b6-4783-a8fb-0063d608e2e5,Phoenix Fire Department,maricopa-az,True,-1,False,186693,-1475709.308792473,1278018.1419469966
+eac2377a-20ec-4f67-9cb6-34818de326ca,Phoenix Fire Department Station 27,maricopa-az,True,-1,False,603538,-1468846.250264085,1294370.7470892868
+eb653775-7b5c-4ac0-96c7-fe7606c016ea,Mesa Fire and Medical Department Station 216,maricopa-az,True,-1,False,35290,-1439125.1859918965,1274200.2869055925
+eb6a5193-e230-4a7c-b4d2-915c8c3e0cb8,Show Low Fire Department Station 3,maricopa-az,True,83880,False,264303,-1277845.119319707,1337965.0181334908
+ed035264-3936-4bf8-84da-9c0ebd9bc9e7,Florence Fire Station #2,maricopa-az,True,-1,False,457358,-1430703.126613569,1225922.2339422686
+ed0e2ada-cd71-4cd8-a526-9c35ff549920,Phoenix Fire Inspections,maricopa-az,True,-1,False,186693,-1475745.7305109554,1278022.9740068738
+edeb989f-4f62-48df-b627-cc975038784f,Apache Junction Fire District Station 264,maricopa-az,True,-1,False,264571,-1423389.7724829528,1258954.8912724087
+ee496faa-dfd2-4627-8aa4-29b67f44b02b,Scottsdale Fire Department Station 5,maricopa-az,True,-1,False,517604,-1460777.9414119648,1290909.255242117
+eed94cc3-0a32-4682-af88-3101e0f7fe16,Winslow Fire Department,maricopa-az,True,-1,False,484147,-1323944.5525762327,1431618.6977269894
+eee21ff1-05ee-4d24-8824-e23adc5ae197,Tempe Fire Department Station 5,maricopa-az,True,-1,False,213288,-1464140.345942944,1275392.6136822277
+ef2c1204-1595-4bdc-ae95-fddc78130cdf,Goodyear Fire Department Station 182,maricopa-az,True,-1,False,339889,-1511285.3601214201,1273316.3118269837
+f0192bb2-e7d8-472a-84a6-3c0fe9b059cd,Golden Shores Fire Department,maricopa-az,True,-1,False,3760,-1656731.916924244,1483404.5791842549
+f0592e40-4774-4280-8279-a40da5771987,Palo Verde First Aid-Fire-Safety-Shredding,maricopa-az,True,-1,False,600555,-1489592.761243823,1282191.5364780826
+f0b4983d-369f-44fe-8c7c-5333e6617f97,Surprise Fire-Medical Station 301,maricopa-az,True,-1,False,723255,-1496674.8323878015,1303218.056912914
+f1c9c764-ad1b-42fc-aab7-97394a64b2d6,Phoenix Fire Department Station 26,maricopa-az,True,-1,False,454300,-1480867.031922703,1288126.2153274687
+f2c843dc-0ee2-4ffb-9afb-e01d191f32ed,Timber Mesa Fire and Medical Administration,maricopa-az,True,-1,False,138589,-1275089.3420829675,1338073.2286029798
+f31dce19-d2e4-4637-b7c8-ea9d669bb5bf,Northwest Fire District Station 31,maricopa-az,True,-1,False,186505,-1400837.8944081864,1135232.7749392937
+f31ebeb2-cc04-4908-a89b-5b1de502eb38,PFD Regional Dispatch Center,maricopa-az,True,-1,False,382815,-1475777.5716278085,1278025.932369256
+f36a62dc-8bae-42a0-b348-230d12d26674,Tucson Fire Department Station 8,maricopa-az,True,-1,False,437913,-1397758.7020391175,1132682.2217375461
+f476385c-85d4-4b62-aa25-fea90918ec00,Sierra Vista Fire Department Station 3,maricopa-az,True,-1,False,215787,-1341404.9206792074,1043707.2672531336
+f47d2df2-fc08-4168-982f-5796bff145f6,Buckeye Fire Department Station 703,maricopa-az,True,-1,False,149901,-1515872.7273030558,1288359.0263379887
+f521607f-93dc-4166-8c6a-127dca7a572a,Nogales Fire Department Station 1,maricopa-az,True,-1,False,308418,-1409805.6477562997,1029876.1900492457
+f53a13be-3fea-40fc-9aab-38e483b64b74,Fountain Hills Fire Department,maricopa-az,True,-1,False,470730,-1442529.2053521867,1286609.976670555
+f6eb5202-b574-43c2-addc-116fe23508ef,Drexel Heights Fire District Station 403,maricopa-az,True,-1,False,531626,-1404969.8206535252,1119069.6850598261
+f7299c62-b386-43ef-bd2d-d4307184fc7f,Peoria Fire Department Administration,maricopa-az,True,-1,False,184891,-1489944.451887301,1295061.8095267185
+f8e14787-427a-4246-840a-4336a679a5ca,Station 609,maricopa-az,True,-1,False,504692,-1458806.982681666,1295123.6790946217
+f933b66d-2026-4ebd-8b50-cc44fddbecf9,Drexel Heights Fire District Station 405,maricopa-az,True,-1,False,625294,-1413150.127719428,1117852.9025737115
+fa3a7098-1efc-4725-b29b-7b65b9b4c322,Phoenix Fire Station Number 24,maricopa-az,True,-1,False,502392,-1483803.6510091876,1282961.7488349436
+fa8f3d83-27ab-4bb2-8d0f-0349eb4f2e17,Central Arizona Fire and Medical Authority,maricopa-az,True,-1,False,269779,-1477451.4032007866,1408241.0455238945
+fac03a47-4e17-41f3-ba1f-98c90e3906da,Phoenix Fire Department Station 31,maricopa-az,True,-1,False,343061,-1463585.9725365704,1294767.3219918273
+fac650b4-518e-4ea7-a2c5-72a33f6c2752,Three Points Fire District Station 301,maricopa-az,True,-1,False,178022,-1428999.1236397908,1108396.8332364562
+fb1b8874-f0ff-45c6-9333-e50b7aa1d6fa,Timber Mesa Fire and Medical Station,maricopa-az,True,26495,True,101486,-1275145.9123975595,1327176.8070438667
+fb6ef97a-d7c8-489d-87a6-81fbe431327d,Tombstone Fire Department,maricopa-az,True,-1,False,678312,-1321742.6814474985,1057318.8927869443
+fc6a5c43-7a99-44e2-927a-989c57bba956,Northwest Fire Station 37,maricopa-az,True,-1,False,467848,-1403736.5929701244,1154656.2146538256
+fc9f50ec-37ed-456b-85f3-2e65ce413bf8,Phoenix Fire Department Station 17,maricopa-az,True,-1,False,600393,-1473644.8197828704,1285667.1779456502
+fd40f407-8a30-4845-a4fc-1315ea18dcb9,San Jose Fire District,maricopa-az,True,-1,False,304700,-1314482.1447075014,1018708.8167352102
+fe36a67d-e8e3-483b-986d-2798768c5d09,Fire Department,maricopa-az,True,-1,False,174378,-1525965.7836853156,1278253.8446408724
+fe90bf94-ecbe-493a-a07a-be5bf15ce6a7,Summit Fire District,maricopa-az,True,-1,False,633029,-1413171.0790078684,1473327.629285207
+fee4915e-73d4-45b4-a000-8e6373e9e677,Green Valley Fire District Station 152,maricopa-az,True,-1,False,620250,-1409045.6113517734,1083924.8895231294
+fee8c978-0dc7-4fa8-95cb-9b4cd7de0ce8,Mesa Fire & Medical Department - Station 208,maricopa-az,True,-1,False,39999,-1446154.9295321484,1273777.7920691883
+feec8ccb-902f-4765-bcc3-b9a64e669288,Hall of Flame Fire Museum,maricopa-az,True,-1,False,257572,-1466260.064099454,1276617.1989450213
+ff0ee905-e95e-4c46-91f0-e3d934b29dec,Circle City-Morristown Fire Department,maricopa-az,True,-1,False,241172,-1519000.1940812056,1331988.164162075
+ff29247d-02aa-4c44-9e5e-7cc5ff0180ef,Santa Rita Fire District Station #153,maricopa-az,True,-1,False,73255,-1406859.8504810617,1086752.1842625428
+ff39d88a-47d8-4394-943b-bb3c39b80921,Concho Fire Department,maricopa-az,True,-1,False,398953,-1238172.5841534603,1354878.0245315947
+ff5916e5-ae90-4cf2-ae32-c0a7d776d077,PFD Ems Division,maricopa-az,True,-1,False,117935,-1481211.1788200655,1276157.1875702415

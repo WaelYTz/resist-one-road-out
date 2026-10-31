@@ -1,0 +1,158 @@
+{
+  "limitations": "Check score forecasts, prior/noise sensitivity, and the proposed global update.\n\nThese are diagnostics of aggregate-score modeling, not held-out target-label\nvalidation. The historical submission functions were adaptively developed.\n",
+  "chronological_forecasts": [
+    {
+      "target": "m15_robust_v2",
+      "latest": "m14_grad",
+      "grouped": false,
+      "forecast": 0.057868162125691694,
+      "actual": 0.057955107
+    },
+    {
+      "target": "m15_robust_v2",
+      "latest": "m14_grad",
+      "grouped": true,
+      "forecast": 0.05787972310884316,
+      "actual": 0.057955107
+    },
+    {
+      "target": "m16_refined",
+      "latest": "m15_robust_v2",
+      "grouped": false,
+      "forecast": 0.05788320483892924,
+      "actual": 0.057883723
+    },
+    {
+      "target": "m16_refined",
+      "latest": "m15_robust_v2",
+      "grouped": true,
+      "forecast": 0.05788325059472022,
+      "actual": 0.057883723
+    }
+  ],
+  "sensitivity": [
+    {
+      "variance_scale": 0.5,
+      "grouped": false,
+      "group_prior_sd": null,
+      "public_rmse": 0.05786998221237285,
+      "private_mse_change": -2.50917346543747e-06,
+      "private_mse_change_sd": 2.0451821131461167e-06
+    },
+    {
+      "variance_scale": 0.5,
+      "grouped": true,
+      "group_prior_sd": 0.35,
+      "public_rmse": 0.057864682443287206,
+      "private_mse_change": -3.5015865756705276e-06,
+      "private_mse_change_sd": 1.9502385227807545e-06
+    },
+    {
+      "variance_scale": 0.5,
+      "grouped": true,
+      "group_prior_sd": 0.75,
+      "public_rmse": 0.05786222303476506,
+      "private_mse_change": -4.039634932050189e-06,
+      "private_mse_change_sd": 1.8863863700971457e-06
+    },
+    {
+      "variance_scale": 1.0,
+      "grouped": false,
+      "group_prior_sd": null,
+      "public_rmse": 0.057870711906549625,
+      "private_mse_change": -3.1725863992853004e-06,
+      "private_mse_change_sd": 2.5102168168909505e-06
+    },
+    {
+      "variance_scale": 1.0,
+      "grouped": true,
+      "group_prior_sd": 0.35,
+      "public_rmse": 0.057865917167113576,
+      "private_mse_change": -4.443949813859131e-06,
+      "private_mse_change_sd": 2.386506836134807e-06
+    },
+    {
+      "variance_scale": 1.0,
+      "grouped": true,
+      "group_prior_sd": 0.75,
+      "public_rmse": 0.05786375438014967,
+      "private_mse_change": -5.180662271648554e-06,
+      "private_mse_change_sd": 2.2959745658100092e-06
+    },
+    {
+      "variance_scale": 2.0,
+      "grouped": false,
+      "group_prior_sd": null,
+      "public_rmse": 0.05787182669705197,
+      "private_mse_change": -4.257915838863566e-06,
+      "private_mse_change_sd": 3.207605849929621e-06
+    },
+    {
+      "variance_scale": 2.0,
+      "grouped": true,
+      "group_prior_sd": 0.35,
+      "public_rmse": 0.057867864699155766,
+      "private_mse_change": -5.960401242662005e-06,
+      "private_mse_change_sd": 3.0228636081256247e-06
+    },
+    {
+      "variance_scale": 2.0,
+      "grouped": true,
+      "group_prior_sd": 0.75,
+      "public_rmse": 0.05786621249197524,
+      "private_mse_change": -7.016522633742233e-06,
+      "private_mse_change_sd": 2.870613159258609e-06
+    }
+  ],
+  "region_changes": [
+    {
+      "region": "eastern-ok",
+      "rows": 1192,
+      "mean_change": 0.00023983625196335014,
+      "rms_change": 0.0010507633934108576,
+      "max_absolute_change": 0.004111122680484497
+    },
+    {
+      "region": "maricopa-az",
+      "rows": 1593,
+      "mean_change": -3.083778493455987e-05,
+      "rms_change": 0.0008161424457095442,
+      "max_absolute_change": 0.004804020589851132
+    },
+    {
+      "region": "northern-ca",
+      "rows": 591,
+      "mean_change": 9.001592437522373e-05,
+      "rms_change": 0.000822541359757894,
+      "max_absolute_change": 0.0034078295570788564
+    },
+    {
+      "region": "south-central-tx",
+      "rows": 6003,
+      "mean_change": -0.00013642686785060365,
+      "rms_change": 0.0006774946820635788,
+      "max_absolute_change": 0.004005572799087226
+    },
+    {
+      "region": "eastern-wa",
+      "rows": 415,
+      "mean_change": 0.0033874069352487343,
+      "rms_change": 0.00349922878437259,
+      "max_absolute_change": 0.0071530370110000074
+    }
+  ],
+  "change_concentration": {
+    "effective_rows": 1726.9450450774657,
+    "largest_single_row_fraction": 0.004171539526669868,
+    "rms_change": 0.0007681123016699471,
+    "changed_rows": 9719
+  },
+  "effective_parameters": [
+    50.812126504680556,
+    50.423488671756765,
+    50.06054353822158,
+    46.01311104668088,
+    45.288700087510435,
+    44.598742147230155
+  ]
+}

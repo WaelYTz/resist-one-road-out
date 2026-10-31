@@ -1,0 +1,7 @@
+{
+ "grad_probe": "m18_step",
+ "dir": "bnd_unsrural",
+ "eps": 0.001,
+ "span": "m11_pocket",
+ "source": "features/new/cand_bnd_T_uns_inc_rural.parquet:T_uns_inc_rural"
+}

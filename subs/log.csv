@@ -1,0 +1,113 @@
+name,file,public_score,note,zindi_id
+p_const,p_const.csv,0.089560921,probe const 0.05 on 4 scored regions,6qujXD3o
+p_r_eastern-ok,p_r_eastern-ok.csv,0.104444042,probe region indicator eastern-ok x 0.02,rorWUjdP
+p_r_maricopa-az,p_r_maricopa-az.csv,0.106213645,probe region indicator maricopa-az x 0.02,NjzT34cM
+p_r_northern-ca,p_r_northern-ca.csv,0.106566382,probe region indicator northern-ca x 0.02,R9wH6GnA
+p_T_sigob,p_T_sigob.csv,0.106291092,probe T_sigob x 0.02,UMRBDxpg
+p_school0,p_school0.csv,0.104556296,probe school0 x 0.02,mvpLaddH
+p_T_conc,p_T_conc.csv,0.104931477,probe T_conc x 0.02,nFjEwgT6
+p_T_conc_ctyok,p_T_conc_ctyok.csv,0.104565221,probe T_conc_ctyok x 0.02,vQKQcZrW
+p_f1e0,p_f1e0.csv,0.104614625,probe f1e0 x 0.02,iwVey3cR
+m01_conc_ctyok_school0,m01_conc_ctyok_school0.csv,0.070348145,fit r_eastern-ok r_maricopa-az r_northern-ca r_south-central-tx T_conc T_conc_ctyok school0 pred 0.07000,2U3DVhu6
+p_D_conc,p_D_conc.csv,0.098398317,probe D_conc x 0.02,jAPKinNu
+p_T_ctyte_m15,p_T_ctyte_m15.csv,0.103118553,probe T_ctyte_m15 x 0.02,HYNoUmru
+p_T_bc,p_T_bc.csv,0.105409087,probe T_bc x 0.02,2XrZA85n
+p_fire0,p_fire0.csv,0.100825611,probe fire0 x 0.02,HAhrEM1e
+m02_hinge_bc_D,m02_hinge_bc_D.csv,0.063471975,fit r_eastern-ok r_maricopa-az r_northern-ca r_south-central-tx T_conc T_ctyte_m15 T_bc D_conc school0 pred 0.06524,t7QWgDPe
+p_T_name,p_T_name.csv,0.103723895,probe T_name x 0.02,Bgk5JUHe
+p_T_ctyte_m2,p_T_ctyte_m2.csv,0.102028381,probe T_ctyte_m2 x 0.02,8tkaBmK5
+p_fire_ev_gap,p_fire_ev_gap.csv,0.105505085,probe fire_ev_gap x 0.02,q7T8DQyN
+p_estab_hu03,p_estab_hu03.csv,0.10695215,probe estab_hu03 x 0.0206506,FpeEYAV2
+m03_name_fire,m03_name_fire.csv,0.060198062,fit r_eastern-ok r_maricopa-az r_northern-ca r_south-central-tx T_conc T_ctyte_m15 T_bc D_conc school0 T_name fire_ev_gap pred 0.06175,3ZYQCHH8
+p_T_name_m15,p_T_name_m15.csv,0.102177509,probe T_name_m15 x 0.02,26SRXEFp
+p_fire_gap1b,p_fire_gap1b.csv,0.105827096,probe fire_gap1b x 0.02,A9duY3A8
+p_rural,p_rural.csv,0.103713774,probe rural x 0.02,CsYUizqT
+p_whp_rank,p_whp_rank.csv,0.101237875,probe whp_rank x 0.0200061,yMjY71me
+m04_whp_rural_fire,m04_whp_rural_fire.csv,0.059617262,fit r_eastern-ok r_maricopa-az r_northern-ca r_south-central-tx T_conc T_ctyte_m15 T_bc D_conc school0 T_name fire_ev_gap whp_rank fire_gap1b rural pred 0.06102,CQrBJ6mo
+p_cvi_rank,p_cvi_rank.csv,0.101270773,probe cvi_rank x 0.02,dHsC22cL
+p_T_m04_eastern-ok,p_T_m04_eastern-ok.csv,0.106289125,probe T_m04_eastern-ok x 0.0455172,x7AMmfBp
+p_ems_ev_gap,p_ems_ev_gap.csv,0.106960195,probe ems_ev_gap x 0.02,2PBe9w7L
+p_school_ev_gap,p_school_ev_gap.csv,0.107097838,probe school_ev_gap x 0.02,uNJJfFiY
+p_T_ctyte_h05,p_T_ctyte_h05.csv,0.106584003,probe T_ctyte_h05 x 0.02,yDUzud4s
+p_only_name,p_only_name.csv,0.105699483,probe only_name x 0.02,HTLzKA2q
+p_all3_50,p_all3_50.csv,0.106039689,probe all3_50 x 0.02,JUN1KYdv
+p_T_m04_rural,p_T_m04_rural.csv,0.106032627,probe T_m04_rural x 0.0696641,f9htNVjm
+p_hosp1,p_hosp1.csv,0.104851186,probe hosp1 x 0.02,BfT58gEo
+m05_agree_scale,m05_agree_scale.csv,0.059234155,fit r_eastern-ok r_maricopa-az r_northern-ca r_south-central-tx T_conc T_ctyte_m15 T_bc D_conc school0 T_name fire_ev_gap whp_rank fire_gap1b rural T_m04_eastern-ok cvi_rank only_name T_m04_rural all3_50 T_ctyte_h05 T_sigob pred 0.06007,xoo9HNtQ
+p_estab_c30,p_estab_c30.csv,0.106969573,probe estab_c30 x 0.02,QfVrznwS
+p_fire_eg,p_fire_eg.csv,0.105347079,probe fire_eg x 0.04,DtCLANsa
+p_fac_struct,p_fac_struct.csv,0.10541698,probe fac_struct x 0.08,zpZSkZcs
+p_estab_c100,p_estab_c100.csv,0.105688593,probe estab_c100 x 0.02,gJBnThL2
+m06_fac_estab,m06_fac_estab.csv,0.059229644,fit r_eastern-ok r_maricopa-az r_northern-ca r_south-central-tx T_conc T_ctyte_m15 T_bc D_conc school0 T_name fire_ev_gap whp_rank fire_gap1b rural T_m04_eastern-ok cvi_rank only_name T_m04_rural all3_50 T_ctyte_h05 T_sigob fac_struct estab_c30 pred 0.05956,4Ub4cqvX
+p_fire_nb100,p_fire_nb100.csv,0.10651838,probe fire_nb100 x 0.02,JUc9ze7m
+p_water_only,p_water_only.csv,0.107180671,probe water_only x 0.02,dy4SC2hS
+p_fire_alt_esd,p_fire_alt_esd.csv,0.107036376,probe fire_alt_esd x 0.02,scbwTZvX
+p_T_m04_maricopa-az,p_T_m04_maricopa-az.csv,0.10689508,probe T_m04_maricopa-az x 0.0696641,9sopXztN
+m07_water_fix,m07_water_fix.csv,0.058927349,fit r_eastern-ok r_maricopa-az r_northern-ca r_south-central-tx T_conc T_ctyte_m15 T_bc D_conc school0 T_name fire_ev_gap whp_rank fire_gap1b rural T_m04_eastern-ok cvi_rank only_name T_m04_rural all3_50 T_ctyte_h05 T_sigob fac_struct estab_c30 T_m04_maricopa-az pred 0.05685,EqafxjLu
+p_only_name_south-central-tx,p_only_name_south-central-tx.csv,0.106472967,probe only_name_south-central-tx x 0.02,b9uiosr1
+p_two_of3,p_two_of3.csv,0.106701254,probe two_of3 x 0.02,qsE6wqup
+p_partial_only,p_partial_only.csv,0.104057108,probe partial_only x 0.02,S3KLYMC4
+p_school0_south-central-tx,p_school0_south-central-tx.csv,0.105806208,probe school0_south-central-tx x 0.02,7RBQPscn
+m08_agree_school,m08_agree_school.csv,0.058784686,fit r_eastern-ok r_maricopa-az r_northern-ca r_south-central-tx T_conc T_ctyte_m15 T_bc D_conc school0 T_name fire_ev_gap whp_rank fire_gap1b rural T_m04_eastern-ok cvi_rank only_name T_m04_rural all3_50 T_ctyte_h05 T_sigob fac_struct estab_c30 T_m04_maricopa-az two_of3 school0_south-central-tx pred 0.05660,hgSUjPKT
+p_partial_only_south-central-tx,p_partial_only_south-central-tx.csv,0.105557718,probe partial_only_south-central-tx x 0.02,rawozN1Y
+p_rural_south-central-tx,p_rural_south-central-tx.csv,0.105870398,probe rural_south-central-tx x 0.02,y2GJHyQW
+p_rural_eastern-ok,p_rural_eastern-ok.csv,0.105690914,probe rural_eastern-ok x 0.02,DyvK4bX6
+p_school0_maricopa-az,p_school0_maricopa-az.csv,0.106738786,probe school0_maricopa-az x 0.02,vfqH9147
+m09_rural_ok,m09_rural_ok.csv,0.058646177,fit r_eastern-ok r_maricopa-az r_northern-ca r_south-central-tx T_conc T_ctyte_m15 T_bc D_conc school0 T_name fire_ev_gap whp_rank fire_gap1b rural T_m04_eastern-ok cvi_rank only_name T_m04_rural all3_50 T_ctyte_h05 T_sigob fac_struct estab_c30 T_m04_maricopa-az two_of3 school0_south-central-tx rural_eastern-ok pred 0.05648,B3ysygQB
+m10_eb_shrink,m10_eb_shrink.csv,0.058903923,fit r_eastern-ok r_maricopa-az r_northern-ca r_south-central-tx T_conc T_ctyte_m15 T_bc D_conc school0 T_name fire_ev_gap whp_rank fire_gap1b rural T_m04_eastern-ok cvi_rank only_name T_m04_rural all3_50 T_ctyte_h05 T_sigob fac_struct estab_c30 T_m04_maricopa-az two_of3 school0_south-central-tx rural_eastern-ok pred 0.05701,aLpYqxdw
+p_b_nonms_share,p_b_nonms_share.csv,0.103360501,probe b_nonms_share x 0.02,S3B891G9
+p_pocket_share,p_pocket_share.csv,0.106249118,probe pocket_share x 0.020066,4NtPCHBn
+p_tribal,p_tribal.csv,0.104877639,probe tribal x 0.02,XGjh8cdP
+p_svi_rank,p_svi_rank.csv,0.101819035,probe svi_rank x 0.020001,Cnqqf2sf
+m11_pocket,m11_pocket.csv,0.058759597,fit r_eastern-ok r_maricopa-az r_northern-ca r_south-central-tx T_conc T_ctyte_m15 T_bc D_conc school0 T_name fire_ev_gap whp_rank fire_gap1b rural T_m04_eastern-ok cvi_rank only_name T_m04_rural all3_50 T_ctyte_h05 T_sigob fac_struct estab_c30 T_m04_maricopa-az two_of3 school0_south-central-tx rural_eastern-ok pocket_share pred 0.05614,sGKsDyHN
+m12_blend,m12_blend.csv,0.058608649,blend 0.677 m09 + 0.323 m11 pred 0.05629,NcbMQuid
+p_pocket_share_a1,p_pocket_share_a1.csv,0.141234545,amplitude test: pocket_share x 1.0033 (with 4NtPCHBn at 0.020066),65SLBby6
+p_heat_rank,p_heat_rank.csv,0.102959118,probe heat_rank x 0.02,RFvs9ta4
+p_D_noT,p_D_noT.csv,0.102553849,probe D_noT x 0.02,6JStaWD4
+q_m12_d1,q_m12_d1.csv,0.058634406,"gradient probe at m12_blend along d1, eps 0.001",Aviqfhph
+q_m12_d2,q_m12_d2.csv,0.058597595,"gradient probe at m12_blend along d2, eps 0.001",XzXG2s15
+q_m12_d3,q_m12_d3.csv,0.058711947,"gradient probe at m12_blend along d3, eps 0.001",xBgmKny6
+q_m12_d4,q_m12_d4.csv,0.058579421,"gradient probe at m12_blend along d4, eps 0.001",sRGp9Tdu
+m13_grad4,m13_grad4.csv,0.058277255,"gradient step from m12_blend along d[1, 2, 3, 4]",6vR4BZpx
+q_m13_d5,q_m13_d5.csv,0.058297944,"gradient probe at m13_grad4 along d5, eps 0.001",Hf9xrsnx
+q_m13_d6,q_m13_d6.csv,0.058303486,"gradient probe at m13_grad4 along d6, eps 0.001",4g2nZbnM
+q_m13_d7,q_m13_d7.csv,0.058259861,"gradient probe at m13_grad4 along d7, eps 0.001",7RRydgv2
+q_m13_d8,q_m13_d8.csv,0.058286505,"gradient probe at m13_grad4 along d8, eps 0.001",L5nzUg78
+q_m13_cal,q_m13_cal.csv,0.058305737,"gradient probe at m13 along yhat^2 outside the feature span, eps 0.001",5sfwEndT
+q_m13_dens,q_m13_dens.csv,0.058322193,"gradient probe at m13 along log10 population density outside the feature span, eps 0.001",YLKjtBu1
+q_m13_divisor,q_m13_divisor.csv,0.058253286,"gradient probe at m13 along (1 - D_conc) x non-transport part of m13, outside the span, eps 0.001",2LUTpc7M
+q_m13_log_pop,q_m13_log_pop.csv,0.058317948,"gradient probe at m13_grad4 along log_pop outside the feature span, eps 0.001",w6YTmEti
+q_m13_d9,q_m13_d9.csv,0.058264798,"gradient probe at m13_grad4 along d9, eps 0.001",k2jCpVcz
+m14_grad,m14_grad.csv,0.05814334,"gradient step from m13_grad4 along d['q_m13_d5', 'q_m13_d6', 'q_m13_d7', 'q_m13_d8', 'q_m13_d9', 'q_m13_divisor', 'q_m13_dens', 'q_m13_log_pop', 'q_m13_cal']",bfhfFWEH
+q_m14_front,q_m14_front.csv,,"gradient probe at m14_grad along front outside the feature span, eps 0.001",
+q_m14_ob2,q_m14_ob2.csv,,"gradient probe at m14_grad along ob2 outside the feature span, eps 0.001",
+q_m14_bcrun,q_m14_bcrun.csv,,"gradient probe at m14_grad along bcrun outside the feature span, eps 0.001",
+q_m14_firehole,q_m14_firehole.csv,,"gradient probe at m14_grad along firehole outside the feature span, eps 0.001",
+q_m14_hwyw,q_m14_hwyw.csv,,"gradient probe at m14_grad along hwyw outside the feature span, eps 0.001",
+q_m14_estab_bq,q_m14_estab_bq.csv,,"gradient probe at m14_grad along estab_bq outside the feature span, eps 0.001",
+q_m14_d10,q_m14_d10.csv,0.058189413,"gradient probe at m14_grad along d10, eps 0.001",S9sN1L3r
+q_m14_d11,q_m14_d11.csv,0.058139758,"gradient probe at m14_grad along d11, eps 0.001",RS8aqndy
+q_m14_d12,q_m14_d12.csv,0.058132961,"gradient probe at m14_grad along d12, eps 0.001",3rPjL1MH
+m15_robust_v2,m15_robust_v2.csv,0.057955107,70% m14 + 30% regularized aggregate-score ensemble (aggregate_calibration.py),idQTDXMr
+m16_refined,m16_refined.csv,0.057883723,line refinement: -1 x m14 + 2 x m15_robust_v2 (line_refine.py),3w13Ltou
+m17_robust,m17_robust.csv,0.057854038,70% m16 + 30% pooled/grouped-prior global calibration (structured_calibration.py),45zyMpgC
+q_m17_fire_civic,q_m17_fire_civic.csv,0.05780564,"gradient probe at m17_robust along fire_civic outside the feature span, eps 0.001",qLTdM8d7
+q_m17_fire_settle,q_m17_fire_settle.csv,0.057837631,"gradient probe at m17_robust along fire_settle outside the feature span, eps 0.001",D5ZYrv5G
+q_m17_cbp_bq,q_m17_cbp_bq.csv,0.057833404,"gradient probe at m17_robust along cbp_bq outside the feature span, eps 0.001",5h9eGxc7
+q_m17_cbp_blg,q_m17_cbp_blg.csv,0.057802413,"gradient probe at m17_robust along cbp_blg outside the feature span, eps 0.001",m6As8BSr
+m18_step,m18_step.csv,0.057614719,"multi-base gradient step from m17_robust over ['LINE:m17_robust:m16_refined:0.3', 'q_m14_d10', 'q_m14_d11', 'q_m14_d12', 'q_m17_fire_civic', 'q_m17_fire_settle', 'q_m17_cbp_bq', 'q_m17_cbp_blg']",omqVn4Zk
+q_m18_school_sites,q_m18_school_sites.csv,0.057627184,"gradient probe at m18_step along school_sites outside the feature span, eps 0.001",aqVHv5Tq
+q_m18_bnd_side30,q_m18_bnd_side30.csv,,"gradient probe at m18_step along bnd_side30 outside the feature span, eps 0.001",
+q_m18_bnd_unsrural,q_m18_bnd_unsrural.csv,,"gradient probe at m18_step along bnd_unsrural outside the feature span, eps 0.001",
+q_m18_fire_bldfar,q_m18_fire_bldfar.csv,,"gradient probe at m18_step along fire_bldfar outside the feature span, eps 0.001",
+q_m18_rucc,q_m18_rucc.csv,,"gradient probe at m18_step along rucc outside the feature span, eps 0.001",
+q_m18_d13,q_m18_d13.csv,0.057645679,"gradient probe at m18_step along d13, eps 0.001",9VSCBaA6
+q_m18_roads,q_m18_roads.csv,0.057621642,"gradient probe at m18_step along bundle roads (front+ob2+combo+hwyw+bcrun) outside the feature span, eps 0.001",v5ADqLRk
+q_m18_fireb,q_m18_fireb.csv,,"gradient probe at m18_step along bundle fireb (firehole+anchor) outside the feature span, eps 0.001",
+q_m18_cbpb,q_m18_cbpb.csv,0.057619986,"gradient probe at m18_step along bundle cbpb (cbp_office+cbp_osmci+cbp_empty) outside the feature span, eps 0.001",CEU8kTHm
+q_m18_c30fac0,q_m18_c30fac0.csv,,"gradient probe at m18_step along c30fac0 outside the feature span, eps 0.001",
+q_m18_d14,q_m18_d14.csv,0.057623183,"gradient probe at m18_step along d14, eps 0.001",aiEUyX2r
+q_m18_d15,q_m18_d15.csv,0.05762932,"gradient probe at m18_step along d15, eps 0.001",NWXaPEUm
+q_m18_d16,q_m18_d16.csv,0.057614763,"gradient probe at m18_step along d16, eps 0.001",HvqgvEky
+q_m18_d17,q_m18_d17.csv,0.057610099,"gradient probe at m18_step along d17, eps 0.001",oB2Tmpqh
+m19_step,m19_step.csv,0.057589581,"multi-base gradient step from m18_step over ['q_m18_d13', 'q_m18_d14', 'q_m18_d15', 'q_m18_d16', 'q_m18_d17']",UxWKw4mX

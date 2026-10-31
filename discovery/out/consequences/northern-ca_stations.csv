@@ -1,0 +1,282 @@
+id,name,region,on_network,pocket,in_pocket50,node,x5070,y5070
+000b80f0-5bd2-4fe6-9d6e-151f4b204eb0,West Sacramento Fire Station 42,northern-ca,True,-1,False,8843,-2180312.977178244,2017449.184252735
+0126078d-384c-4bcb-b754-9a41ccbcb101,Downieville Fire Department,northern-ca,True,-1,False,25712,-2089862.7483357107,2112291.223593091
+015206d8-abbc-4f38-9da3-188c4e7d4d15,West Valley Volunteer Fire,northern-ca,True,-1,False,7888,-2192640.6192727517,2236946.8119380237
+01ae7e73-da12-46f2-b6b5-8b40a7643c2f,Northshore Fire Protection District Station 75,northern-ca,True,-1,False,262414,-2257913.6824413873,2096685.5744368315
+0557387d-ccaa-441a-8f5b-20784ca1d0b8,Folsom Fire Station 37,northern-ca,True,-1,False,264415,-2141219.9470562413,2021065.8433170817
+05d49fd3-e835-4716-9063-c785ce50ff13,Yuba City Fire Station 4,northern-ca,True,-1,False,227428,-2171255.713251432,2083942.329981208
+078ce5e2-73c5-400d-a44b-4c062d199841,Marysville Fire Department,northern-ca,True,42791,False,48913,-2164526.641115656,2084346.6946556803
+082a3594-8cf3-4e43-8b14-4e62f9b19583,Cottonwood Fire Protection District,northern-ca,True,-1,False,2953,-2183665.996824726,2234432.4518429292
+090e3bf7-caa0-4e38-bd68-9b78eb010ef6,Placer Hills Fire Station 85,northern-ca,True,-1,False,213050,-2119581.1697628167,2055310.0232371483
+0911f90c-6b99-4b07-937f-3e0f70a636f9,Geyserville Fire,northern-ca,True,-1,False,271698,-2286880.254870928,2067802.8343384995
+0963e765-05e0-49ea-a348-8af43722f551,Cal Fire Tgu/tehama County Fire Station 1,northern-ca,True,-1,False,113114,-2183773.6674220194,2210846.134553784
+0baa4e89-1981-499d-bc9c-e77ac282dc61,Folsom Fire Station 38,northern-ca,True,-1,False,4966,-2141165.7676173663,2023554.6261752655
+0bed8f77-0b79-470a-bdd6-bc29ef06f9d5,BCFD Co 37,northern-ca,True,18821,False,47662,-2142281.1591939013,2145133.5643577543
+0c9e5f01-5286-4ee2-9292-d6f9df94d29a,Placer County Fire Department Station 78,northern-ca,True,-1,False,286967,-2152065.8211838068,2061712.7718590035
+10023518-ad37-4a4d-90f8-4f2ee0004c94,Fire Station,northern-ca,True,-1,False,87308,-2162865.7189935856,2024579.7505551756
+1098c637-fc6d-483b-8386-5d9650383e94,Fire Marshal,northern-ca,True,-1,False,201260,-2174181.2477041353,2020127.6248055978
+11ec8f01-ed89-49c3-9f7e-1cd470c6a8a7,Metro Fire Station 28,northern-ca,True,-1,False,110991,-2150568.074800578,2028864.4071123751
+139003ae-8c07-4e8b-b6ca-574aba0bb691,Orleans Volunteer Fire Department,northern-ca,True,-1,False,73153,-2255876.370399906,2362259.2163752886
+144d5600-4bd8-4a38-a1b1-63fcd799191d,Leesville Fire Station,northern-ca,True,-1,False,178638,-2233335.7106674346,2108255.6061618794
+162b4a9e-3ca2-4855-8799-7dc4f0690e41,Redding Fire Hall,northern-ca,True,-1,False,35228,-2189195.11920651,2257574.893135039
+175651ed-3d0d-47ce-9674-5b4bf7a03656,El Dorado Hills Fire Station 84,northern-ca,True,-1,False,118379,-2135951.248540477,2026247.4808296943
+181132a7-7206-4079-9870-4fec06646a8b,Auburn City Fire Department Gietzen Station,northern-ca,True,-1,False,24143,-2129928.1218675715,2045662.7051862357
+181a9140-f895-4cd3-ba37-e9ff947aef4b,Chico Fire Department Station 4,northern-ca,True,-1,False,149108,-2164598.4550206834,2151033.026005177
+1827a426-122c-4f5d-aaa2-d51184cee2d6,Sac Metro Fire Station #106,northern-ca,True,-1,False,157903,-2163916.137044478,2021532.7389765664
+1c2d7ba0-c80b-4309-90dd-fa9e2f3ce205,Tehama County Fire Station 12,northern-ca,True,-1,False,21610,-2189478.153685279,2182751.1005593855
+1ddec7dd-1e07-47b2-b139-6550362f755b,Cal Fire Butte Unit,northern-ca,True,-1,False,130047,-2151897.1896669385,2124924.20621357
+1e5b20c0-8bd4-4ec3-abdb-29642bd8521d,Hawkins Bar VFD,northern-ca,True,136991,False,198888,-2269407.400354453,2316255.168432729
+1ec563a0-d620-4cd2-95bd-9d69e9cc1d26,Roseville Fire Department Station 3,northern-ca,True,16589,False,17974,-2150719.761719661,2032202.3704930486
+1f4e373d-dbe4-49e0-91c8-7b4ec64e6333,CAL FIRE,northern-ca,True,-1,False,156445,-2186388.846841569,2256831.0725859124
+1f54325f-3b7e-40d4-94e6-9061a9093fec,Thermaland Volunteer Fire Department,northern-ca,True,2754,False,25610,-2143074.4172851495,2064184.9354307165
+1fe613eb-e21b-40b2-96d7-469fb5a0dbee,Sacramento Metro Fire District Fire Station 31,northern-ca,True,-1,False,77434,-2153395.147175651,2022771.9589635704
+20ae65ed-ff66-4678-be0b-45e5bb47a888,Grass Valley Fire Department Station 2,northern-ca,True,-1,False,201518,-2117688.9476353163,2081899.321881825
+232804ac-dd16-4b25-b012-e8144200950a,Sacramento Fire Department Station 2,northern-ca,True,-1,False,171421,-2173346.2080300595,2021107.8969866666
+23d5612c-0f21-4d55-8cec-22a24a381fb6,Redding Fire House,northern-ca,True,-1,False,75331,-2186684.2401040355,2258252.6637764834
+244642f0-6d94-4e44-ac72-529f2927b349,Georgetown Fire Department Station 61,northern-ca,True,-1,False,90607,-2109747.9696033867,2041739.2758957008
+24a4b781-4476-4f03-bb88-151d1c90bc8b,Northshore Fire Protection District,northern-ca,True,-1,False,225454,-2265908.737531213,2106758.2036858634
+268918ef-eb14-4001-8c6d-2e18d16e79fa,Portola City Fire Department,northern-ca,True,-1,False,104159,-2053482.6592741893,2131007.134086384
+271ada9a-d2d7-4389-97bf-4b82f40ba2f4,Willow Oak Fire Station 6,northern-ca,True,-1,False,205306,-2197773.5915460144,2039939.938243522
+285261fa-b3ac-4d22-80f3-0b71034fe31c,Pike City Fire Department,northern-ca,True,-1,False,148834,-2109699.408402778,2101111.023090676
+2897512a-29ba-406a-9e1e-b5416241f9b2,Foresthill Fire Station 89,northern-ca,True,19585,False,52293,-2107465.440364714,2052891.9652049812
+28a0170f-5b01-4a42-978d-0a23698bbfbf,CAL FIRE Grass Valley Emergency Command Center,northern-ca,True,-1,False,200354,-2114012.0915825698,2079493.8643069835
+296b7d64-9ffe-4eef-8284-7996fe5833e1,Eastern Plumas Rural Fire Protection District,northern-ca,True,48892,True,269953,-2055743.472542105,2132066.9276277833
+29a6600d-91ec-4365-b844-4bec550567b5,Sac Metro Fire Station 26,northern-ca,True,-1,False,111874,-2158554.8703778815,2032490.4475899448
+2b1656f5-079d-4259-af5c-e39d49dc25e2,East Nicolaus Fire Department,northern-ca,True,-1,False,60255,-2168067.960000197,2058006.0632702592
+2b505b29-a9c4-40ab-aa6f-97a5f23f4c2f,City of Woodland Fire Department Station 3,northern-ca,True,15712,False,54590,-2192123.1544588306,2037127.368572148
+2bcceaa7-5b2f-4f70-a127-dc77a3c460cc,Fox Company Fire Sprinklers,northern-ca,True,-1,False,302034,-2147375.258424367,2121513.7801352097
+2c274033-a608-4220-ac70-e853dad30cff,Lincoln Fire Department Station 35,northern-ca,True,-1,False,250866,-2148438.0210865526,2045555.2080285696
+2dc41240-c1c8-4bb7-b019-4fafdf73ddd1,Metro Fire Station 65,northern-ca,True,-1,False,5794,-2153611.841439263,2020187.463773075
+2f3e13ce-d016-4835-9087-df264196670e,Lincoln Fire Station No 33,northern-ca,True,-1,False,179287,-2147167.997501831,2049941.866386785
+310fc827-793b-4ba9-ae60-11caba76799c,Weaverville Fire Protection District,northern-ca,True,90262,False,108330,-2226480.655120563,2286264.849146129
+335b74ef-3c0c-497c-8788-5da66034ed39,Westwood Fire Department,northern-ca,True,-1,False,230024,-2082559.8540093342,2196370.843665105
+35ebf620-4e7e-4605-a98a-7bf3a773bff6,Madison Fire Protection District,northern-ca,True,-1,False,84840,-2210464.366633863,2043012.4767123407
+361edc74-4e49-4dff-a1af-2fe30babf3c5,Cal Fire Aviation Management,northern-ca,False,-1,False,-1,-2162797.3247888987,2028204.8697384726
+3664a049-1703-47d5-b268-107ab2801982,Butte County Fire Station 63,northern-ca,True,-1,False,130047,-2151849.8355878405,2124922.6029858813
+366c16d9-e25c-4aab-af9c-5c9551e7ed20,Sacramento Metro Fire District Station 29,northern-ca,True,-1,False,267890,-2149469.8731387844,2026009.63431719
+368e7f76-97ce-4a86-953a-25860619dfbc,West Sacramento Fire Station 44,northern-ca,True,-1,False,197999,-2175961.367789545,2023020.208702021
+371e2592-ed43-4dd8-b92c-7d92caa5d33a,Higgins Fire Protection District Station 21,northern-ca,True,-1,False,187436,-2126859.9241131456,2062203.3535318295
+37b6b9e4-53bb-453e-aabf-03bed15a2d12,Colusa Fire Department,northern-ca,True,-1,False,15889,-2197578.2074367474,2101659.797962821
+37fa47d2-bcdd-4e8e-a2f3-54c332ec3cb0,CAL FIRE NEU Sunset Station 77,northern-ca,True,-1,False,269021,-2151407.1860422096,2045181.4458660535
+394ce5a9-d707-4d6e-84f9-1620e2931cbc,Loomis Fire Protection Dist,northern-ca,True,-1,False,108875,-2141620.7225335995,2040373.141322213
+3a8ae99a-2bbf-4ec2-8e02-e7905e11ef00,Dunnigan Fire Protection District - Station 12,northern-ca,True,-1,False,126453,-2203950.7264975277,2065041.059947206
+3c4bb669-2a7a-42c9-834a-104ac3ff7b91,Roseville Fire Department,northern-ca,True,-1,False,230492,-2151382.314646096,2034639.8018052536
+3ca5fe52-2ff0-4d24-a9a9-201bf2d04624,Paradise Fire Department Station 81,northern-ca,True,-1,False,182865,-2149598.9064162876,2150961.097363895
+3dec18c4-7be8-409e-833c-070cf84a5d6b,City of Woodland Fire Department Station 2,northern-ca,True,-1,False,298456,-2195517.866120757,2036304.5264978427
+3f69c9bc-0f55-4e86-a7c0-c101474177f1,CAL FIRE Middletown Fire Station,northern-ca,True,-1,False,79901,-2262124.653142737,2065595.1972990057
+40385dc3-538e-464c-81de-7105a714112a,USFS Redding Airtanker Base,northern-ca,False,-1,False,-1,-2181211.320882645,2248965.3532037474
+4180793b-50eb-420e-b167-208636f14eee,Ophir Fire Dept,northern-ca,True,-1,False,224422,-2134076.7629947085,2047898.3205059755
+42ba6275-a964-4864-be2e-e776e6706e0a,Lake County Fire Protection District Station 65,northern-ca,True,-1,False,198550,-2255980.010389441,2082762.2468432144
+439be583-7745-4f47-b424-3825dc7fa6b1,Indian Valley Fire Rescue,northern-ca,True,-1,False,259256,-2083173.7997045459,2177671.7085391926
+468637cd-bcaf-4e4f-885b-84b6dbac3303,CAL FIRE Magalia Station 17,northern-ca,True,928,True,207238,-2143449.343399085,2160910.123065943
+47531a1c-15b4-426e-b752-9da262654df2,Linda Fire Department,northern-ca,True,-1,False,200402,-2163768.418722452,2081440.2067202895
+4867706b-aefa-42e3-9333-82cf2c70ea02,Janesville Fire District,northern-ca,True,-1,False,242565,-2042873.7190396043,2184673.2178528327
+49fe6684-efba-409f-b4b1-8ce92afcd925,Forestry & Fire Protection,northern-ca,True,-1,False,92308,-2079538.4729465242,2197223.676693304
+4a69a57f-475e-4f81-a573-a4efef88bc75,Olympic Valley Fire Department,northern-ca,True,990,True,30875,-2048728.9461574655,2060243.9809621228
+4aad1612-ef4b-4cc3-8193-0298daa6cd92,Weed City Fire Department,northern-ca,True,-1,False,127203,-2159982.606909231,2349107.0404935256
+4b4a7a8e-afd3-45b9-a26b-aeffe79de9c8,Coffee Creek VFD,northern-ca,True,1361,True,101727,-2196588.9210114297,2319268.172074629
+4b9e4739-2469-4587-b1b7-bb38736cfe99,Calpine Volunteer Fire Department Business Calls,northern-ca,True,-1,False,106566,-2054862.2382395645,2115466.133246334
+4b9ff22a-0d3d-46af-9232-4755f75a78cd,Peardale Chicago Park Fire District,northern-ca,True,143063,False,297411,-2113315.9881573417,2070614.860905036
+4cbe2891-fcc6-47be-af08-111baeddc4f1,Sacramento Metro Fire Station 25,northern-ca,True,67138,False,78948,-2156652.29471585,2030531.716005279
+4e4585cf-3692-4fde-a258-075776d8a295,"Station 74, Thermalands",northern-ca,True,2754,False,25610,-2143086.120684533,2064185.5865070964
+4ffe5982-ec24-4e5b-8bb3-7f7414243714,Sci Park Place Fund Llc,northern-ca,True,-1,False,127157,-2172747.1129676127,2030186.0903798311
+4ffe73e7-70af-4b2f-88d6-471b39f4e7de,Happy Valley Fire Department,northern-ca,True,-1,False,139919,-2192467.3996178983,2243607.3789740247
+50f64b0d-3d48-4059-945d-5d2bb82fd6a8,Myers Flat Fire Station,northern-ca,True,-1,False,26725,-2316403.165460743,2258951.145543156
+50ff6752-94e1-4d01-a9b5-ba95de4cb450,Sacramento Fire Department Station 5,northern-ca,True,-1,False,2987,-2175008.5229482017,2019750.1539148844
+514a2b59-b0e2-4ec9-aac4-f91db116db2a,Folsom Fire Station 35,northern-ca,True,-1,False,295749,-2143826.3836998893,2023257.3946545958
+51ddfb02-570a-4841-a974-c968555fa869,Placer County Fire Department,northern-ca,True,1912,True,29894,-2126684.0499430886,2049540.466834621
+530d26c3-8375-408f-99dd-54c86fbfdefa,Butte County Fire Station 45,northern-ca,True,-1,False,178987,-2167261.6555996146,2143074.7162368065
+535f7d8f-56d9-4ebf-bbd7-a2bfe75cfdb2,Meridian Fire Protection,northern-ca,True,-1,False,227275,-2191735.0004167985,2091778.779496111
+54d61237-027d-402f-ab07-10e5fee09dfa,Placer County Fire Department Station 70,northern-ca,True,113418,False,236454,-2144307.3395975954,2053271.214670541
+56b7c2e0-34df-4b3d-a3ff-f84926bf1edb,Fire Door Services,northern-ca,True,-1,False,232921,-2141544.175229493,2040042.3010232344
+591d9ed4-ce59-4515-afc3-670c5c80f714,Yolo Fire Department,northern-ca,True,-1,False,205883,-2195289.6518482654,2044948.2452567478
+5ade4360-b97b-4869-abf7-f21967e2fb16,Castella Fire Protection District,northern-ca,False,-1,False,-1,-2163922.548861742,2317395.996496807
+5aedb77e-3608-4b91-825c-a0754e210a0d,Clean Sweep Chimney & Dryer Vent Service,northern-ca,True,-1,False,95526,-2157239.709532063,2029378.500475065
+5afd9623-441b-431b-ba48-23ca722b4e1c,Lakeport Fire Department,northern-ca,True,-1,False,275984,-2277215.2235716134,2104613.75746634
+5be14e67-6175-4560-8264-5eb0dfded3aa,Cal Fire McClellan Reload Base,northern-ca,False,-1,False,-1,-2162961.855620221,2028833.1641937867
+5c0fc99f-5b68-4612-9a7e-3f3bb21dc386,PCFD Volunteer Station 75,northern-ca,True,-1,False,66580,-2155232.60855267,2052973.808191309
+5ce291b7-bdd0-4973-a6fa-5ed4183e4581,Sacramento Metro Fire District Station 111,northern-ca,True,-1,False,77487,-2167518.0535491095,2032019.3697940449
+5d7bab1d-4499-4976-8bff-8e7dbe3a6fdc,Sacramento Metro Fire District Station 108,northern-ca,True,-1,False,35382,-2156243.766122288,2024431.3452506203
+5db0a25a-0e7f-4f08-b72b-6f1033524352,Northshore Fire Explorers Post 7777,northern-ca,True,-1,False,12044,-2273176.476688173,2117213.8723122883
+5f555ed0-48d7-4469-be75-212f82f02783,CAL FIRE,northern-ca,True,-1,False,32079,-2223087.531546703,2053265.1664582326
+5f5842d3-e99d-4af0-b287-6af692a8aa30,Sierra Valley Volunteer Fire,northern-ca,True,-1,False,232766,-2026253.8207315987,2122940.6295166607
+603dfd16-2ad1-4949-9a09-5b8d216b5fcf,Placer Hills Firefighters Association,northern-ca,True,-1,False,147778,-2122233.402672639,2056015.4524605097
+618a04b6-892c-4a1c-b1d1-9617c9236ebd,Cal Fire Mccloud Station,northern-ca,True,-1,False,222822,-2146396.706896559,2322158.490183202
+61915fa6-1a6f-43ff-9615-e686aabd7a01,Dunsmuir Fire Department,northern-ca,True,-1,False,145473,-2158090.842198799,2322696.6825513756
+61f2b455-09fe-4eb3-a068-7b6a3dfaa2f6,Hayfork Volunteer Fire Department,northern-ca,True,-1,False,129263,-2251681.142237665,2273323.9942501727
+651d8d9d-52e3-4543-a4d1-5ca47ab47cf2,Plumas Eureka Fire Department,northern-ca,True,-1,False,133675,-2068724.8292673575,2133228.513798015
+6605a240-24d3-4183-bc9d-7ed1e4112f5f,Grass Valley Air Attack Base,northern-ca,True,-1,False,219941,-2114000.0247446103,2079579.1569092297
+661eae30-40de-4514-bc0b-909d9b15c668,Placer County Fire Station 182,northern-ca,True,-1,False,117774,-2134039.858881367,2047981.9555063723
+68256a09-1c75-4974-8bc4-0950a03bae9a,West Sacramento Fire Station 43,northern-ca,True,-1,False,95044,-2178650.405857311,2021287.9760958836
+6856d051-359f-4683-8513-472eacc45495,Willows Fire Department,northern-ca,True,-1,False,278509,-2203537.472483934,2138364.8068707036
+692b1f46-05fc-40f4-b175-3ba0abf71947,Oak Run Volunteer Fire Company,northern-ca,True,-1,False,134722,-2154631.5179705215,2260678.7355901673
+69605fb8-a7cf-4f84-9c8e-387b641f8ace,El Medio Fire Department,northern-ca,True,-1,False,93699,-2150971.735080381,2121497.70969622
+6afa8735-ffdc-4cfd-8a94-ed8c9a329e23,Hamilton Branch Fire Department,northern-ca,True,-1,False,199329,-2090757.4789080396,2195084.5313209365
+6b3eabd3-190f-435e-a50c-1be43ddce505,Sutter County Fire Department,northern-ca,True,-1,False,272180,-2177522.7928894535,2089907.7780396712
+6bdf3498-7ac3-4f3b-b26b-4f72993ec319,Yocha Dehe Fire Department,northern-ca,False,-1,False,-1,-2222884.479770298,2053323.457396346
+6e7a53cc-fc19-4c3e-96f1-df275664bb02,Olivehurst Fire Department,northern-ca,True,-1,False,37045,-2162707.4684013044,2077564.2649272047
+6e7e67cb-a4f0-42b2-9c84-860511d365af,Nice Fire and Rescue Dept,northern-ca,True,-1,False,119512,-2268780.8435179135,2111285.154256121
+6f86bb8d-b9d2-458b-bc19-2c8ddf92ca8c,Sacramento Metro Fire District Station 21,northern-ca,True,-1,False,231620,-2153332.244584412,2027015.7438015903
+6fdf8e2a-c65e-42a0-bb68-2728c9e42486,Sacramento Metropolitan Fire District Station 27,northern-ca,True,-1,False,3396,-2153132.096623966,2030663.564960457
+706d9093-ea07-4c5f-8e43-9dbdb8c9417c,Sacramento Fire EMS Division,northern-ca,True,67219,False,97104,-2171524.421513821,2019553.1713580228
+70b2fa48-8937-4d7d-b79f-8e680f70eb36,Comnav Region Southwest Federal Fire Department,northern-ca,True,-1,False,10851,-2148402.487588135,2049981.1364149305
+70d95591-701a-4cfd-baba-1ba16d5944bb,Sacramento Metropolitan Fire Station,northern-ca,True,-1,False,274553,-2162640.742209825,2019444.5690278092
+7140e569-5bdf-40a1-b1ce-1695f4e854a2,Sacramento Metro Fire District Station 105,northern-ca,True,12108,False,154439,-2165845.834354911,2019214.4005946068
+72ec3aaa-4feb-472a-bd49-f7c327ff857f,Rescue Fire Department,northern-ca,True,-1,False,247329,-2124802.5428445097,2023185.2806339134
+73a4f2cf-1b1b-4145-bef7-810cd00f2182,US Forest Service Ranger Station,northern-ca,True,-1,False,143785,-2256118.0969567797,2362076.1217808
+75d5eec2-137f-4530-9b29-b7404417940a,Sacramento Metro Fire District Station 24,northern-ca,True,60671,False,117464,-2159544.968553505,2026018.9765001654
+7cc04d02-4754-4bcf-90ea-af0c34978388,Coffee Creek Volunteer Fire Co.,northern-ca,True,25596,True,140660,-2199784.5757407956,2308152.913808327
+7d518a68-d4d1-4b21-99f9-7eb53a42089c,Northshore Fire Protection District Station 85,northern-ca,True,-1,False,119512,-2268776.1052530115,2111272.8498052293
+7e8c99df-0d7c-4e46-899c-26d76b642f86,Oak Run Volunteer Fire Company,northern-ca,True,-1,False,236388,-2154913.6238411427,2262180.9569070404
+7f3de341-8f1d-47aa-9ca9-20b2e2334a3f,Chico Fire Department - Station 5,northern-ca,True,-1,False,146741,-2164161.507304475,2155946.0246601696
+7f4cc688-c762-40e7-a146-4107c3e739fe,Roseville Fire Department Station 1,northern-ca,True,-1,False,289070,-2151072.2468954744,2034621.3374965263
+7f8c6b7e-bcac-4107-8899-227c543b338f,City of Rocklin Fire Station # 25,northern-ca,True,-1,False,61127,-2148086.3978293333,2040648.0305946067
+7fa881f6-8134-4ef4-8149-ec14fff614e5,Bayliss Fire Department,northern-ca,True,-1,False,99615,-2189243.173073391,2142332.521103533
+80c49a9a-ebc1-4f74-97e7-00eb600eceb0,Placer County Fire Department,northern-ca,True,-1,False,162719,-2155815.9818698303,2035561.4122730128
+836fa6f9-4ad8-44bb-b073-3ed7f4a80103,Bucks Lake Fire Department Inc.,northern-ca,True,-1,False,284639,-2109322.4725733297,2153213.009406875
+8678eab2-3369-4e13-a036-ef6b4673c9be,Wheatland Fire Department,northern-ca,True,-1,False,117430,-2154972.897123413,2066135.3499602422
+86b3b6fb-63ba-4c9e-a1f3-0f3156134680,Sacramento Metro Fire District Station 23,northern-ca,True,93802,False,112889,-2156002.3319437327,2027758.076177616
+8729f5e2-05bc-4557-ba93-ef893e8d98be,Roseville Fire Department Station 2,northern-ca,True,-1,False,255275,-2153401.2176899137,2036433.9370679888
+8868e71f-1eac-46b1-b056-1fcef9f497b2,Lewiston Fire Department,northern-ca,True,-1,False,142699,-2216680.9324171594,2279923.6414956558
+88db4410-9878-4e5b-9932-3f0102e91f73,Jones Valley Volunteer Fire Company,northern-ca,True,-1,False,192577,-2170473.716032349,2268569.040074654
+88e1a1b6-1cf8-424b-b4be-1967c6faa26a,Linda Fire Station 3,northern-ca,True,-1,False,15533,-2165560.7551896833,2069160.0552353302
+89d4f12c-5fd0-441a-a623-10b87d99734e,Hamilton City Fire Department,northern-ca,True,-1,False,259954,-2181703.0805169567,2158118.963166997
+89f151ad-2522-497a-9f38-142ad3a678d6,Sacramento Metro Fire District Station 103,northern-ca,True,-1,False,87308,-2162870.0076329308,2024574.5326778519
+8c96f6ae-3840-4373-aa64-c379240266fb,Nevada City Fire Department,northern-ca,True,16175,False,125191,-2115575.870749089,2083133.5697073236
+8d132737-bc00-4e8b-8227-b6ee7e767009,Chico Fire Department,northern-ca,True,-1,False,100635,-2168188.8264873307,2154825.812180184
+8d605140-ab8c-455b-b5a7-9e3935d1ef66,Tehama County Fire Station 10,northern-ca,True,-1,False,114413,-2179863.951006406,2191154.2324568024
+9441cdd5-0419-42d3-9e43-e78462de43a7,Lassen County Fire Safe Council,northern-ca,True,22610,False,8142,-2051922.4169221101,2201995.0618826523
+959d7b23-4e10-4cbf-970d-15b65f70333e,CAL FIRE Butte Meadows Station 11,northern-ca,True,-1,False,257241,-2134696.8731524474,2184650.839922531
+9894c5bd-6223-416d-b75c-92496ef9d0c6,CAL FIRE Boggs Mountain Helitack Base,northern-ca,False,-1,False,-1,-2267571.946178195,2077184.5293876277
+99564f33-1d55-4971-8f6d-ddd49332cf2e,US Georgetown Ranger Station,northern-ca,True,-1,False,33287,-2105091.229020583,2042611.0573723482
+9a510546-533f-48c0-bea3-439001695ac2,Redwood Valley-Calpella Fire Department,northern-ca,True,-1,False,105122,-2294000.5895143286,2135252.7545625553
+9c69e3cb-a00a-4521-ae27-115bc63ac266,Tehama County Fire Station 9,northern-ca,True,-1,False,32517,-2184467.6081579765,2197662.883429231
+9c711f01-150d-4119-8ab2-3c4eb08096ae,Folsom Prison Fire Department,northern-ca,True,3765,True,232178,-2142954.59041504,2025510.8541781958
+9e64ba23-9d1f-4140-85b8-77d6ce99004c,Yuba City Fire Station 3,northern-ca,True,-1,False,296788,-2168523.529110566,2081690.8257876742
+9e96de97-c3a3-499d-a441-b6b6533cac62,Sacramento Fire Station 1,northern-ca,True,-1,False,152124,-2174560.1351744593,2020641.2197506865
+9f433cba-8bc3-42e2-87ee-70b067da7b4d,Butte County Fire Station 35,northern-ca,True,206119,False,261097,-2145845.632780029,2153631.4798845137
+9f84dd32-0bc8-4f31-9679-332ffd12f604,Sacramento Fire Department Station 19,northern-ca,True,-1,False,202390,-2167753.0983340996,2021390.168622536
+9fba36a5-1cd3-4513-896d-50f73a9a14d2,Auburn City Fire Department Station 3,northern-ca,True,-1,False,47100,-2130691.4403684866,2043912.9878098408
+a06fbc1d-2bfe-47b0-8a7d-572196ac81e1,Maxwell Fire Protection District,northern-ca,True,-1,False,144799,-2210757.155225498,2112483.1121539073
+a08e33e1-84e6-4e08-8f0d-beffa05a21e5,Rocklin Fire Department,northern-ca,True,-1,False,214060,-2145906.662307488,2037875.0660887691
+a0fe234d-886e-4438-85a5-ff1302d3ab3f,Butte County Fire Station 41,northern-ca,True,-1,False,280188,-2171287.710098071,2162888.1654042746
+a1c13959-edeb-4c31-9d92-0d7c9f6d2655,Whale Gulch Volunteer Fire,northern-ca,True,92717,False,266188,-2334082.693653324,2230998.241125245
+a2b22028-293b-402c-b999-3b0e3fa79b14,Igo Ono Volunteers,northern-ca,True,6608,True,147605,-2201493.0205956176,2253039.4341588877
+a2e3bd62-347f-46cf-b7eb-ee72656492e0,Redding Fire Station 5,northern-ca,True,-1,False,285506,-2184376.1323817796,2254951.777678864
+a3795718-2581-4aed-9f80-4446355df4ad,Fire Station 42,northern-ca,True,-1,False,185389,-2182229.8782388475,2267966.598171674
+a42f620c-04b0-43fe-8b43-5c74dbe6d7ea,Sacramento City Fire Dept. Station 20,northern-ca,True,-1,False,7930,-2168896.4493241487,2023719.1573281046
+a42f7cc7-3bd4-454d-97f7-a1568524fce7,Douglas City Fire Station,northern-ca,True,10290,True,52554,-2229135.2217804147,2278154.3329719855
+a46d7841-9bd6-4a57-a96e-f3489d4ce528,Yuba City Fire Department,northern-ca,True,-1,False,235541,-2168078.852326447,2084390.6949111603
+a5408820-0bfe-4548-9502-1d9a8dbcd4c8,Placer County Fire Department Station 180,northern-ca,True,-1,False,276103,-2130546.559027063,2050679.0371181746
+a5ce2b97-49e3-456d-9482-37899a2f6f75,Penryn Fire District,northern-ca,True,-1,False,169859,-2138701.41282387,2043267.6854656367
+a6518d81-9c03-4c54-b195-93c77896a9c6,West Sacramento Fire Station 41,northern-ca,True,-1,False,111249,-2176696.28122866,2020952.4551786238
+a673bdea-e93b-4f9b-a95b-b23d1bb7ae16,Bella Vista Fire Co,northern-ca,True,-1,False,168263,-2172696.8512027524,2260457.3293264247
+a70e50e6-a81a-4ff5-8e96-c0edb3bd6909,City Of Rocklin Fire Station 25,northern-ca,True,-1,False,37043,-2148982.5507471827,2042280.263836947
+a7df2fff-8b3f-4817-a2f5-548116d213d2,Live Oak Fire Department,northern-ca,True,-1,False,297996,-2167197.1464690203,2100060.021713047
+a83d6465-1e2e-4ac0-a06b-6aea0b5d7ee7,Palo Cedro Fire Station,northern-ca,True,-1,False,61310,-2175168.0019240384,2252049.2703447808
+a89e8ac5-3243-403a-bbb8-61faa69d11b3,Redding Fire Station #8,northern-ca,True,-1,False,95453,-2182396.103668644,2259975.1545452364
+a8ac0913-b3e8-49b0-a931-6cd4b5d0727d,Creech AFB Fire & Emergency Services,northern-ca,True,-1,False,270803,-2134333.3233966324,2066819.212630478
+a901d2a7-d502-4a05-adf6-dc3f28f2d152,Doyle Fire Protection District,northern-ca,True,-1,False,294529,-2017197.6080492937,2147202.804181484
+a919f6cd-c844-4acc-b22c-aa2da7822e58,Gridley Fire Department Station 74,northern-ca,True,-1,False,66318,-2166291.8601175966,2110183.690961401
+a99f1a4a-19b1-4e26-a1e9-2c2f596d5ecc,Roseville Fire Station #7,northern-ca,True,-1,False,14014,-2149445.3125408455,2037055.7426519522
+aa3b41ec-69b3-4a37-9c51-364275a9249f,Konocti Conservation Camp,northern-ca,True,93080,False,214366,-2258610.0962692737,2078393.5580563345
+ab92bdfc-355e-48d4-8d95-ed3c58ee7aa7,CAL FIRE Stirling City Station #13,northern-ca,True,-1,False,292652,-2137221.061311264,2165031.204421439
+abd4b865-5451-4ec5-b601-c18846607b2f,Nevada County Consolidated Fire District,northern-ca,True,48111,False,251947,-2120714.596996578,2079237.119063657
+abff6dac-5658-478d-b922-1561b283e102,Sacramento Fire Station 140,northern-ca,True,106396,False,206227,-2173008.4032790945,2025073.5501261852
+ac185fed-ff53-42de-8fe7-345486cd3dcb,Yuba City Fire Station 2,northern-ca,True,-1,False,193886,-2167876.021470063,2086527.7704133436
+ae357a8e-e59d-4a6a-9d1b-1817fa4b7404,Smith River Fire and Rescue Station 1,northern-ca,True,-1,False,27461,-2284209.497899076,2443854.493250079
+ae7e28c3-f245-4ed4-8c64-9bd2bf03e126,Foresthill Fire Station,northern-ca,True,-1,False,223820,-2111203.1078405883,2053119.6539342792
+aec79c1b-a900-4e1a-aa24-cdce909efacd,Roseville Fire Department Station 5,northern-ca,False,-1,False,-1,-2155016.7562101376,2037743.8227336411
+afcfabfc-f5f8-424b-813d-e96cb4da1faf,Grass Valley Fire Department,northern-ca,True,-1,False,9582,-2119058.6551936893,2080511.9063250376
+afe52175-2841-467f-8631-599f0620796d,Sac City Fire Station 18,northern-ca,True,-1,False,3284,-2170603.2340451526,2028086.4843519381
+b0a7c742-b92c-4926-bce7-a6e42f11ff3c,Arbuckle Fire Department,northern-ca,True,-1,False,195688,-2207408.3025865075,2081493.4460743954
+b163fc53-a759-41a1-84ad-2d453499b77b,Trinity Center VFD,northern-ca,True,25596,True,80037,-2199615.2735122475,2308267.975322123
+b1a3f71a-280d-43c6-accb-af48db3d0a36,Shasta Fire Department Company 56,northern-ca,True,-1,False,249463,-2194353.4935319307,2261654.77312361
+b3930ac4-7733-4144-9d41-5b76b8f5ee67,Lassen Modoc Plumas Unit Headquarters,northern-ca,True,51791,False,152823,-2052653.3781776966,2202465.720233891
+b3fd1fa6-780f-4d32-aebd-0f616e869ab5,Roseville Fire Department Station 6,northern-ca,True,-1,False,255624,-2147933.3588957777,2035196.3302512276
+b401dc95-6c77-49b6-9d3e-4693bc70d5df,Knights Valley and Franz Valley (Augie Grube) Volunteer Fire Station,northern-ca,True,-1,False,201731,-2270659.465377793,2053109.402737665
+b4be83ea-db2d-40d7-811a-034fbb01974c,Laytonville Fire Station,northern-ca,True,-1,False,26930,-2303589.7757374137,2187389.5207681623
+b67f4fd9-3659-43e3-965c-71847cd1e6cb,Redding Fire Department,northern-ca,True,-1,False,264353,-2186330.6996870004,2256627.648482275
+b7564ff8-c309-4c4f-9974-ab3bf81c86ec,Sacramento Fire Station No. 14,northern-ca,True,-1,False,265861,-2172587.2274780385,2021904.8862017202
+b774994c-5bcc-433f-bf2e-5b4cc86b5841,Centerville Fire Department Company 52,northern-ca,True,-1,False,162710,-2193843.7251580483,2255556.346403604
+b8d23c58-82d2-444f-864b-4a0e894d51b3,Westport Volunteer Fire Department,northern-ca,True,-1,False,127624,-2329201.789702811,2190378.113640819
+bbecdd6d-1f19-4499-99d1-a827f930b789,Roseville Fire Department Station 4,northern-ca,True,-1,False,111189,-2148154.67596994,2032621.8364938342
+bbf29646-60c9-4a6e-bfd1-a9ee7b4957e3,Precision Fire Protection,northern-ca,True,-1,False,143101,-2116700.3575052125,2059874.4918362978
+bce58a23-4fd1-4a65-936b-53dce92c868b,Roseville Fire Dept. Station 1,northern-ca,True,-1,False,155865,-2151346.284062629,2034479.921221747
+be291078-4eb9-4cb9-9c71-1f0598e9422e,Millville Volunteer Fire Department,northern-ca,True,-1,False,286615,-2170279.7123106397,2249264.1994496933
+bee4cfb3-871c-471c-93a4-f5f143a2bc15,Sacramento Fire Fighters Pipes & Drums,northern-ca,True,-1,False,124451,-2171231.0139315696,2018720.1261413093
+bfa44c91-f295-4e69-a230-1d3a91364af3,North San Juan Fire Protection District Station Number 2,northern-ca,True,-1,False,230435,-2124838.704639437,2092157.491904863
+c001faaa-07c0-4ed3-85e4-66f94842b429,Orland Volunteer Fire Department,northern-ca,True,-1,False,38310,-2196533.415745894,2163159.8057429157
+c285f923-daf7-4a91-a0e1-96065e2b7a95,South Placer Fire District,northern-ca,True,-1,False,42704,-2141636.5955708586,2040383.7416801334
+c2a51ed9-32d1-46a4-9b85-a02a4b1c6299,Mt. Shasta Fire,northern-ca,True,-1,False,246145,-2158111.3867115155,2334749.1541041317
+c4e6c5d5-6e5b-44a1-a099-a93e0a6d18f6,McCloud Fire Department,northern-ca,True,-1,False,55008,-2145846.200304987,2324914.172806756
+c5832e08-21cf-4bbd-8f71-0607b3a3cde1,Sacramento Metro Fire District Station 63,northern-ca,True,-1,False,276015,-2149259.6671051625,2020157.095515462
+c5b987b3-d5b9-4c60-a850-9f16416bf86e,Butte County Fire Station 55,northern-ca,True,-1,False,205218,-2142655.4263607315,2106807.2919385675
+c7023542-29f3-4f73-a456-d3db8e8acd2b,Cal Fire Foresthill Station,northern-ca,True,-1,False,257278,-2103669.6962341415,2053688.239030029
+ca9827e4-3ec9-4281-9ce0-de642f90542f,Hopland Cal Fire Station,northern-ca,True,-1,False,78007,-2295422.655365358,2105004.9378871713
+cb4d9134-10a4-44f5-99a7-e91c139a17c6,Placer County Fire Station 75,northern-ca,True,-1,False,66580,-2155278.4840994645,2052988.6129240675
+cc9fd32f-0a70-4be5-80ea-a399b01714f0,Woodland Fire Department Fire Station 1,northern-ca,True,-1,False,235046,-2194783.30526051,2038533.860531845
+cfcae84e-f1cd-48e1-8b16-ee2253467ecb,Penn Valley Fire Protection District Headquarters,northern-ca,True,-1,False,260013,-2129338.910784314,2080609.361741129
+d19f7ebc-9f8c-4f79-9f10-ce69931e58dc,Rocklin Fire Department,northern-ca,True,35371,False,39961,-2147164.1338489857,2040287.7409803972
+d1ea75ee-fa0e-4330-b833-4cd8edded720,El Dorado Hills Fire Station 85,northern-ca,True,5925,False,163523,-2136320.4535959237,2021159.6117271
+d1fbe507-0ce5-4280-a562-07970745e6e7,Mountain Gate Vol Fire Dept,northern-ca,True,-1,False,192920,-2178447.437174521,2270323.719986284
+d2437e89-a8f8-4acc-bf12-416c3e529efa,Fire Station 4,northern-ca,True,67219,False,97104,-2171612.0481064273,2019535.694483519
+d27f3c5b-d3f9-4a15-b043-a0f7e692327d,Plumas Brophy Fire Department,northern-ca,True,88786,False,106414,-2157125.418887672,2068356.3554444872
+d28dd9a6-b4ba-4ecf-93cc-22518804be30,Corning Fire Department,northern-ca,True,-1,False,126037,-2189908.7613875302,2182418.232117055
+d532e14b-6a45-48cb-9f52-b4c9eb4af076,Lakehead Fire Company 54,northern-ca,True,3568,True,151715,-2176895.410766107,2290824.0983929974
+d67a753a-9562-4041-b6ba-04a0ef0fa6d2,Mayten Fire District,northern-ca,True,-1,False,98243,-2155893.5481245755,2370312.2913318356
+d6c6aac5-de30-4428-bb2c-cfa286da09f0,Potter Valley Fire Department,northern-ca,True,-1,False,176578,-2283952.1198208984,2138849.46814292
+d716e6a5-a277-40e5-936a-1c45d895455e,Sacramento Fire Department Station 17,northern-ca,True,-1,False,127449,-2166891.6589927794,2027160.2833280012
+d908fac1-2128-4d9d-8bdd-19761ad64306,Sac Metro Fire Station 102,northern-ca,True,-1,False,38035,-2161440.476919162,2022182.3146085676
+d96b20eb-179f-4cb7-957a-2a2ae8f32797,Metro Fire Station 109,northern-ca,True,186631,False,275487,-2159190.7125246534,2021861.9547821635
+d9e91bc7-fb4f-46cc-a4d7-ffd701c4cf55,Tehama County Fire Station 2,northern-ca,True,159,True,101167,-2179342.788843604,2229179.6232406977
+dde70660-b3d2-450f-b348-d2b904db5812,Anderson Fire Protection District,northern-ca,True,-1,False,151354,-2183559.4909886285,2241272.4594495883
+de693c0d-cfcb-46c1-af6e-740b2cd2486a,Butte County Fire Station 44,northern-ca,True,6003,False,288011,-2166368.3050576267,2151361.213235615
+df534ffc-836f-4b67-af4b-34185f1cdf44,Lake County Fire Protection District - Station 70,northern-ca,True,138557,False,267772,-2256724.270659619,2088924.2804797585
+df999964-81fc-41ce-937e-62d3b0cf0524,Canby Fire Department,northern-ca,True,-1,False,266709,-2039592.5300778248,2316553.8360060365
+e0802c56-4cb7-4b00-a410-7aec4c104bd9,Susanville Fire Department,northern-ca,True,-1,False,180601,-2050827.752056533,2201121.7165426333
+e2f71d90-c20c-4f71-b507-37eb3fe8bfc3,Linda Fire Dept,northern-ca,True,-1,False,222710,-2166063.3954947544,2068314.571039108
+e6a129a7-d650-4c4f-bc84-220a5dc0200f,Sacramento Metropolitan Fire District,northern-ca,True,-1,False,169079,-2147273.050053943,2025531.993047227
+e74269e1-8e51-4a61-ad65-9da74815b239,Beckworth Fire Department,northern-ca,True,-1,False,195567,-2045295.4077092065,2130562.36276125
+e8c4c315-a3d4-4d8f-b358-6463f0c5a41a,Nevada County Consolidated Fire Station 89,northern-ca,True,-1,False,76325,-2120693.2912438805,2071211.9368077514
+e95fb8ba-d07d-4acc-b841-62d4f052a824,Butte Fire Center,northern-ca,True,928,True,207238,-2143373.8315455434,2160873.6046883874
+e9603955-e095-421b-8584-03d2cd905471,Placer Hills Fire Station 86,northern-ca,True,-1,False,144843,-2117057.9707486224,2059702.4639824696
+e9ffada7-aafe-4a0c-b089-62e7ecfc5042,Metro Fire Station 116,northern-ca,True,-1,False,38873,-2167535.3216684903,2035058.4455279515
+ead9c5ec-d967-4817-8dd6-550ccf9d3d4b,Folsom Fire Station,northern-ca,True,-1,False,124879,-2144547.952208691,2026778.1697283767
+eade936d-a05c-42ff-8568-fb2fbf95a379,Sacramento Fire Station 43,northern-ca,True,-1,False,302600,-2175673.7101414884,2029230.4198370033
+eb31dc5c-9b9c-4d56-9f0f-0f203418304a,Biggs Fire Department,northern-ca,True,-1,False,97542,-2166685.630358792,2116169.630237963
+eb491a91-8840-48fe-8a3c-c61b477232ef,Phillipsville Volunteer Fire Department,northern-ca,True,-1,False,137572,-2311172.0581001462,2250989.193971074
+eb70f8fb-5d6f-4dfe-a293-084304287091,Chico Fire Station No. 1,northern-ca,True,-1,False,6907,-2167888.7826386336,2152607.671648092
+eb7dfcf9-2725-4f41-adbe-38c2898774f7,Susan River Fire Protection District,northern-ca,True,-1,False,43928,-2046299.516108026,2196185.3469542684
+edb39b56-b401-48c2-a54b-5f841d014d0f,Calfire,northern-ca,True,-1,False,148656,-2174167.941635412,2019715.5993013207
+edf93112-918b-4f21-98d7-e70d158c47ba,Newcastle Fire Protection District Station 33,northern-ca,True,-1,False,298900,-2134995.5902477116,2044799.5829425775
+f00abdcd-92af-481c-949e-b25ffd52ab95,West Sacramento Fire Department,northern-ca,True,-1,False,134636,-2178042.2556117233,2019111.0547692548
+f0385b55-3962-4b49-8448-14ecfb3f046a,Foresthill Fire Station 88,northern-ca,True,-1,False,23428,-2104737.757581689,2053604.0160694902
+f11def51-ce4d-485d-a090-13666327bd9c,Roseville Fire Station 7,northern-ca,True,1777,False,273495,-2150332.54718639,2038352.380846285
+f1724cad-7f08-4d57-9b21-1b26d02fbe3a,Fire Station #9 Roseville,northern-ca,True,-1,False,174979,-2157398.698159657,2040999.8509873862
+f2d236ba-a064-4f11-b660-5d45ebf2919e,Metro Fire Station 41,northern-ca,True,-1,False,120641,-2160597.749021249,2030643.9776460417
+f324da6e-ac80-47b5-8d9e-a2e300856c34,Soldier Mountain Volunteer Fire Company Station 13,northern-ca,True,-1,False,259582,-2100763.0301429112,2293232.581179733
+f38b5847-0cf7-40e4-9946-2c3bc993263e,Loyalton Fire Department,northern-ca,True,-1,False,192947,-2038368.720211141,2111905.492384142
+f3d0ac8a-c069-4260-bd3e-93a178508ecd,Loma Rica Browns Valley Community Services Fire Station,northern-ca,True,-1,False,193795,-2145323.7366763707,2098594.2244161833
+f4bd4133-a499-4bb8-897b-608686a2a13e,"Fire Departments, Anderson Fire District, Burn Day Information",northern-ca,True,-1,False,151354,-2183545.8229971644,2241266.9486121763
+f576767b-7d30-438a-8dbd-6700cbbb110a,Knights Landing Fire Department,northern-ca,True,-1,False,201076,-2186172.9918425097,2050079.0882979122
+f5d63255-1340-4f2b-8dc8-b38ff7077bd0,Kelseyville Fire Protection,northern-ca,True,-1,False,35423,-2272883.4956296952,2095524.225064577
+f65b841f-82da-44cf-af0a-d1c0b60009b5,Sacramento Metro Fire District Station 112,northern-ca,True,-1,False,54363,-2161639.5678351126,2030711.472652856
+f6bd43e6-76c8-4208-b1db-de3b89046813,Dry Creek Fire Station,northern-ca,True,-1,False,162719,-2155825.8544724793,2035573.6177233662
+f6cb0fcf-998f-4785-b6a5-abf0d1602056,Metro Fire Station 32,northern-ca,True,-1,False,242477,-2149234.0248566316,2023372.046329573
+f770266d-7c99-4d36-9859-8e39be1f8eb7,Sacramento Metro Fire District Station 101,northern-ca,True,-1,False,121321,-2164861.8155489457,2023398.6189347971
+f81eba74-a185-41d5-9e01-c541553a99dc,Meadow Valley Fire Department,northern-ca,True,-1,False,18844,-2097847.0622222824,2158308.126616417
+f86380ed-20e6-4e1a-818f-d21d0721bd15,Iowa Hill Fire Station,northern-ca,True,-1,False,46574,-2105419.945698594,2064161.8760226825
+f9032b03-f42d-4e03-8cfa-1bac03636d68,South Lake County Fire Protection District - Station 60,northern-ca,True,-1,False,284352,-2262135.222610693,2066245.1545245235
+fa0bbafb-4ca7-4369-a01a-caa7f6b22930,Folsom Fire Station 39,northern-ca,True,-1,False,80545,-2138243.5277273767,2021567.8801294593
+fa332b1e-939a-4094-89d4-18ac96e9d80a,Smartsville Fire District,northern-ca,True,63484,False,137041,-2138798.8109603687,2084469.0851551099
+fb3df85e-301e-41a7-ba5d-58966186ed38,CAL Fire Redding Station,northern-ca,False,-1,False,-1,-2181343.447983973,2248975.303939396
+fb7e8b56-622c-4c41-983c-738416ed2ec9,Copco Lake Fire Department,northern-ca,True,-1,False,45678,-2134205.977813976,2403786.784319892
+fba0b5c8-08f4-45b0-af42-8587040e4daa,Oswald Tudor Fire Station 8,northern-ca,True,-1,False,249311,-2170624.050288102,2077987.516029095
+fbbf5eb3-2edb-4252-b577-6301860f07c4,Garden Valley Fire Station,northern-ca,True,-1,False,138506,-2112711.9911932247,2036572.580951241
+fbd57695-ad3d-477e-a0ac-a56e2f478324,Fruitland Ridge Volunteer Fire Protection District,northern-ca,True,27368,False,31476,-2311281.1880528876,2261287.841263002
+fbec0761-0d34-4c05-952b-43d69ed0d437,Chester Fire Dept,northern-ca,True,-1,False,22209,-2102358.26778172,2200401.1150542847
+fcae7c6e-1af5-4e00-a1da-2fe4aaaa89c6,Rough and Ready Fire Department,northern-ca,True,-1,False,291425,-2125128.8084253003,2083384.8360180536
+fd8f8b86-41b8-4b51-8abb-a55eade5be6c,Redding Fire Station,northern-ca,True,-1,False,159809,-2185196.81856316,2263277.5948489886
+fdf26b7f-e83f-4680-809f-993594089847,Ca Department-forestry,northern-ca,True,-1,False,123889,-2174143.702096125,2020801.406042473
+ff72ab32-bc60-4c09-9ad5-1560041abdfd,Redding Fire Station Number 8,northern-ca,True,-1,False,49735,-2185390.2851647804,2256763.7163030636

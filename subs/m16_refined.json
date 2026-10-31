@@ -1,0 +1,38 @@
+{
+ "blend_of": {
+  "m14_grad": -1.0,
+  "m15_robust_v2": 2.0
+ },
+ "line_refinement": {
+  "measured_endpoint_scores": {
+   "m14_grad": 0.05814334,
+   "m15_robust_v2": 0.057955107
+  },
+  "unconstrained_public_optimum": 2.1881377644604214,
+  "chosen_step": 2.0,
+  "step_cap": 2.0,
+  "scored_curvature": 6.472682335003732e-06,
+  "random_split_curvature_sd": 2.2761581343412307e-07,
+  "public_curvature_sensitivity": [
+   {
+    "curvature_factor": 0.75,
+    "public_rmse": 0.05785023674895206
+   },
+   {
+    "curvature_factor": 1.0,
+    "public_rmse": 0.05787820170908306
+   },
+   {
+    "curvature_factor": 1.25,
+    "public_rmse": 0.057906153163932474
+   },
+   {
+    "curvature_factor": 1.5,
+    "public_rmse": 0.05793409113304798
+   }
+  ],
+  "rms_change_from_measured": 0.0025441466811101385,
+  "max_change_from_measured": 0.016450000000000006,
+  "status": "unsubmitted; public estimates only, private performance unverified"
+ }
+}

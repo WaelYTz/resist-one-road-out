@@ -1,0 +1,17 @@
+{
+  "model": "m17_robust",
+  "rows": 9794,
+  "unique_ids": true,
+  "leading_zeros_preserved": true,
+  "finite_and_bounded": true,
+  "id_order_matches_m16": true,
+  "byte_identical_rebuild": true,
+  "frozen_original_hashes_unchanged": {
+    "m14_grad": "68eded1d30bcd346ac325d083359e166753d0d4ff72e598f55b52c025dee7032",
+    "m15_robust_v2": "fa00db8d1ae1b9f45596cbcc462b2acd180329c5c88090d0be8c29a550aeabd0",
+    "m16_refined": "638414f521ade630925f0cbc0d54c3e488cb7d66407f61bdb0410c1f06201478"
+  },
+  "sha256": "bb05b3f9b84764e8c8c68c55fb642261216f261591f8ff73ee6462e9dc408d84",
+  "minimum": 0.0,
+  "maximum": 1.0
+}

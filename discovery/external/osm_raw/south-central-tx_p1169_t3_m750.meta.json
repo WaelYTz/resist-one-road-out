@@ -1,0 +1,16 @@
+{
+ "endpoint": "https://overpass-api.de/api/interpreter",
+ "query": "[out:json][timeout:120];\nway[\"highway\"~\"^(motorway|trunk|primary|secondary|tertiary|unclassified|residential|living_street|service|track|road|motorway_link|trunk_link|primary_link|secondary_link|tertiary_link|busway)$\"](30.248758,-95.525788,30.276721,-95.496078)->.w;\n.w out body qt;\nnode(w.w)->.n;\n.n out skel qt;\nnode.n[\"barrier\"];\nout body qt;",
+ "retrieved_utc": "2026-10-29T10:28:52+00:00",
+ "osm_base": "2026-10-29T10:27:21Z",
+ "http_status": 200,
+ "wire_bytes": 41443,
+ "json_bytes": 230560,
+ "bbox": [
+  30.248758455938912,
+  -95.52578798081751,
+  30.276721101128576,
+  -95.49607767573447
+ ],
+ "margin_m": 750.0
+}

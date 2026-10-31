@@ -1,0 +1,6 @@
+{
+ "grad_probe": "m14_grad",
+ "dir": "bcrun",
+ "eps": 0.001,
+ "span": "m11_pocket"
+}

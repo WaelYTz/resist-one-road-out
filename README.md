@@ -1,24 +1,29 @@
-# One road out: wildfire-country communities behind a single road segment
+# One road out: the challenge's escape-route road layer hides second exits, and its coverage score does not count ways out
 
-Best Bias Discovery entry for the Zindi **Bias Bounty Mapping Equity Challenge** (team **resist**). This repository
-holds the full code, cached external checks and outputs for the bias discovery. The write-up itself was submitted
-through the challenge's special-prize form; `discovery/FINDINGS.md` is the complete technical report.
+Best Bias Discovery and Best Documentation entry for the Zindi **Bias Bounty Mapping Equity Challenge** (team
+**resist**). This repository holds the full code, cached external checks and outputs. The write-ups were submitted
+through the challenge's special-prize form. `discovery/FINDINGS.md` is the complete technical report of the bias
+discovery, and `docs/METHODOLOGY.md` documents the leaderboard model.
 
 ## The finding
 
-Overture's own road network leaves **2.88 million residents (7.1%) in 13,775 pockets** whose only connection to the
-rest of the network is one road segment. The challenge's coverage scorecard measures road length and feature
-counts, so it cannot see this.
+The challenge's own data README describes the scored `roads` layer as *"Escape-route framing; service/pedestrian
+classes dropped."* In the network that layer defines, **2.88 million residents (7.1%) live in 13,775 pockets** whose
+only connection to the rest of the network is one road link.
 
-- **It is concentrated where the wildfire hazard is.** 10.2% of residents in the highest wildfire-hazard quartile
-  live in such pockets, against 3.3% in the lowest: **3.10x**. Adjusted for region and rural class it is 3.31x
-  (county-block CI 2.29–4.87). Comparing only tracts of the same county it is 5.25x (3.82–7.27), so it is not a
-  between-county effect. Within the same population-density tercile it is still 1.71x (1.23–2.52).
-- **Checked against two outside sources.** In current OpenStreetMap, 29 of 33 random high-hazard pockets (88%, CI
-  72–95%) have no public second road either. FHWA's public-road inventory (HPMS 2024) agrees in 31 of 33.
-- **Fires that happened, not only a hazard map.** Within the same hazard quartile, pocket residents live 1.15x
-  (1.09–1.22) more often in tracts that actually burned since 2015 (NIFC / MTBS perimeters).
-- **Who is exposed.** Pocket residents are older: 65+ share 1.12x, about 486,000 people.
+- **The escape-route filter hides exits.** For 17.5% (15.8–19.2%) of the pocket residents in the highest
+  wildfire-hazard quartile, a second way out exists in Overture, but only in the classes the filter drops.
+- **Concentrated where the hazard is highest.** Highest vs lowest wildfire-hazard quartile: 3.1x crude (county-block
+  CI 2.35–4.63); 1.71x (1.23–2.52) at equal region, rural class and density; no gradient within rural tracts (0.96x).
+- **Checked against two outside sources.** In current OpenStreetMap, 29 of 33 random high-hazard pockets have no
+  public second road either, and 22 of 33 are strictly single-access. FHWA's public-road inventory (HPMS 2024, on
+  the same OSM graph) gives an upper bound of 31 of 33. Of the ten slowest-clearance pockets, 9 have no public second
+  road in OSM.
+- **Who carries it.** Care homes are 4.9x as often behind one link in the highest-hazard quartile as in the lowest
+  (4.7x, 1.7–11.7, at equal region and rural class; at equal density the interval includes 1);
+  about 486,000 pocket residents are 65+; mobile-home parks sit in pockets 2.6x as often as buildings do.
+- **What it does to the scorecard.** Adding egress as a fourth score component at weight 1/4 replaces 277 of the 977
+  tracts in the worst decile. A five-line query on the hidden scores can test the claim (`FINDINGS.md` §4.12b).
 - **What to do.** `discovery/out/action_list_full.csv` lists 5,095 high-hazard single-exit pockets county by county
   (about 825,000 residents in 195 counties). For California, this is the list SB 99 asks counties to produce.
 
@@ -26,7 +31,7 @@ counts, so it cannot see this.
 
 ```bash
 pip install pandas pyarrow
-python discovery/verify_findings.py      # recomputes the 27 headline numbers from discovery/out: PASS 27/27
+python discovery/verify_findings.py      # recomputes 107 reported numbers from discovery/out: PASS 107/107
 ```
 
 ## Reproduce
@@ -41,8 +46,21 @@ aws s3 sync s3://us-west-2.opendata.source.coop/humane-intelligence/bias-bounty-
 ```
 
 Then run the scripts in the order given in `discovery/FINDINGS.md` §6, from the repository root. The OpenStreetMap,
-ACS and HPMS checks rerun offline from the cached responses in `discovery/external/` (`--offline`). Runtimes,
-seeds and parameters are in the same section, and §7 describes every output file.
+ACS, HPMS and CAL FIRE checks rerun offline from the cached responses in `discovery/external/` (`--offline`).
+Runtimes, seeds and parameters are in the same section, and §7 describes every output file.
+
+## The leaderboard model (Part I)
+
+Final private picks: **m19_step** (public RMSE 0.057590, Zindi ID UxWKw4mX) and **m17_robust** (0.057854,
+45zyMpgC). `docs/METHODOLOGY.md` explains how each gap component is estimated and how edge cases are handled.
+`docs/REPRODUCE.md` rebuilds every submission from the challenge data:
+
+```bash
+python run_all.py --out features_check        # 9 steps, 45 per-region tables (~35 min plus fire3)
+BB_FEATURES_DIR=features_check python src/make_submission.py subs/m19_step.json --check subs/m19_step.csv
+```
+
+`subs/` holds the frozen spec, CSV and probe vector of every submission. `subs/log.csv` gives the public score of each.
 
 ## Data and licences
 
@@ -50,8 +68,7 @@ seeds and parameters are in the same section, and §7 describes every output fil
   from Overture follow Overture's licences (ODbL for the transportation theme, CDLA-Permissive-2.0 for the others).
 - **OpenStreetMap** (validation only): © OpenStreetMap contributors, available under the Open Database Licence
   (https://www.openstreetmap.org/copyright). Cached Overpass responses are in `discovery/external/osm_raw/`.
-- **U.S. Census Bureau ACS 2020–2024** via Census Reporter, and **FHWA HPMS 2024**: U.S. Government works, public
-  domain. Cached in `discovery/external/acs/` and `discovery/external/hpms_raw/`.
+- **U.S. Census Bureau ACS** via Census Reporter, **FHWA HPMS 2024** and **USDA Forest Service** roads: U.S.
+  Government works, public domain. **CAL FIRE damage inspections (DINS)**: listed on data.gov under CC-BY.
+  **ADOT ATIS**: published "as is", used for a cross-check only. All cached in `discovery/external/`.
 - No removed reference layer (TIGER roads, Microsoft buildings, HIFLD, CBP) is used anywhere.
-
-The team's leaderboard model (Part I of the write-up) is not part of this repository.

@@ -1,0 +1,11 @@
+{
+ "grad_probe": "m18_step",
+ "dir": "fireb",
+ "eps": 0.001,
+ "span": "m11_pocket",
+ "source": "research/friday_candidates.parquet",
+ "bundle": {
+  "firehole": 0.00481,
+  "anchor": 0.00263
+ }
+}

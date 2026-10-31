@@ -1,0 +1,7 @@
+{
+ "grad_probe": "m17_robust",
+ "dir": "cbp_bq",
+ "eps": 0.001,
+ "span": "m11_pocket",
+ "source": "features/new/cand_bq_k4.parquet:bq_k4_cw"
+}
