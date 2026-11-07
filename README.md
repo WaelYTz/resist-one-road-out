@@ -1,5 +1,12 @@
 # One road out: the challenge's escape-route road layer hides second exits, and its coverage score does not count ways out
 
+<p>
+  <img alt="top language" src="https://img.shields.io/github/languages/top/WaelYTz/resist-one-road-out?style=flat-square">
+  <img alt="last commit" src="https://img.shields.io/github/last-commit/WaelYTz/resist-one-road-out?style=flat-square">
+  <img alt="repo size" src="https://img.shields.io/github/repo-size/WaelYTz/resist-one-road-out?style=flat-square">
+</p>
+
+
 Best Bias Discovery and Best Documentation entry for the Zindi **Bias Bounty Mapping Equity Challenge** (team
 **resist**). This repository holds the full code, cached external checks and outputs. The write-ups were submitted
 through the challenge's special-prize form. `discovery/FINDINGS.md` is the complete technical report of the bias
