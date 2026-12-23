@@ -1,4 +1,4 @@
-# One road out: the challenge's escape-route road layer hides second exits, and its coverage score does not count ways out
+# One road out: who lives behind a single road link, and what an escape-route map leaves out
 
 <p>
   <img alt="top language" src="https://img.shields.io/github/languages/top/WaelYTz/resist-one-road-out?style=flat-square">
@@ -7,16 +7,29 @@
 </p>
 
 
-Best Bias Discovery and Best Documentation entry for the Zindi **Bias Bounty Mapping Equity Challenge** (team
-**resist**). This repository holds the full code, cached external checks and outputs. The write-ups were submitted
-through the challenge's special-prize form. `discovery/FINDINGS.md` is the complete technical report of the bias
-discovery, and `docs/METHODOLOGY.md` documents the leaderboard model.
+In five US regions, **2.88 million people (7.1%)** live in places that hang on the road network by one link. If a fire
+or a crash blocks it, the map shows no other way to drive out. The challenge data has a road layer made for escape
+routes. For 17.5% of the people in such places where wildfire hazard is highest, that layer drops a second connection
+that exists on the full map. Many of those are service roads or tracks, and some are private, so nobody can tell from
+the layer whether they could be used.
+
+![Left: more people live behind one link where wildfire hazard is highest. Middle: the escape-route filter hides the second exit, most of all there. Right: the check against current OpenStreetMap.](discovery/figs/summary_three_claims.png)
+
+Made by team **resist** for the Zindi **Bias Bounty Mapping Equity Challenge** (2026) and entered for its Best Bias
+Discovery and Best Documentation prizes. The repository holds the full code, the cached outside checks and all outputs.
+
+- [`discovery/FINDINGS.md`](discovery/FINDINGS.md) is the full technical report on the bias.
+- [`docs/METHODOLOGY.md`](docs/METHODOLOGY.md) documents the leaderboard model. A teammate built its versions m15 to
+  m18 (§7.4).
+
+The five regions are eastern Oklahoma, eastern Washington, south-central Texas, Maricopa County (Arizona) and northern
+California.
 
 ## The finding
 
 The challenge's own data README describes the scored `roads` layer as *"Escape-route framing; service/pedestrian
-classes dropped."* In the network that layer defines, **2.88 million residents (7.1%) live in 13,775 pockets** whose
-only connection to the rest of the network is one road link.
+classes dropped."* In the network that layer defines, **2.88 million residents (7.1%) live in 13,775 pockets** (at least 50
+buildings each) whose only connection to the rest of the network is one road link.
 
 - **The escape-route filter hides exits.** For 17.5% (15.8–19.2%) of the pocket residents in the highest
   wildfire-hazard quartile, a second way out exists in Overture, but only in the classes the filter drops.
